@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-29T06:00:32.061433+09:00",
-  "run_id": "46189252357",
-  "source_commit": "2f94f9f1f63edaa5376a5361a95b0615ac52aa6a",
+  "captured_at": "2026-11-29T06:58:42.669015+09:00",
+  "run_id": "46194237230",
+  "source_commit": "4a6f3fece4e98244dbc952d5bcab6ce9b5838502",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-11-29T06:00:23.655329+09:00",
+    "time": "2026-11-29T06:58:32.932687+09:00",
     "future_slots": [
       "2026-11-29T08:00:00+09:00",
       "2026-11-29T12:00:00+09:00",
@@ -19,7 +19,13 @@
       "2026-11-30T20:00:00+09:00"
     ],
     "next_media": "IMAGE",
-    "promoted": [],
+    "promoted": [
+      {
+        "notice_id": "a307565",
+        "slot": "2026-11-29T16:00:00+09:00",
+        "fingerprint": "953f06f08375891b4ef2d4566259dec5508368f80e72b4a8405fb5932d0b34c3"
+      }
+    ],
     "refused": [
       {
         "notice_id": "a306965",
@@ -178,24 +184,24 @@
         "reason": "SLOT_ALREADY_OCCUPIED"
       }
     ],
-    "queue_updated": false,
+    "queue_updated": true,
     "meta_posted": false,
     "queue_sha": "54dde46b629f8035c83c0f199482b714b0f74e1b",
-    "staged_sha": "966dbbcfd666b4081589a963ae5b3a318539faa6",
-    "promoted_count": 0,
-    "approved_supply_count": 2,
+    "staged_sha": "b4b1b52b8b00581e25a3750ea18ef4517b99f8b7",
+    "promoted_count": 1,
+    "approved_supply_count": 3,
     "inventory_target": 8,
-    "inventory_shortfall": 6,
+    "inventory_shortfall": 5,
     "replenishment_required": true,
     "invalid_ready_entries": [],
     "pending_active_slots": [],
     "media_forecast_conditional_on_active_slot": false,
     "approved_future_slots": [
       "2026-11-29T08:00:00+09:00",
-      "2026-11-29T12:00:00+09:00"
+      "2026-11-29T12:00:00+09:00",
+      "2026-11-29T16:00:00+09:00"
     ],
     "missing_slots": [
-      "2026-11-29T16:00:00+09:00",
       "2026-11-29T20:00:00+09:00",
       "2026-11-30T08:00:00+09:00",
       "2026-11-30T12:00:00+09:00",
@@ -203,11 +209,10 @@
       "2026-11-30T20:00:00+09:00"
     ],
     "next_slot_missing": false,
-    "source_candidate_count": 21,
+    "source_candidate_count": 20,
     "writer_handoff": {
       "status": "review_required",
       "missing_slots": [
-        "2026-11-29T16:00:00+09:00",
         "2026-11-29T20:00:00+09:00",
         "2026-11-30T08:00:00+09:00",
         "2026-11-30T12:00:00+09:00",
@@ -234,8 +239,7 @@
         "a307177",
         "a307343",
         "a307324",
-        "a307403",
-        "a307565"
+        "a307403"
       ],
       "candidates": [
         {
@@ -957,42 +961,6 @@
           "application_evidence": "접수(공통) : 2026. 11. 24.(화) ~ 2026. 12. 8.(화) 17:30",
           "application_source_ref": "alio-detail.json#307403/scrnprcdrMthdExpln",
           "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00"
-        },
-        {
-          "notice_id": "a307565",
-          "org": "대한적십자사",
-          "title": "[영주적십자병원] 정규직(간호사, 사무보조원, 조리사, 간호조무사, 병동도우미, 보험심사간호사), 육아휴직대체(사무보조원, 간호조무사) 공개채용 공고",
-          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307565",
-          "employment": "정규직,비정규직",
-          "recruiting_unit_title": null,
-          "recruiting_unit_count": null,
-          "recruiting_unit_scope": "unit_count_unconfirmed",
-          "selection_review_reasons": [
-            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-          ],
-          "application_period": {
-            "start": "2026-11-27",
-            "end": "2026-12-14T10:00:00+09:00",
-            "start_date_only": true,
-            "date_only": false,
-            "source_ref": "alio-detail.json#307565/scrnprcdrMthdExpln",
-            "evidence": "접수기간 : 2026. 11. 27.(금) ∼ 2026. 12. 14.(월) 10:00"
-          },
-          "source_post_sha256": "02d55f5750529edc0a6fe6168a3a80a1faed33e74d0542a5fbb446d4cbd82266",
-          "source_detail_sha256": "917ffe360f9483cc8ce4ec311d26d97237b53d72cc1e0e0aa3dcf89b906b0c1a",
-          "official_detail_fields_for_review": {
-            "aplyQlfcCn": "1. 정규직 사무보조원\r\n- 컴퓨터활용능력 2급이상 또는워드프로세스(1급)소지자\r\n\r\n2. 정규직 조리사\r\n- 조리사 자격증 소지자\r\n※ 근무시간 : 06시~19시\r\n\r\n3. 정규직 간호사\r\n- 간호사 면허증 소지자 또는 졸업예정자로서 2027년 간호사 국가시험 응시대상자\r\n- 3교대 근무 가능자\r\n- 최초임용일로부터 1년 이내 순차 임용\r\n- 졸업예정자는 면허 취득 이후 임용\r\n\r\n4. 정규직 간호조무사\r\n- 간호조무사 자격증 소지자\r\n- 3교대 근무 가능자\r\n\r\n5. 정규직 병동도우미\r\n- 요양보호사 자격증 소지자\r\n\r\n6. 정규직 사무보조원(접수수납)\r\n- 컴퓨터활용능력 2급이상 또는워드프로세스(1급)소지자\r\n\r\n7. 정규직 간호사(보험심사)\r\n 간호사 면허증 소지자\r\n- 보험 심사 업무 가능자\r\n- 보건의료정보관리사, 보험심사관리사, 보험심사평가사 소지자 우대\r\n\r\n8. 육아휴직대체 사무보조원(접수수납)\r\n- 컴퓨터활용능력 2급이상 또는워드프로세스(1급)소지자\r\n- 계약기간 :’27.1.1. ~ ’27.12.31.\r\n\r\n9. 육아휴직대체 간호조무사\r\n- 간호조무사 자격증 소지자\r\n- 계약기간 :’27.3.1. ~ ’28.6.29.",
-            "hireTypeNmLst": "정규직,비정규직",
-            "prefCn": "○ 국가유공자 등 예우 및 지원에 관한 법률 제29조 및 독립유공자예우에 관한 법률 제16조에 해당하는 자\r\n○ 5.18민주유공자예우에 관한 법률 제20조 및 특수임무유공자 예우 및 단체설립에 관한 법률 제 19조의 규정에 의한 취업지원대상자\r\n○ 장애인고용촉진 및 직업재활법 제2조 제1호 규정에 의한 장애인\r\n○ 보훈보상대상자 지원에 관한 법률 제33조 및 고엽제후유증 등 환자지원 및 단체 설립에 관한 법률 제7조에 해당하는 자\r\n\r\n* 취업지원대상자 증명서 제출자에 한함\r\n* 모든 제출 서류에 사진, 생년, 성별, 학교명이 들어가는 부분은 삭제 후 제출",
-            "recrutNope": "43",
-            "recrutSe": "R2010",
-            "scrnprcdrMthdExpln": "1. 접수기간 : 2026. 11. 27.(금) ∼ 2026. 12. 14.(월) 10:00\r\n○ 접수방법\r\n1) 홈페이지 접수: https://www.redcross.or.kr/redrecruit/\r\n2) 방문접수 (기능직(조리사)에 한함)\r\n※ 기능직(조리사)의 경우, 홈페이지 접수 또는 방문 접수를 함께 시행하며, 방문 접수는 공휴일 및 주말 접수 불가\r\n가) (방문 접수) 응시원서 배부처: 영주적십자병원 3층 총무팀 또는 영주적십자병원 홈페이지 (https://www.rch.or.kr/web/rchyoungju/main)\r\n나) (방문 접수) 응시원서 제출처: 영주적십자병원 3층 총무팀 인사담당자 앞\r\n※ 접수마감일 10:00까지 접수분에 한함\r\n2. 서류전형 합격자발표 : 2026. 12. 17.(목)\r\n\r\n3. 면접시험 : 2026. 12. 21.(월) ~ 2026. 12. 22.(화)\r\n\r\n4. 채용검증위원회 : 2026. 12. 23.(수)\r\n\r\n5. 최종합격자발표 : 2026. 12. 24.(목)\r\n\r\n6. 채용검진 및 서류검증 : 2026. 12. 24.(목)~ 2026. 12 . 31.(목)\r\n\r\n7. 채용예정일자\r\n- 2027. 1. 1. 자, 2027. 3. 1.자\r\n\r\n○ 1차 서류전형 : 모집인원의 7배수\r\n\r\n○ 2차 면접전형 : 서류전형 합격자(60점 이상인 자 중 성적 순위, 미만인인 자는 불합격)",
-            "workRgnNmLst": "경북"
-          },
-          "review_status": "official_review_required",
-          "application_evidence": "접수기간 : 2026. 11. 27.(금) ∼ 2026. 12. 14.(월) 10:00",
-          "application_source_ref": "alio-detail.json#307565/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00"
         }
       ],
       "official_source_alternatives": [],
@@ -1168,12 +1136,12 @@
           "evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7."
         }
       }
-    ]
+    ],
+    "queue_sha_after": "bae4bd214b6322b80ca14398242fc0b453c27efc"
   },
   "writer_handoff": {
     "status": "review_required",
     "missing_slots": [
-      "2026-11-29T16:00:00+09:00",
       "2026-11-29T20:00:00+09:00",
       "2026-11-30T08:00:00+09:00",
       "2026-11-30T12:00:00+09:00",
@@ -1200,8 +1168,7 @@
       "a307177",
       "a307343",
       "a307324",
-      "a307403",
-      "a307565"
+      "a307403"
     ],
     "candidates": [
       {
@@ -1923,42 +1890,6 @@
         "application_evidence": "접수(공통) : 2026. 11. 24.(화) ~ 2026. 12. 8.(화) 17:30",
         "application_source_ref": "alio-detail.json#307403/scrnprcdrMthdExpln",
         "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00"
-      },
-      {
-        "notice_id": "a307565",
-        "org": "대한적십자사",
-        "title": "[영주적십자병원] 정규직(간호사, 사무보조원, 조리사, 간호조무사, 병동도우미, 보험심사간호사), 육아휴직대체(사무보조원, 간호조무사) 공개채용 공고",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307565",
-        "employment": "정규직,비정규직",
-        "recruiting_unit_title": null,
-        "recruiting_unit_count": null,
-        "recruiting_unit_scope": "unit_count_unconfirmed",
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "application_period": {
-          "start": "2026-11-27",
-          "end": "2026-12-14T10:00:00+09:00",
-          "start_date_only": true,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307565/scrnprcdrMthdExpln",
-          "evidence": "접수기간 : 2026. 11. 27.(금) ∼ 2026. 12. 14.(월) 10:00"
-        },
-        "source_post_sha256": "02d55f5750529edc0a6fe6168a3a80a1faed33e74d0542a5fbb446d4cbd82266",
-        "source_detail_sha256": "917ffe360f9483cc8ce4ec311d26d97237b53d72cc1e0e0aa3dcf89b906b0c1a",
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "1. 정규직 사무보조원\r\n- 컴퓨터활용능력 2급이상 또는워드프로세스(1급)소지자\r\n\r\n2. 정규직 조리사\r\n- 조리사 자격증 소지자\r\n※ 근무시간 : 06시~19시\r\n\r\n3. 정규직 간호사\r\n- 간호사 면허증 소지자 또는 졸업예정자로서 2027년 간호사 국가시험 응시대상자\r\n- 3교대 근무 가능자\r\n- 최초임용일로부터 1년 이내 순차 임용\r\n- 졸업예정자는 면허 취득 이후 임용\r\n\r\n4. 정규직 간호조무사\r\n- 간호조무사 자격증 소지자\r\n- 3교대 근무 가능자\r\n\r\n5. 정규직 병동도우미\r\n- 요양보호사 자격증 소지자\r\n\r\n6. 정규직 사무보조원(접수수납)\r\n- 컴퓨터활용능력 2급이상 또는워드프로세스(1급)소지자\r\n\r\n7. 정규직 간호사(보험심사)\r\n 간호사 면허증 소지자\r\n- 보험 심사 업무 가능자\r\n- 보건의료정보관리사, 보험심사관리사, 보험심사평가사 소지자 우대\r\n\r\n8. 육아휴직대체 사무보조원(접수수납)\r\n- 컴퓨터활용능력 2급이상 또는워드프로세스(1급)소지자\r\n- 계약기간 :’27.1.1. ~ ’27.12.31.\r\n\r\n9. 육아휴직대체 간호조무사\r\n- 간호조무사 자격증 소지자\r\n- 계약기간 :’27.3.1. ~ ’28.6.29.",
-          "hireTypeNmLst": "정규직,비정규직",
-          "prefCn": "○ 국가유공자 등 예우 및 지원에 관한 법률 제29조 및 독립유공자예우에 관한 법률 제16조에 해당하는 자\r\n○ 5.18민주유공자예우에 관한 법률 제20조 및 특수임무유공자 예우 및 단체설립에 관한 법률 제 19조의 규정에 의한 취업지원대상자\r\n○ 장애인고용촉진 및 직업재활법 제2조 제1호 규정에 의한 장애인\r\n○ 보훈보상대상자 지원에 관한 법률 제33조 및 고엽제후유증 등 환자지원 및 단체 설립에 관한 법률 제7조에 해당하는 자\r\n\r\n* 취업지원대상자 증명서 제출자에 한함\r\n* 모든 제출 서류에 사진, 생년, 성별, 학교명이 들어가는 부분은 삭제 후 제출",
-          "recrutNope": "43",
-          "recrutSe": "R2010",
-          "scrnprcdrMthdExpln": "1. 접수기간 : 2026. 11. 27.(금) ∼ 2026. 12. 14.(월) 10:00\r\n○ 접수방법\r\n1) 홈페이지 접수: https://www.redcross.or.kr/redrecruit/\r\n2) 방문접수 (기능직(조리사)에 한함)\r\n※ 기능직(조리사)의 경우, 홈페이지 접수 또는 방문 접수를 함께 시행하며, 방문 접수는 공휴일 및 주말 접수 불가\r\n가) (방문 접수) 응시원서 배부처: 영주적십자병원 3층 총무팀 또는 영주적십자병원 홈페이지 (https://www.rch.or.kr/web/rchyoungju/main)\r\n나) (방문 접수) 응시원서 제출처: 영주적십자병원 3층 총무팀 인사담당자 앞\r\n※ 접수마감일 10:00까지 접수분에 한함\r\n2. 서류전형 합격자발표 : 2026. 12. 17.(목)\r\n\r\n3. 면접시험 : 2026. 12. 21.(월) ~ 2026. 12. 22.(화)\r\n\r\n4. 채용검증위원회 : 2026. 12. 23.(수)\r\n\r\n5. 최종합격자발표 : 2026. 12. 24.(목)\r\n\r\n6. 채용검진 및 서류검증 : 2026. 12. 24.(목)~ 2026. 12 . 31.(목)\r\n\r\n7. 채용예정일자\r\n- 2027. 1. 1. 자, 2027. 3. 1.자\r\n\r\n○ 1차 서류전형 : 모집인원의 7배수\r\n\r\n○ 2차 면접전형 : 서류전형 합격자(60점 이상인 자 중 성적 순위, 미만인인 자는 불합격)",
-          "workRgnNmLst": "경북"
-        },
-        "review_status": "official_review_required",
-        "application_evidence": "접수기간 : 2026. 11. 27.(금) ∼ 2026. 12. 14.(월) 10:00",
-        "application_source_ref": "alio-detail.json#307565/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00"
       }
     ],
     "official_source_alternatives": [],
@@ -1972,7 +1903,7 @@
     "drafts": [
       {
         "notice_id": "a307361",
-        "suggested_slot": "2026-11-29T16:00:00+09:00",
+        "suggested_slot": "2026-11-29T20:00:00+09:00",
         "draft_text": "한국농어촌공사 채용 공고를 확인해 보세요.\n\n모집 공고: 한국농어촌공사 금강사업단 공무직(청소원) 일반공개경쟁 채용 공고\n고용형태: 무기계약직\n접수 마감: 2026-12-09 16:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
         "source_post_sha256": "69d2b121e8d77095f2d2758072ab9c2dc7e4bbf32b47bffea4e56060c89e75fe",
@@ -2015,7 +1946,7 @@
       },
       {
         "notice_id": "a307039",
-        "suggested_slot": "2026-11-29T16:00:00+09:00",
+        "suggested_slot": "2026-11-29T20:00:00+09:00",
         "draft_text": "한국서부발전(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한국서부발전(주) 군산발전본부 후생담당원(기간제근로자) 모집공고\n고용형태: 비정규직\n접수 마감: 2026-12-02 14:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307039",
         "source_post_sha256": "f16474e21b80d750b3ae3c3cdbf65c2d4309b4fa79b7738ac2bbf4d8e6801922",
@@ -2058,7 +1989,7 @@
       },
       {
         "notice_id": "a307280",
-        "suggested_slot": "2026-11-29T16:00:00+09:00",
+        "suggested_slot": "2026-11-29T20:00:00+09:00",
         "draft_text": "한국전력공사 채용 공고를 확인해 보세요.\n\n모집 공고: 기간제근로자(대체인력) 채용공고 [대전세종충남본부 아산지사, 금산지사]\n고용형태: 비정규직\n접수 마감: 2026-12-04 14:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307280",
         "source_post_sha256": "c04672f9c3553ab04d0791b937de9cbee4d7a4eaa2824c6cbe6c2a7f8c41ff39",
@@ -2101,7 +2032,7 @@
       },
       {
         "notice_id": "a307413",
-        "suggested_slot": "2026-11-29T20:00:00+09:00",
+        "suggested_slot": "2026-11-30T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)부산경남전력지사 통영지점 단기노무원(설비안전관리보조) 모집\n고용형태: 비정규직\n접수 마감: 2026-12-11 12:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307413",
         "source_post_sha256": "773afcc02f03701146f98c7e12943f574e65a8de144903e7c2f7d44fca07d99f",
@@ -2143,51 +2074,8 @@
         "meta_posted": false
       },
       {
-        "notice_id": "a307046",
-        "suggested_slot": "2026-11-29T20:00:00+09:00",
-        "draft_text": "한국도로공사서비스(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한국도로공사서비스(주) 광주전남권역본부 기간제근로자 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-11-30 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307046",
-        "source_post_sha256": "4a42dcacbfdcb08b81995a24ff5ad83ac952b650a968337bc0c2ed160c640b54",
-        "source_detail_sha256": "a94cf2038ef16f21fc022506dc5077491c81cb5a3695eeefc36007bc937d9f6a",
-        "application_evidence_for_review": "접수기간 : 2026.11.16.(월)~2026.11.30.(월) 예정",
-        "application_source_ref": "alio-detail.json#307046/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00",
-        "recruiting_unit_for_review": {
-          "title": null,
-          "count": null,
-          "scope": "unit_count_unconfirmed",
-          "verification_status": "not_verified"
-        },
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "ㅇ학력·성별·연령 : 제한없음(단, 당사 규정에 따른 채용공고일 기준 만 65세미만인 자에 한함)\r\nㅇ기관 인사규정 제5조의 결격사유에 해당되지 아니한 자\r\n\r\n※ 자세한 사항은 첨부파일의 채용 공고문을 참조",
-          "hireTypeNmLst": "비정규직",
-          "prefCn": "기관 채용 전형 부가가점표(붙임2) 기재사항 해당자\r\n\r\n※ 자세한 내용은 첨부파일의 채용 공고문 참조",
-          "recrutNope": "96",
-          "recrutSe": "R2010",
-          "scrnprcdrMthdExpln": "ㅇ원서접수\r\n - 접수방법 : E-mail접수 (sjh112811@exservice.co.kr)\r\n - 접수기간 : 2026.11.16.(월)~2026.11.30.(월) 예정\r\n - 제출내용 : 입사지원서, 개인정보활용동의서, 부가가점 해당사항 기입(취업지원대상자, 장애인 등)\r\n\r\n ㅇ서류전형\r\n  - 선발예정인원 : 채용예정인원의 3배수 이내\r\n  - 전형일자 : 2026.12.3.(목) 예정\r\n  - 선발기준 : 서류심사결과 고득점자순\r\n  - 합격자 발표 : 2026.12.7.(월) 예정 (합격자에 한하여 개별통보)\r\n\r\n ㅇ 면접전형\r\n  - 대     상 : 서류전형 합격자\r\n  - 전형일자 : 2026.12.8.(화)~2026.12.10.(목) 예정\r\n  - 평가항목 : 당사 업무수행에 필요한 직무역량 등\r\n  - 면접장소 : 서류전형 합격자대상 개별안내 예정\r\n \r\nㅇ 최종합격자 결정\r\n  - 최종합격자 발표 : 2026.12.14.(월) 예정 (합격자에 한하여 개별통보)\r\n  - 선발인원 : 채용예정인원의 1배수 이내\r\n  - 선발기준 : 면접전형 평가점수 고득점자순\r\n  - 동점자 처리 : ① 취업지원대상자, ② 장애인, ③ 서류전형 고득점자\r\n  - 예비합격자 운영 : 선발인원의 2배수이내 (최종합격 발표시 순위 개별 공개예정)\r\n      * 예비합격자 유효기간 : 최종합격자의 발표일로부터 3개월\r\n  - 이의신청기간 : 최종합격자 발표일로부터 15일간\r\n\r\n  ※ 자세한 내용은 첨부파일의 채용 공고문 참조",
-          "workRgnNmLst": "전남광주"
-        },
-        "required_review": {
-          "official_notice_and_attachments": "not_verified",
-          "recruiting_unit_and_headcount": "not_verified",
-          "employment_type": "not_verified",
-          "eligibility_and_restrictions": "not_verified",
-          "application_window": "not_verified",
-          "profile_target": "not_verified",
-          "v5_copy_and_image": "not_verified",
-          "publisher_validate_entry": "not_run"
-        },
-        "status": "unreviewed",
-        "requires_official_source_review": true,
-        "approved_for_queue": false,
-        "meta_posted": false
-      },
-      {
         "notice_id": "a307396",
-        "suggested_slot": "2026-11-29T20:00:00+09:00",
+        "suggested_slot": "2026-11-30T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS 원자력정비기술센터 단기노무원(사무보조)모집(영광근무)\n고용형태: 비정규직\n접수 마감: 2026-12-01 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307396",
         "source_post_sha256": "ff3a226b5525b371c07ddcd7a295d06d3f90187a7faa77706a038c39b881ecf1",
@@ -2272,51 +2160,8 @@
         "meta_posted": false
       },
       {
-        "notice_id": "a307021",
-        "suggested_slot": "2026-11-30T08:00:00+09:00",
-        "draft_text": "한국나노기술원 채용 공고를 확인해 보세요.\n\n모집 공고: 2026년 7차 직원(위촉연구원(과제 수행)) 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-11-30 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307021",
-        "source_post_sha256": "6ea327e28839e3746a07ab51e50f955dd2125bb16b327665c9989831db534c5c",
-        "source_detail_sha256": "908f14dbf446b9c41e69ce8dec00ccda6fb86424b342633d24aa3f11a95d8e9d",
-        "application_evidence_for_review": "접수기간 : 2026.11.13.(금) ∼ 2026.11.30.(월) 10시까지",
-        "application_source_ref": "alio-detail.json#307021/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00",
-        "recruiting_unit_for_review": {
-          "title": null,
-          "count": null,
-          "scope": "unit_count_unconfirmed",
-          "verification_status": "not_verified"
-        },
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "가. 성별, 연령 제한 없음\r\n나. 남자의 경우 병역을 필한 자(면제자 포함) 및 해외여행에 결격사유가 없는 자\r\n다. 지정 임용일로부터 근무가 가능한 자(입사유예 불가)\r\n라. 기술원 인사관리규정 제21조 결격사유에 해당되지 아니하는 자",
-          "hireTypeNmLst": "비정규직",
-          "prefCn": "○ 반도체(정부과제)\r\n- 반도체 공정 관련 경험자\r\n\r\n○ 첨단패키지 공정개발A(정부과제)\r\n- 반도체 첨단패키지 관련 공정 개발 및 장비 운영, 측정 및 분석 유경험자\r\n\r\n○ 첨단패키지 공정개발B(정부과제)\r\n- 실리콘 브릿지 공정 설계 및 공정 개발 유경험자\r\n- 반도체소자 디자인메뉴얼 및 PDK 개발 유경험자\r\n- 반도체 소자개발 PI 유경험자  \r\n\r\n○ 광소자 공정개발(정부과제)\r\n- 재료, 반도체, 전자, 물리 등 전공자\r\n- 반도체 공정 및 측정 관련 경험자\r\n- 소자 설계 유경험자\r\n\r\n○ 장비구축 및 운영지원, 공정개발(정부과제)\r\n- 관련 분야 15년 이상 경력자\r\n- 클린룸 공정장비 운영·교정·유지보수 경험자\r\n- 반도체 양산제조 경험자\r\n\r\n○ 반도체 공정개발(정부과제)\r\n- 반도체 공정개발 경험자\r\n- 정부 연구개발 수행 경험자\r\n- 석사학위 이상 소지자\r\n\r\n○ 반도체공정A(정부과제)\r\n- 반도체 공정/측정관련 경력자\r\n\r\n○ 반도체공정B(정부과제)\r\n- 반도체 공정/에피 관련 경력자\r\n\r\n○ 공정개발 및 PDK 구축(정부과제)\r\n- 양자 관련 학과 전공자\r\n- 반도체소자 공정 관련 경험자\r\n- 양자소자 공정 관련 경험자\r\n\r\n○ 사업관리A(정부과제)\r\n- 정부·지자체 R&D 또는 기업지원사업 수행 경험자\r\n\r\n○ 사업관리B(민간과제)\r\n- 정부·지자체 R&D 또는 기업지원사업 수행 경험자\r\n\r\n○ 정책관리(경기도과제)\r\n- 도(의회) 및 국회 대관업무 및 기획업무 유경험자\r\n- 중앙 또는 지방정부의 기업지원사업 수행 경험자\r\n- 행정, 홍보, 예산, 기획관련 유경험자 우대",
-          "recrutNope": "16",
-          "recrutSe": "R2030",
-          "scrnprcdrMthdExpln": "[전형절차] 서류전형 → 인적성검사 → 면접전형 → 최종합격자 발표\r\n\r\n1. 공고 및 원서접수\r\n- 접수기간 : 2026.11.13.(금) ∼ 2026.11.30.(월) 10시까지\r\n- 접수방법 : 채용 홈페이지 접수(https://recruit.incruit.com/kanc)\r\n\r\n2. 서류전형\r\n- 전형일정 : 2026.12.1.(화) ∼ 2026.12.4.(금) 중\r\n- 심사방법 : 전공적합성(40점), 직무적합성(40점), 조직적합성(20점)\r\n- 합격기준 : 심사위원 합산 평균 80점 이상인 자 중 선발예정인원의 5배수 이내 고득점자 순\r\n* 동점자는 전원을 합격자로 선정\r\n\r\n3. 인적성검사\r\n- 전형일정 : 2026.12.5.(토) ∼ 2026.12.7.(월) 24:00까지\r\n- 진행방법 : 온라인 인적성검사(외부 전문기관) 실시\r\n- 합격기준 : 응답신뢰도 및 종합점수 60점 이상\r\n* 미응시자는 서류전형 결과에 상관없이 불합격 처리\r\n** 동점자가 있을 경우 동점자 전원을 합격자로 선정\r\n\r\n4. 면접전형(발표면접)\r\n※ 발표주제는 인적성검사 합격자 대상으로 별도 제시 예정이며, 주어진 주제에 대해 프리젠테이션 발표 및 질의응답\r\n- 전형일정 : 2026.12.9.(수) ∼ 2026.12.16.(수) 중\r\n- 심사방법 : 필요지식기술 보유 수준(40점), 성장가능성(40점), 필요태도 보유 수준(20점)\r\n- 합격기준 : 심사위원 합산 평균 80점 이상인 자 중 고득점자 순 최종합격자 선정(후보합격자는 모집분야별 채용예정인원의 1배수 이내에서 선발)\r\n* 동점자는 보훈대상자, 장애인, 전형별 개별 점수 합산 고득점자 순으로 합격자 선정\r\n\r\n5. 최종합격자 발표(’26.12월 중) : 합격자에 한하여 개별 통보\r\n- 합격자 근무 시작일 : ’27.1월 예정*\r\n* 단, 정책관리(경기도과제) 분야 합격자는 12월 중 채용 예정이며 계약기간은 입사일로부터 1년으로 함\r\n\r\n* 지원자들께서는 가급적 마감일 이전에 제출 완료하여 주시길 바라며, 상기 일정은 기관 사정에 따라 변동될 수 있음.\r\n* 전형 단계별 결과는 입사지원서 상에 기재한 핸드폰 또는 전자메일로 개별 안내하며, 연락 불능으로 인한 책임은 지원자에게 있음.\r\n* 후보 합격자 운영 : 최종 합격자의 임용포기, 임용결격, 합격취소 또는 지정 임용일 미입사 등의 사유로 결원이 발생한 경우, 최종 합격자 발표일부터 3개월 이내에 분야별 후보 합격자 순위에 따라 차순위자를 임용할 수 있음.",
-          "workRgnNmLst": "경기"
-        },
-        "required_review": {
-          "official_notice_and_attachments": "not_verified",
-          "recruiting_unit_and_headcount": "not_verified",
-          "employment_type": "not_verified",
-          "eligibility_and_restrictions": "not_verified",
-          "application_window": "not_verified",
-          "profile_target": "not_verified",
-          "v5_copy_and_image": "not_verified",
-          "publisher_validate_entry": "not_run"
-        },
-        "status": "unreviewed",
-        "requires_official_source_review": true,
-        "approved_for_queue": false,
-        "meta_posted": false
-      },
-      {
         "notice_id": "a306979",
-        "suggested_slot": "2026-11-30T08:00:00+09:00",
+        "suggested_slot": "2026-11-30T12:00:00+09:00",
         "draft_text": "한국공정거래조정원 채용 공고를 확인해 보세요.\n\n모집 공고: 한국공정거래조정원 2026년 제5차 기간제 근로자 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-01 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=306979",
         "source_post_sha256": "4f0d6d0951b709dda8852e8f9a248218a486031b8652e90f413bfe85f5484aa0",
@@ -2445,7 +2290,7 @@
       },
       {
         "notice_id": "a307310",
-        "suggested_slot": "2026-11-30T12:00:00+09:00",
+        "suggested_slot": "2026-11-30T16:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 경인권역재활병원 비정규직(대체인력) 물리치료사(1) 채용 공고(2027.1.1.)\n고용형태: 비정규직\n접수 마감: 2026-12-07 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307310",
         "source_post_sha256": "e3d9b9b3ab2dfb6391c5a6fa4806115f7c32214debabd589c47a6d5cb4537f11",
@@ -2574,7 +2419,7 @@
       },
       {
         "notice_id": "a307313",
-        "suggested_slot": "2026-11-30T16:00:00+09:00",
+        "suggested_slot": "2026-11-30T20:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 경인권역재활병원 비정규직(대체인력) 작업치료사 채용 공고(2027.1.4.)\n고용형태: 비정규직\n접수 마감: 2026-12-07 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307313",
         "source_post_sha256": "7199fd016df68e14001673be4b1bbd5debcf77aa5a64a3283315664eb7f65397",
@@ -2700,52 +2545,33 @@
         "requires_official_source_review": true,
         "approved_for_queue": false,
         "meta_posted": false
-      },
-      {
-        "notice_id": "a307343",
-        "suggested_slot": "2026-11-30T20:00:00+09:00",
-        "draft_text": "한국장애인고용공단 채용 공고를 확인해 보세요.\n\n모집 공고: [한국장애인고용공단 경기남부직업능력개발원] 특정업무직(경비원) 채용\n고용형태: 무기계약직,비정규직\n접수 마감: 2026-12-04 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
-        "source_post_sha256": "8e2b068594396c6c5005595757b075bd73248d46d6d8f70391116441b70d7349",
-        "source_detail_sha256": "2bf7a9dacc427a8827bede5f65aa426678534f1b8c40a6a99919dee918b0f968",
-        "application_evidence_for_review": "접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지",
-        "application_source_ref": "alio-detail.json#307343/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00",
-        "recruiting_unit_for_review": {
-          "title": null,
-          "count": null,
-          "scope": "unit_count_unconfirmed",
-          "verification_status": "not_verified"
-        },
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "(1) 공통자격\r\n○ 국가공무원법 제33조에 저촉되지 않는 자\r\n○ 학력은 제한 없으며, 연령은 공단 정년규정에 따름 (만 65세)\r\n- 서류접수 마감일 기준 만 18세 이상* 및 공단 정년에 의거 만 65세 미만인 자\r\n  * 단, 친권자 또는 후견인의 동의서 제출자는 제외\r\n○ 공단「인사규정」제12조(결격사유)에 해당하지 않는 자\r\n○ 최종합격자 발표 후 임용 시 즉시 근무가능한 자, 근무 불가능 시 합격 취소\r\n\r\n(2) 필수자격\r\n○ 일반경비원 신임교육 이수자로 주/야간 교대근무가 가능한 자\r\n\r\n- 채용 당시「경비업법」제13조제2항에 따른 일반경비원 신임교육을 받은 지 3년이 지나지 않은 사람\r\n\r\n○ 일반경비원 신임교육 이수요건 제외 대상(「경비업법 시행령」제18조2항)\r\n- 일반경비원 또는 특수경비원 신임교육을 받은 사람으로서 채용 전 3년 이내에 경비 업무에 종사한 경력이 있는 사람\r\n-「경찰공무원법」에 따른 경찰공무원으로 근무한 경력이 있는 사람\r\n-「대통령 등의 경호에 관한 법률」에 따른 경호공무원 또는 별정직공무원으로 근무한 경력이 있는 사람\r\n-「군인사법」에 따른 부사관 이상으로 근무한 경력이 있는 사람\r\n- 경비지도사 자격이 있는 사람\r\n\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
-          "hireTypeNmLst": "무기계약직,비정규직",
-          "prefCn": "○ 독립유공자 예우에 관한 법률 제16조, 국가유공자 등 예우 및 지원에 관한 법률 제29조, 5.18 민주유공자 예우에 관한 법률 제22조, 특수임무유공자 예우 및 단체설립에 관한 법률 제24조 및 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률, 보훈보상대상자 지원에 관한 법률에 의한 취업지원대상자(전형 단계마다 만점의 5%, 10% 가점 부여)\r\n○ 장애인고용촉진 및 직업재활법에 따른 장애인(전형 단계마다 만점의 5%, 10%가점 부여)\r\n※ 중·경증 여부는 장애인고용촉진 및 직업재활법 시행령 제3조, 제4조에 따르며, 경증장애인 5%, 중증장애인 10% 가점 부여\r\n○ 상기 우대사항 중 2개 이상의 우대 조건이 중복되는 경우에는 본인에게 유리한 것 하나만을 가산 적용\r\n\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
-          "recrutNope": "4",
-          "recrutSe": "R2030",
-          "scrnprcdrMthdExpln": "가. 접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지\r\n나. 접수방법: 전자메일 접수만 가능(방문, 우편접수 불가)\r\n※ 접수마감일 18:00까지 전자메일 접수분에 한하며, 서류제출 후 유선확인 요망\r\n(이메일 주소) choi0413@kead.or.kr\r\n※ 이메일 제목\r\n-‘특정업무직(경비원) 응시원서(성명)’\r\n(전화번호) 031-8058-4218\r\n- 서류심사 및 결과발표: 2026.12.08.(화)\r\n※ 채용예정인원의 5배수 선발\r\n- 증빙서류 제출기간: 2026.12.08.(화) ~ 2026.12.10.(목)\r\n※ 자격 및 경력사항, 취업지원대상자 및 장애인 증빙 자료 등\r\n다. 면접시험\r\n- 일시 및 장소: 2026.12.10.(목) , 경기남부직업능력개발원 회의실\r\n- 평가기준: 면접점수(100)\r\n라. 최종합격자 발표: 2026.12.11.(금) 예정, 개별통보\r\n마. 임용예정일: 2027.01.01.(금)\r\n\r\n※ 상기일정은 기관 사정으로 변동 될 수 있음\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
-          "workRgnNmLst": "경기"
-        },
-        "required_review": {
-          "official_notice_and_attachments": "not_verified",
-          "recruiting_unit_and_headcount": "not_verified",
-          "employment_type": "not_verified",
-          "eligibility_and_restrictions": "not_verified",
-          "application_window": "not_verified",
-          "profile_target": "not_verified",
-          "v5_copy_and_image": "not_verified",
-          "publisher_validate_entry": "not_run"
-        },
-        "status": "unreviewed",
-        "requires_official_source_review": true,
-        "approved_for_queue": false,
-        "meta_posted": false
       }
     ],
     "official_source_alternatives": [
+      {
+        "notice_id": "a307046",
+        "status": "unreviewed",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307046",
+        "source_post_sha256": "4a42dcacbfdcb08b81995a24ff5ad83ac952b650a968337bc0c2ed160c640b54",
+        "source_detail_sha256": "a94cf2038ef16f21fc022506dc5077491c81cb5a3695eeefc36007bc937d9f6a",
+        "suggested_slot": null
+      },
+      {
+        "notice_id": "a307021",
+        "status": "unreviewed",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307021",
+        "source_post_sha256": "6ea327e28839e3746a07ab51e50f955dd2125bb16b327665c9989831db534c5c",
+        "source_detail_sha256": "908f14dbf446b9c41e69ce8dec00ccda6fb86424b342633d24aa3f11a95d8e9d",
+        "suggested_slot": null
+      },
+      {
+        "notice_id": "a307343",
+        "status": "unreviewed",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+        "source_post_sha256": "8e2b068594396c6c5005595757b075bd73248d46d6d8f70391116441b70d7349",
+        "source_detail_sha256": "2bf7a9dacc427a8827bede5f65aa426678534f1b8c40a6a99919dee918b0f968",
+        "suggested_slot": null
+      },
       {
         "notice_id": "a307324",
         "status": "unreviewed",
@@ -2761,19 +2587,10 @@
         "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
         "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
         "suggested_slot": null
-      },
-      {
-        "notice_id": "a307565",
-        "status": "unreviewed",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307565",
-        "source_post_sha256": "02d55f5750529edc0a6fe6168a3a80a1faed33e74d0542a5fbb446d4cbd82266",
-        "source_detail_sha256": "917ffe360f9483cc8ce4ec311d26d97237b53d72cc1e0e0aa3dcf89b906b0c1a",
-        "suggested_slot": null
       }
     ],
     "slot_coverage": {
       "requested_slots": [
-        "2026-11-29T16:00:00+09:00",
         "2026-11-29T20:00:00+09:00",
         "2026-11-30T08:00:00+09:00",
         "2026-11-30T12:00:00+09:00",
@@ -2781,7 +2598,6 @@
         "2026-11-30T20:00:00+09:00"
       ],
       "draft_slots": [
-        "2026-11-29T16:00:00+09:00",
         "2026-11-29T20:00:00+09:00",
         "2026-11-30T08:00:00+09:00",
         "2026-11-30T12:00:00+09:00",
@@ -2802,7 +2618,7 @@
     "records": [
       {
         "notice_id": "a307361",
-        "suggested_slot": "2026-11-29T16:00:00+09:00",
+        "suggested_slot": "2026-11-29T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -2813,7 +2629,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:28.241080+09:00",
+          "checked_at": "2026-11-29T06:58:38.713195+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2825,7 +2641,7 @@
       },
       {
         "notice_id": "a307039",
-        "suggested_slot": "2026-11-29T16:00:00+09:00",
+        "suggested_slot": "2026-11-29T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307039",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -2836,7 +2652,7 @@
           "sha256": "d6c5184604f059ece96a96bcf14ffac6f72b0904a3cb223d0bfd2fd3319ff867",
           "size_bytes": 9246,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:28.144394+09:00",
+          "checked_at": "2026-11-29T06:58:38.852435+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2848,7 +2664,7 @@
       },
       {
         "notice_id": "a307280",
-        "suggested_slot": "2026-11-29T16:00:00+09:00",
+        "suggested_slot": "2026-11-29T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307280",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -2859,7 +2675,7 @@
           "sha256": "659e4d750e04be368792caa3cf2d486bb513ad83912a55db5d147314e1a3259f",
           "size_bytes": 11352,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:28.368245+09:00",
+          "checked_at": "2026-11-29T06:58:39.000188+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2871,7 +2687,7 @@
       },
       {
         "notice_id": "a307413",
-        "suggested_slot": "2026-11-29T20:00:00+09:00",
+        "suggested_slot": "2026-11-30T08:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307413",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -2882,7 +2698,7 @@
           "sha256": "c8e6c393b18f4dd4bc89693364e166279bbb645e22698468aced7ca084aa36ac",
           "size_bytes": 10808,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:28.410301+09:00",
+          "checked_at": "2026-11-29T06:58:38.536220+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2893,31 +2709,8 @@
         "draft_text_has_notice": true
       },
       {
-        "notice_id": "a307046",
-        "suggested_slot": "2026-11-29T20:00:00+09:00",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307046",
-        "evidence_status": "bytes_fetched_for_review",
-        "semantic_review": "required",
-        "publisher_validate_entry": "not_run",
-        "source": {
-          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307046",
-          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307046",
-          "sha256": "02e7a9cc4ee2ad308143aa7833282c3cf9944743712614804970cc165ea90931",
-          "size_bytes": 12777,
-          "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:30.434786+09:00",
-          "pdf_magic_valid": false,
-          "text_available": true,
-          "official_page_title": "잡알리오",
-          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 한국도로공사서비스(주) 광주전남권역본부 기간제근로자 채용 공고 2026.11.16 / 진행중 공공기관 채용정보 기관명 한국도로공사서비스(주) 표준직무(NCS) 운전.운송 고용형태 비정규직 학력정보 학력무관 채용구분 신입 근무지 전남광주 근무분야 기타(수납원) 채용인원 96 우대조건 취업지원대상자, 장애인 등(세부내용 공고문 첨부파일 참고) 공고기간 26.11.16 ~ 26.11.30 응시자격 ㅇ학력·성별·연령 : 제한없음(단, 당사 규정에 따른 채용공고일 기준 만 65세미만인 자에 한함) ㅇ기관 인사규정 제5조의 결격사유에 해당되지 아니한 자 ※ 자세한 사항은 첨부파일의 채용 공고문을 참조 결격사유 제5조 (결격사유) 다음 각 호의 어느 하나에 해당하는 자는 직원으로 채용될 수 없다. 1. 피성년후견인 또는 피한정후견인 2. 파산자로서 복권되지 않은 자 3. 금고 이상의 형을 받고 집행이 종료되거나 집행을 받지 아니하기로 확정된 후 5년이 경과되지 않은 자 4. 금고 이상의 형을 받고 그 집행유예의 기간이 만료된 날로부터 2년이 경과되지 않은 자 5. 금고 이상의 형의 선고유예를 받은 경우 그 선고유예 기간 중에 있는 자 6. 법원의 판결 또는 법률에 의하여 자격이 상실 또는 정지된 자 7. 국가, 공공기관이나 기업체에서 징계해고된 후 5년이 경과하지 아니한 자 8. 부정한 방법으로 채용되어 그 채용이 취소된 경우 취소된 날부터 5년이 지나지 않은 자 9. 병역의무를 기피한 자 10. 임직원의 배우자 또는 8촌 이내의 혈족 및 4촌 이내의 인척. 다만, 공개채용에 의한 경우는 제외한다. 11. 「부패방지 및 국민권익위원회 설치와 운영에 관한 법률」제82조에서 규정한 비위면직자 등의 취업 제한 사유에 해당하는 사람 12. 법령 등에 따라 실시한 건강진단 등에서 채용 예정 분야의 업무수행이 어렵다고 판정된 자 13. 입사 시 제출서류(입사원서, 이력서, 주민등록등본, 기타 각종 증명서)의 주요 사항을 허위로 기재한 자 14. 기타 사회통념상 채용이 곤란하다고 인정되는 자 15. 「성폭력범죄의 처벌 등에 관한 특례법」제2조에 규정된 죄를 범한 자로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 자 16. 미성년자에 대한 다음 각 목의 어느 하나에 해당하는 죄를 저질러 파면ㆍ해임되거나 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 자(집행유예를 선고받은 후 그 집행유예기간이 경과한 자를 포함한다) 가. 「성폭력범죄의 처벌 등에 관한 특례법」제2조에 따른 성폭력범죄 나. 「아동ㆍ청소년의 성보호에 관한 법률」제2조 제2호에 따른 아동ㆍ청소년대상 성범죄 전형절차/방법 ㅇ원서접수 - 접수방법 : E-mail접수 (sjh112811@exservice.co.kr) - 접수기간 : 2026.11.16.(월)~2026.11.30.(월) 예정 - 제출내용 : 입사지원서, 개인정보활용동의서, 부가가점 해당사항 기입(취업지원대상자, 장애인 등) ㅇ서류전형 - 선발예정인원 : 채용예정인원의 3배수 이내 - 전형일자 : 2026.12.3.(목) 예정 - 선발기준 : 서류심사결과 고득점자순 - 합격자 발표 : 2026.12.7.(월) 예정 (합격자에 한하여 개별통보) ㅇ 면접전형 - 대 상 : 서류전형 합격자 - 전형일자 : 2026.12.8.(화)~2026.12.10.(목) 예정 - 평가항목 : 당사 업무수행에 필요한 직무역량 등 - 면접장소 : 서류전형 합격자대상 개별안내 예정 ㅇ 최종합격자 결정 - 최종합격자 발표 : 2026.12.14.(월) 예정 (합격자에 한하여 개별통보) - 선발인원 : 채용예정인원의 1배수 이내 - 선발기준 : 면접전형 평가점수 고득점자순 - 동점자 처리 : ① 취업지원대상자, ② 장애인, ③ 서류전형 고득점자 - 예비합격자 운영 : 선발인원의 2배수이내 (최종합격 발표시 순위 개별 공개예정) * 예비합격자 유효기간 : 최종합격자의 발표일로부터 3개월 - 이의신청기간 : 최종합격자 발표일로부터 15일간 ※ 자세한 내용은 첨부파일의 채용 공고문 참조 우대내용 기관 채용 전형 부가가점표(붙임2) 기재사항 해당자 ※ 자세한 내용은 첨부파일의 채용 공고문 참조 전형단계별 채용정보 수납원 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 채용 공고문.pdf 입사지원서 붙임3. 입사지원서.hwp 직무기술서 붙임5. 직무기술서.pdf 기타 첨부파일 입사지원서 등.zip 미첨부 사유 원문 URL https://www.exservice.co.kr/boad/bd_recruit/egoread.php?bd=1&itm=&txt=&pg=1&seq=4899 클립보드에 주소가 복사 되었습니다."
-        },
-        "text_requires_independent_review": true,
-        "notice_body_has_text": true,
-        "draft_text_has_notice": true
-      },
-      {
         "notice_id": "a307396",
-        "suggested_slot": "2026-11-29T20:00:00+09:00",
+        "suggested_slot": "2026-11-30T08:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307396",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -2928,7 +2721,7 @@
           "sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
           "size_bytes": 11152,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:30.445341+09:00",
+          "checked_at": "2026-11-29T06:58:40.527185+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2939,27 +2732,50 @@
         "draft_text_has_notice": true
       },
       {
-        "notice_id": "a307565",
-        "suggested_slot": null,
-        "official_url": "https://www.rch.or.kr/web/rchyoungju/file/image/uu/1b23f8f3df8e4e3395e5715bffeace1e",
+        "notice_id": "a307326",
+        "suggested_slot": "2026-11-30T08:00:00+09:00",
+        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
         "publisher_validate_entry": "not_run",
         "source": {
-          "url": "https://www.rch.or.kr/web/rchyoungju/file/image/uu/1b23f8f3df8e4e3395e5715bffeace1e",
-          "final_url": "https://www.rch.or.kr/web/rchyoungju/file/image/uu/1b23f8f3df8e4e3395e5715bffeace1e",
-          "sha256": "ba0dc867feb9032fdb3929bc8c9157f2472941bc9ed5f50343d190e038f291c9",
-          "size_bytes": 209066,
-          "content_type": "image/png;charset=utf-8",
-          "checked_at": "2026-11-29T06:00:29.663494+09:00",
+          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+          "sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
+          "size_bytes": 9310,
+          "content_type": "text/html;charset=utf-8",
+          "checked_at": "2026-11-29T06:58:40.484083+09:00",
           "pdf_magic_valid": false,
-          "text_available": false,
-          "official_page_title": null,
-          "visible_text_excerpt": null
+          "text_available": true,
+          "official_page_title": "잡알리오",
+          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 [KDI국제정책대학원] 2026년 제12차 인턴 직원 채용 공고(교육행정) 2026.11.23 / 진행중 공공기관 채용정보 기관명 KDI국제정책대학원 표준직무(NCS) 교육.자연.사회과학 고용형태 비정규직 학력정보 학력무관 채용구분 신입+경력 근무지 세종 근무분야 행정직,계약직 채용인원 1 우대조건 국가유공자, 장애인, 비수도권 및 이전지역 인재 공고기간 26.11.23 ~ 26.12.08 응시자격 가. 「국가공무원법」 제33조 각 호에 해당하지 아니한 자 나. 법률에 의하여 공민권이 정지 또는 박탈되지 아니한 자 다. 병역법 제76조(병역의무 불이행자에 대한 제재)에서 정한 병역의무 불이행 사실이 없는자 라. 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 제82조 제1항 각 호에 해당하지 아니한 자 마. 최근 5년 이내 공공기관에서 부정한 방법으로 채용되어 채용이 취소된 사실이 없는 자 바. 해외여행에 결격사유가 없는 자 사. 청년고용법시행령 제2조에 해당하는 자(만34세 이하) 아. 임용일부터 전일제 근무 가능한 자 결격사유 가. 채용비리 입사자(부정청탁으로 입사한 자 포함), 결격사유가 확인된 자는 그 사실이 확인된 즉시 합격 취소 또는 입사 이후에도 징계해고 또는 직 권면직 처리합니다. 나. 허위기재 또는 기재착오, 증빙서류 미제출 등에 따른 불이익은 응시자 본인의 책임이며, 기재내용이 사실과 다를 경우 합격을 취소할 수 있습니다 전형절차/방법 가. 원서접수: 2026.11.23.(월) ~ 2026.12.08.(화) 나. 서류전형: 2026.12.09.(수) ~ 2026.12.16.(수) 다. 면접전형: 2026.12.17.(목) ~ 2026.12.28.(월) 라. 임용(예정):2027.01.04.(월) ~ 2027.01.08.(금) 우대내용 [붙임] 직무기술서 참고 전형단계별 채용정보 교육행정(입학팀) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 (12차 인턴) 채용 공고문.pdf 입사지원서 직무기술서 (12차 인턴) 직무기술서.pdf 기타 첨부파일 미첨부 사유 입사지원서의 경우, 채용사이트 직접 지원으로 미첨부 원문 URL https://kdischool.recruiter.co.kr 클립보드에 주소가 복사 되었습니다."
         },
         "text_requires_independent_review": true,
-        "notice_body_has_text": false,
-        "draft_text_has_notice": false
+        "notice_body_has_text": true,
+        "draft_text_has_notice": true
+      },
+      {
+        "notice_id": "a306979",
+        "suggested_slot": "2026-11-30T12:00:00+09:00",
+        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=306979",
+        "evidence_status": "bytes_fetched_for_review",
+        "semantic_review": "required",
+        "publisher_validate_entry": "not_run",
+        "source": {
+          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=306979",
+          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=306979",
+          "sha256": "ab221824163ce36666f053ab9e956a0538edfe77459b5fa0d5f64013fa68fa5e",
+          "size_bytes": 17367,
+          "content_type": "text/html;charset=utf-8",
+          "checked_at": "2026-11-29T06:58:40.593288+09:00",
+          "pdf_magic_valid": false,
+          "text_available": true,
+          "official_page_title": "잡알리오",
+          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 한국공정거래조정원 2026년 제5차 기간제 근로자 채용 공고 2026.11.16 / 진행중 공공기관 채용정보 기관명 한국공정거래조정원 표준직무(NCS) 경영.회계.사무,정보통신,연구 고용형태 비정규직 학력정보 학력무관,석사 채용구분 신입 근무지 서울 근무분야 행정직,사무직,연구직,전산직,계약직 채용인원 6 우대조건 [공통] ㅇ 장애인 등 취업보호(지원)대상자, [경쟁영향평가 석사급 연구 전문인력(석사급 제한경쟁)] ㅇ 경제학, 법학 관련 박사학위 소지자 ㅇ 「변호사법」 제4조에 따른 변호사 자격증 소지자, [정보화 전문인력(정보화 제한경쟁)] ㅇ AI챔피언 인증(블랙·블루·그린) 보유자 ㅇ AICE Associate, 데이터분석전문가(ADP), 빅데이터분석기사 자격 보유자, [가맹점주 단체등록 심사 전문인력(가맹거래사 제한경쟁)] ㅇ 가맹거래사 취득 후 관련 업무 경험 1년 이상 보유자 ㅇ Excel 등 MS Office 활용 능력 우수한 경우, 정보처리·사무자동화, 컴퓨터활용능력, MOS, ITQ 등 OA 관련 자격 보유자, [가맹점주 단체등록 심사 업무지원 인력] ㅇ Excel 등 MS Office 활용 능력 우수한 경우, 정보처리·사무자동화, 컴퓨터활용능력, MOS, ITQ 등 OA 관련 자격 보유자 공고기간 26.11.16 ~ 26.12.01 응시자격 [공통] ㅇ 성별, 연령 제한 없음 - 단, 채용예정일 기준 우리 원 인사규정상 정년(만 60세) 미만인 자 ㅇ 병역의무대상자의 경우 군필자 또는 면제자 ㅇ 우리 원 인사규정에 의한 채용결격사유에 해당되지 않는 자 ※ 채용결격사유(우리 원 인사규정 제10조)* - 국가공무원법 제33조 각 호의 어느 하나에 해당하는 자 - 병역법에 의한 병역기피자 -「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」제82조에 따른 비위면직자 등 취업제한 적용을 받는 자 ㅇ 2027. 1. 25.(월)부터 근무 가능한 자 * 특정 신체적 조건이 필요하지 않은 직무로 신체검사 생략 및 채용결격사유 내 미포함 [경쟁영향평가 석사급 연구 전문인력(석사급 제한경쟁)] ㅇ (필수) 경제학, 법학, 정책학, 행정학 석사학위 소지자 또는 2027년 1월(근무개시 예정일)이전 동 학위 취득 예정자* * 2027년 1월(근무개시 예정일) 이전 학위 미취득 시 합격 취소 [정보화 전문인력(정보화 제한경쟁)] ㅇ (필수) 아래 자격 중 1개 이상 보유자 또는 정보화 관련 업무 6개월 이상 경력자 - 정보통신·정보보안 기사 또는 산업기사 - 사무자동화 기사 또는 산업기사 - 정보처리 기사 또는 산업기사 - 국제공인정보시스템 감사사(CISA) - 국제공인정보시스템 보안전문가(CISSP) [가맹점주 단체등록 심사 전문인력(가맹거래사 제한경쟁)] ㅇ (필수) 가맹거래사 [가맹점주 단체등록 심사 업무지원 인력] ㅇ 제한 없음 결격사유 ㅁ 채용결격사유(우리 원 인사규정 제10조) ㅇ 국가공무원법 제33조 각 호의 어느 하나에 해당하는 자 ㅇ 병역법에 의한 병역기피자 ㅇ 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 제82조에 따른 비위면직자 등의 취업제한 적용을 받는 자 * 특정 신체적 조건이 필요하지 않은 직무로 신체검사 생략 및 채용결격사유 내 미포함 전형절차/방법 ㅁ 원서접수 : 2026. 11. 16.(월) ~ 2026. 12. 1.(화) ㅇ 온라인 지원 : https://kofair.fairyhr.com/ ※ 2026. 12. 1.(화) 낮 12:00 접수마감 (최종제출 기준) ㅁ 서류전형(예정) : 2026. 12. 2.(수) ~ 2026. 12. 22.(화) ㅇ 심사대상 : 응시자 전원 ㅇ 심사내용 : 자격사항, 교육사항, 경력사항, 자기소개서 평가 ㅇ 선발인원 : 부문별 채용예정인원 5배수 범위 내 ※ 서류전형 만점의 60%미만 득점자는 후순위 전형 제외 ㅇ 합격자 발표 : 2026. 12. 22.(화) 예정 - 문자 및 채용 누리집 내 개별통지 ㅁ 면접전형(예정) : 2026. 12 28.(월) ~ 2026. 12. 30.(수) 중 1일 ㅇ 심사대상 : 서류전형 합격자 ㅇ 심사내용 : 경험면접, 상황면접, 자기소개서 기반 인성면접 실시(다대다) - 배점: 직업기초능력(10점), 직무수행능력(10점), 인성 및 태도(10점) ㅇ 선발인원 : 부문별 채용예정인원 1배수 ※ 면접전형 만점의 60%미만 득점자는 채용대상 제외 ㅇ 면접일정 및 장소는 서류전형 합격자 발표 시 개별공지 ㅁ 채용서류 진위여부확인 : 면접 후 ~ 2027. 1. 5.(화) ㅇ 입사지원서 기재사항 점검, 서류 진위여부 확인 및 기관 경력 조회(경력회보서 회신) 실시 ㅁ 채용점검위원회 : 2027. 1. 8.(금) ~ 2027. 1. 11.(월) ㅇ 당해 채용의 관계법령 준수여부 및 내부규정 이행여부 점검 ㅇ 채용점검위원회 심의결과 특이사항 없을 경우 합격자 발표 ㅁ 최종합격자 발표 : 별도 공지 ㅇ 개별공지 : 2027. 1. 18.(월) 예정 ㅇ 채용예정일: 2027. 1. 25.(월) ※ 기관 사정에 따라 단계별 전형일정 등 변경 시 별도 공지예정 우대내용 [공통] ㅁ 취업보호(지원) 대상자별 가점비율 내역 - 각 전형절차별 만점 기준으로 매 전형에 가점 적용 ㅇ 「국가유공자 등 예우 및 지원에 관한 법률」 제29조 : 5∼10% ㅇ 「독립유공자 예우에 관한 법률」 제16조 : 5∼10% ㅇ 「보훈보상대상자 지원에 관한 법률」 제33조 : 5∼10% ㅇ 「고엽제후유의증 등 환자지원 및 단체설립에 관한 법률」 제7조의9 : 5∼10% ㅇ 「5·18 민주유공자 예우 및 단체설립에 관한 법률」 제20조 : 5∼10% ㅇ 「특수임무유공자 예우 및 단체설립에 관한 법률」 제19조 : 5∼10% ㅇ 「장애인고용촉진 및 직업재활법」 제2조 및 시행령 제3조 : 5% ※ 보훈대상자는 중복 가점사항이 있는 경우 가장 유리한 가점비율 1개만 인정하되, 「국가유공자 등 예우 및 지원에 관한 법률」 제31조 제3항에 근거하여 가점합격자가 발생하지 않을 수 있음 ※ 보훈대상자의 가점 비율은 지원자 본인이 국가보훈부 등에서 확인하여 기재하고, 채용공"
+        },
+        "text_requires_independent_review": true,
+        "notice_body_has_text": true,
+        "draft_text_has_notice": true
       },
       {
         "notice_id": "a307324",
@@ -2971,10 +2787,10 @@
         "source": {
           "url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
           "final_url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
-          "sha256": "868f4b9c372ad32722a93c8103e7b938db32aaf406ecce5254eae888f584e25a",
+          "sha256": "d23892cc8a10812256a91450e0ad2bfceaf79086ac6efcdfb23b9b0c60d7f2ce",
           "size_bytes": 238552,
           "content_type": "text/html; charset=utf-8",
-          "checked_at": "2026-11-29T06:00:30.530544+09:00",
+          "checked_at": "2026-11-29T06:58:42.158434+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "공단소개 > 뉴스룸 > 공지사항 | 한국장애인고용공단",
@@ -3066,8 +2882,8 @@
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-11-29T06:00:30.638370+09:00",
-    "window_start": "2026-11-26T21:00:30.638370+00:00",
+    "checked_at": "2026-11-29T06:58:42.276543+09:00",
+    "window_start": "2026-11-26T21:58:42.276543+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
