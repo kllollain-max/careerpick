@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-29T07:57:25.191263+09:00",
-  "run_id": "46199163365",
+  "captured_at": "2026-11-29T08:24:36.906421+09:00",
+  "run_id": "46201431303",
   "source_commit": "4a6f3fece4e98244dbc952d5bcab6ce9b5838502",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-11-29T07:57:18.009742+09:00",
+    "time": "2026-11-29T08:24:28.028396+09:00",
     "future_slots": [
-      "2026-11-29T08:00:00+09:00",
       "2026-11-29T12:00:00+09:00",
       "2026-11-29T16:00:00+09:00",
       "2026-11-29T20:00:00+09:00",
       "2026-11-30T08:00:00+09:00",
       "2026-11-30T12:00:00+09:00",
       "2026-11-30T16:00:00+09:00",
-      "2026-11-30T20:00:00+09:00"
+      "2026-11-30T20:00:00+09:00",
+      "2026-12-01T08:00:00+09:00"
     ],
     "next_media": "IMAGE",
     "promoted": [],
@@ -187,15 +187,16 @@
     "queue_sha": "bae4bd214b6322b80ca14398242fc0b453c27efc",
     "staged_sha": "b4b1b52b8b00581e25a3750ea18ef4517b99f8b7",
     "promoted_count": 0,
-    "approved_supply_count": 3,
+    "approved_supply_count": 2,
     "inventory_target": 8,
-    "inventory_shortfall": 5,
+    "inventory_shortfall": 6,
     "replenishment_required": true,
     "invalid_ready_entries": [],
-    "pending_active_slots": [],
-    "media_forecast_conditional_on_active_slot": false,
+    "pending_active_slots": [
+      "2026-11-29T08:00:00+09:00"
+    ],
+    "media_forecast_conditional_on_active_slot": true,
     "approved_future_slots": [
-      "2026-11-29T08:00:00+09:00",
       "2026-11-29T12:00:00+09:00",
       "2026-11-29T16:00:00+09:00"
     ],
@@ -204,7 +205,8 @@
       "2026-11-30T08:00:00+09:00",
       "2026-11-30T12:00:00+09:00",
       "2026-11-30T16:00:00+09:00",
-      "2026-11-30T20:00:00+09:00"
+      "2026-11-30T20:00:00+09:00",
+      "2026-12-01T08:00:00+09:00"
     ],
     "next_slot_missing": false,
     "source_candidate_count": 20,
@@ -215,7 +217,8 @@
         "2026-11-30T08:00:00+09:00",
         "2026-11-30T12:00:00+09:00",
         "2026-11-30T16:00:00+09:00",
-        "2026-11-30T20:00:00+09:00"
+        "2026-11-30T20:00:00+09:00",
+        "2026-12-01T08:00:00+09:00"
       ],
       "candidate_notice_ids": [
         "a307361",
@@ -1143,7 +1146,8 @@
       "2026-11-30T08:00:00+09:00",
       "2026-11-30T12:00:00+09:00",
       "2026-11-30T16:00:00+09:00",
-      "2026-11-30T20:00:00+09:00"
+      "2026-11-30T20:00:00+09:00",
+      "2026-12-01T08:00:00+09:00"
     ],
     "candidate_notice_ids": [
       "a307361",
@@ -2542,6 +2546,92 @@
         "requires_official_source_review": true,
         "approved_for_queue": false,
         "meta_posted": false
+      },
+      {
+        "notice_id": "a307343",
+        "suggested_slot": "2026-12-01T08:00:00+09:00",
+        "draft_text": "한국장애인고용공단 채용 공고를 확인해 보세요.\n\n모집 공고: [한국장애인고용공단 경기남부직업능력개발원] 특정업무직(경비원) 채용\n고용형태: 무기계약직,비정규직\n접수 마감: 2026-12-04 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+        "source_post_sha256": "8e2b068594396c6c5005595757b075bd73248d46d6d8f70391116441b70d7349",
+        "source_detail_sha256": "2bf7a9dacc427a8827bede5f65aa426678534f1b8c40a6a99919dee918b0f968",
+        "application_evidence_for_review": "접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지",
+        "application_source_ref": "alio-detail.json#307343/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00",
+        "recruiting_unit_for_review": {
+          "title": null,
+          "count": null,
+          "scope": "unit_count_unconfirmed",
+          "verification_status": "not_verified"
+        },
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "(1) 공통자격\r\n○ 국가공무원법 제33조에 저촉되지 않는 자\r\n○ 학력은 제한 없으며, 연령은 공단 정년규정에 따름 (만 65세)\r\n- 서류접수 마감일 기준 만 18세 이상* 및 공단 정년에 의거 만 65세 미만인 자\r\n  * 단, 친권자 또는 후견인의 동의서 제출자는 제외\r\n○ 공단「인사규정」제12조(결격사유)에 해당하지 않는 자\r\n○ 최종합격자 발표 후 임용 시 즉시 근무가능한 자, 근무 불가능 시 합격 취소\r\n\r\n(2) 필수자격\r\n○ 일반경비원 신임교육 이수자로 주/야간 교대근무가 가능한 자\r\n\r\n- 채용 당시「경비업법」제13조제2항에 따른 일반경비원 신임교육을 받은 지 3년이 지나지 않은 사람\r\n\r\n○ 일반경비원 신임교육 이수요건 제외 대상(「경비업법 시행령」제18조2항)\r\n- 일반경비원 또는 특수경비원 신임교육을 받은 사람으로서 채용 전 3년 이내에 경비 업무에 종사한 경력이 있는 사람\r\n-「경찰공무원법」에 따른 경찰공무원으로 근무한 경력이 있는 사람\r\n-「대통령 등의 경호에 관한 법률」에 따른 경호공무원 또는 별정직공무원으로 근무한 경력이 있는 사람\r\n-「군인사법」에 따른 부사관 이상으로 근무한 경력이 있는 사람\r\n- 경비지도사 자격이 있는 사람\r\n\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
+          "hireTypeNmLst": "무기계약직,비정규직",
+          "prefCn": "○ 독립유공자 예우에 관한 법률 제16조, 국가유공자 등 예우 및 지원에 관한 법률 제29조, 5.18 민주유공자 예우에 관한 법률 제22조, 특수임무유공자 예우 및 단체설립에 관한 법률 제24조 및 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률, 보훈보상대상자 지원에 관한 법률에 의한 취업지원대상자(전형 단계마다 만점의 5%, 10% 가점 부여)\r\n○ 장애인고용촉진 및 직업재활법에 따른 장애인(전형 단계마다 만점의 5%, 10%가점 부여)\r\n※ 중·경증 여부는 장애인고용촉진 및 직업재활법 시행령 제3조, 제4조에 따르며, 경증장애인 5%, 중증장애인 10% 가점 부여\r\n○ 상기 우대사항 중 2개 이상의 우대 조건이 중복되는 경우에는 본인에게 유리한 것 하나만을 가산 적용\r\n\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
+          "recrutNope": "4",
+          "recrutSe": "R2030",
+          "scrnprcdrMthdExpln": "가. 접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지\r\n나. 접수방법: 전자메일 접수만 가능(방문, 우편접수 불가)\r\n※ 접수마감일 18:00까지 전자메일 접수분에 한하며, 서류제출 후 유선확인 요망\r\n(이메일 주소) choi0413@kead.or.kr\r\n※ 이메일 제목\r\n-‘특정업무직(경비원) 응시원서(성명)’\r\n(전화번호) 031-8058-4218\r\n- 서류심사 및 결과발표: 2026.12.08.(화)\r\n※ 채용예정인원의 5배수 선발\r\n- 증빙서류 제출기간: 2026.12.08.(화) ~ 2026.12.10.(목)\r\n※ 자격 및 경력사항, 취업지원대상자 및 장애인 증빙 자료 등\r\n다. 면접시험\r\n- 일시 및 장소: 2026.12.10.(목) , 경기남부직업능력개발원 회의실\r\n- 평가기준: 면접점수(100)\r\n라. 최종합격자 발표: 2026.12.11.(금) 예정, 개별통보\r\n마. 임용예정일: 2027.01.01.(금)\r\n\r\n※ 상기일정은 기관 사정으로 변동 될 수 있음\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
+          "workRgnNmLst": "경기"
+        },
+        "required_review": {
+          "official_notice_and_attachments": "not_verified",
+          "recruiting_unit_and_headcount": "not_verified",
+          "employment_type": "not_verified",
+          "eligibility_and_restrictions": "not_verified",
+          "application_window": "not_verified",
+          "profile_target": "not_verified",
+          "v5_copy_and_image": "not_verified",
+          "publisher_validate_entry": "not_run"
+        },
+        "status": "unreviewed",
+        "requires_official_source_review": true,
+        "approved_for_queue": false,
+        "meta_posted": false
+      },
+      {
+        "notice_id": "a307403",
+        "suggested_slot": "2026-12-01T08:00:00+09:00",
+        "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [수원보훈요양원] 직원(간호조무사, 요양보호사, 미화, 청년인턴) 채용\n고용형태: 정규직,무기계약직,청년인턴(체험형)\n접수 마감: 2026-12-08 17:30 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307403",
+        "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
+        "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
+        "application_evidence_for_review": "접수(공통) : 2026. 11. 24.(화) ~ 2026. 12. 8.(화) 17:30",
+        "application_source_ref": "alio-detail.json#307403/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00",
+        "recruiting_unit_for_review": {
+          "title": null,
+          "count": null,
+          "scope": "unit_count_unconfirmed",
+          "verification_status": "not_verified"
+        },
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "○ 복지기능직(간호조무사)\r\n  - 간호조무사 자격증 소지자\r\n  - 간호조무사 자격증을 취득한 후 의료법에 따른 병원급 이상 의료기관, 사회복지사업법에 따른 사회복지시설 또는 노인장기요양보험법에 따른 장기요양기관에서 간호 업무를 수행한 경력이 3년 이상인 자(각 경력 합산 가능)\r\n  - 3교대 근무가 가능한 자\r\n  - 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자\r\n\r\n○ 요양보호직(요양보호사)\r\n  - 요양보호사 자격증 소지자\r\n  - 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자\r\n  - 3교대 근무 가능한 자\r\n  - 남자의 경우 병역을 필하였거나 면제된 자\r\n\r\n○ 업무지원직(미화)-무기계약직\r\n  - 청소업무 가능자\r\n  - 학력제한 없음, 정년규정(65세)을 초과하지 않는 자\r\n  - 남자의 경우 병역을 필하였거나 면제된 자\r\n\r\n○ 청년인턴(체험형)\r\n  - 사회복지사 2급 이상 소지자\r\n  - 청년고용촉진 특별법령에 따른 만15세 이상 만34세 이하인 청년",
+          "hireTypeNmLst": "정규직,무기계약직,청년인턴(체험형)",
+          "prefCn": "○ 취업지원 대상자 : 「국가유공자 등 예우 및 지원에 관한 법률」 및 이를 준용하는 법률에 의한 취업지원 대상자 → 각 시험별 만점의 5% 또는 10%\r\n○ 장애인 : 「장애인 고용촉진 및 직업재활법」 제2조 및 시행령 제3조에 따른 장애인 → 각 시험별 만점의 10%\r\n○ 기초생활 수급자 : 「국민기초생활 보장법」제2조에 따른 수급자 → 필기시험 만점의 5%\r\n○ 한부모 가족 : 「한부모가족지원법」제5조에 따른 지원대상자에 해당하는 기간이 계속하여 2년 이상인 사람  → 필기시험 만점의 5%\r\n○ 북한이탈 주민 : 「북한이탈주민의 보호 및 정착지원에 관한 법률」제2조에 따른 북한이탈주민 → 필기시험 만점의 5%\r\n○ 다문화 가족 : 「다문화가족지원법」제2조에 따른 다문화가족의 구성원 → 필기시험 만점의 5%\r\n○ 경력단절 여성 : 「여성의 경제활동 촉진과 경력단절 예방법」제2조제1호에 따른 경력단절여성으로서 1년 이상 해당하고 있는 사람 → 필기시험 만점의 5%\r\n○ 자립준비 청년 : 「아동복지법」제38조제2항에 따른 자립지원 대상자  → 필기시험 만점의 5%\r\n○ 공단 근무 경력자 : 보훈공단의 직원(별정직, 체험형 청년인턴 제외)으로 공고일 기준 3년 내 1년 이상 근무경력을 보유한 사람 → 필기시험 만점의 5%\r\n○ 우수 청년인턴 : 보훈공단 청년인턴 3개월 이상 근무자 중 우수 청년인턴 선발자  → 필기시험 만점의 3%\r\n○ 청년인턴 : 보훈공단 청년인턴 3개월 이상 근무자  → 필기시험 만점의 2%",
+          "recrutNope": "11",
+          "recrutSe": "R2030",
+          "scrnprcdrMthdExpln": "1. 지원서 접수기간\r\n  - 공고 및 접수(공통) : 2026. 11. 24.(화) ~ 2026. 12. 8.(화) 17:30\r\n2. 지원방법\r\n  - 간호조무사, 청년인턴 : 온라인 접수\r\n  - 요양보호사, 업무지원직(미화) : 이메일, 등기우편, 방문 접수\r\n3. 서류합격자 발표(공통) : 2026. 12. 10.(목)\r\n4. 필기시험(간호조무사만 해당) : 2026. 12. 12(토) \r\n5. 필기 합격자 발표(간호조무사만 해당) : 2026. 12. 15.(화)\r\n6. 면접시험(공통) : 2026. 12. 17.(목)\r\n7. 최종 합격자 발표 : 2026. 12. 21.(월)\r\n※ 보다 자세한 사항은 붙임의 공고문 첨부파일을 확인하여 주시기 바랍니다.",
+          "workRgnNmLst": "경기"
+        },
+        "required_review": {
+          "official_notice_and_attachments": "not_verified",
+          "recruiting_unit_and_headcount": "not_verified",
+          "employment_type": "not_verified",
+          "eligibility_and_restrictions": "not_verified",
+          "application_window": "not_verified",
+          "profile_target": "not_verified",
+          "v5_copy_and_image": "not_verified",
+          "publisher_validate_entry": "not_run"
+        },
+        "status": "unreviewed",
+        "requires_official_source_review": true,
+        "approved_for_queue": false,
+        "meta_posted": false
       }
     ],
     "official_source_alternatives": [
@@ -2562,27 +2652,11 @@
         "suggested_slot": null
       },
       {
-        "notice_id": "a307343",
-        "status": "unreviewed",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
-        "source_post_sha256": "8e2b068594396c6c5005595757b075bd73248d46d6d8f70391116441b70d7349",
-        "source_detail_sha256": "2bf7a9dacc427a8827bede5f65aa426678534f1b8c40a6a99919dee918b0f968",
-        "suggested_slot": null
-      },
-      {
         "notice_id": "a307324",
         "status": "unreviewed",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307324",
         "source_post_sha256": "7530ce3170ed0d8021a7ef3ba46f74de4b1939faa67263eafaebc355cbb65a09",
         "source_detail_sha256": "5b28db9b04ef423a744d46188ca8b516635dfc6d67c37220e27da89a34088dc7",
-        "suggested_slot": null
-      },
-      {
-        "notice_id": "a307403",
-        "status": "unreviewed",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307403",
-        "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
-        "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
         "suggested_slot": null
       }
     ],
@@ -2592,14 +2666,16 @@
         "2026-11-30T08:00:00+09:00",
         "2026-11-30T12:00:00+09:00",
         "2026-11-30T16:00:00+09:00",
-        "2026-11-30T20:00:00+09:00"
+        "2026-11-30T20:00:00+09:00",
+        "2026-12-01T08:00:00+09:00"
       ],
       "draft_slots": [
         "2026-11-29T20:00:00+09:00",
         "2026-11-30T08:00:00+09:00",
         "2026-11-30T12:00:00+09:00",
         "2026-11-30T16:00:00+09:00",
-        "2026-11-30T20:00:00+09:00"
+        "2026-11-30T20:00:00+09:00",
+        "2026-12-01T08:00:00+09:00"
       ],
       "no_draft_slots": [],
       "approved_slots": [],
@@ -2626,7 +2702,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:21.615539+09:00",
+          "checked_at": "2026-11-29T08:24:32.633544+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2649,7 +2725,7 @@
           "sha256": "d6c5184604f059ece96a96bcf14ffac6f72b0904a3cb223d0bfd2fd3319ff867",
           "size_bytes": 9246,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:21.206903+09:00",
+          "checked_at": "2026-11-29T08:24:32.257611+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2672,7 +2748,7 @@
           "sha256": "659e4d750e04be368792caa3cf2d486bb513ad83912a55db5d147314e1a3259f",
           "size_bytes": 11352,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:21.196005+09:00",
+          "checked_at": "2026-11-29T08:24:32.895528+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2695,7 +2771,7 @@
           "sha256": "c8e6c393b18f4dd4bc89693364e166279bbb645e22698468aced7ca084aa36ac",
           "size_bytes": 10808,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:21.381153+09:00",
+          "checked_at": "2026-11-29T08:24:32.431853+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2718,7 +2794,7 @@
           "sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
           "size_bytes": 11152,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:22.847124+09:00",
+          "checked_at": "2026-11-29T08:24:35.891784+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2741,7 +2817,7 @@
           "sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
           "size_bytes": 9310,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:24.076886+09:00",
+          "checked_at": "2026-11-29T08:24:35.655337+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2764,7 +2840,7 @@
           "sha256": "ab221824163ce36666f053ab9e956a0538edfe77459b5fa0d5f64013fa68fa5e",
           "size_bytes": 17367,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T07:57:24.198224+09:00",
+          "checked_at": "2026-11-29T08:24:34.956926+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2784,10 +2860,10 @@
         "source": {
           "url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
           "final_url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
-          "sha256": "37f725f2df0c49bd2acdcf59bda9ea9c9ff74b4fedeec33bf4c0700a71fa7efb",
+          "sha256": "d69edb320223d548ff1c0a9fc0e5c6a40878c569cb7fb4994465eb7c8a45e8a4",
           "size_bytes": 238552,
           "content_type": "text/html; charset=utf-8",
-          "checked_at": "2026-11-29T07:57:24.182698+09:00",
+          "checked_at": "2026-11-29T08:24:35.661120+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "공단소개 > 뉴스룸 > 공지사항 | 한국장애인고용공단",
@@ -2807,13 +2883,6 @@
   },
   "publication_audit": {
     "slots": [
-      {
-        "scheduled_at": "2026-11-27T08:00:00+09:00",
-        "post_ids": [
-          "18086862605338565"
-        ],
-        "status": "recorded_publication"
-      },
       {
         "scheduled_at": "2026-11-27T12:00:00+09:00",
         "post_ids": [
@@ -2860,9 +2929,9 @@
         "status": "missing_receipt"
       }
     ],
-    "expected_slots": 8,
-    "recorded_publications": 6,
-    "receipt_success_rate": 0.75,
+    "expected_slots": 7,
+    "recorded_publications": 5,
+    "receipt_success_rate": 0.7142857142857143,
     "live_meta_verification_performed": false,
     "needs_attention": [
       {
@@ -2879,8 +2948,8 @@
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-11-29T07:57:24.306587+09:00",
-    "window_start": "2026-11-26T22:57:24.306587+00:00",
+    "checked_at": "2026-11-29T08:24:36.032338+09:00",
+    "window_start": "2026-11-26T23:24:36.032338+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
