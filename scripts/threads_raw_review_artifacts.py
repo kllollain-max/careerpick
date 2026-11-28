@@ -30,6 +30,20 @@ MUDEUNGSAN_DOCUMENTS = (
 )
 
 
+# Exact original HWP from the employer's 2026-11-23 driver notice and ALIO.
+# The public HTML page contains a changing view counter and is not stable
+# evidence of the contract conditions. Collect raw bytes for review only.
+KEAD_NOTICE = "a307324"
+KEAD_POST_SHA = "7530ce3170ed0d8021a7ef3ba46f74de4b1939faa67263eafaebc355cbb65a09"
+KEAD_DETAIL_SHA = "5b28db9b04ef423a744d46188ca8b516635dfc6d67c37220e27da89a34088dc7"
+KEAD_DEADLINE = datetime(2026, 11, 30, 14, tzinfo=KST)
+KEAD_DOCUMENTS = (
+    ("notice.hwp", bytes.fromhex("d0cf11e0a1b11ae1"),
+     ("https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=6677C4C063006DDA93D1",
+      ALIO + "3089361")),
+)
+
+
 def fetch_public(url):
     import urllib.request
     from scripts.threads_http import read_response
@@ -97,6 +111,15 @@ def main():
     if extra["documents"]:
         (extra_out / "manifest.json").write_text(json.dumps(extra, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print("Mudeungsan pinned raw-document review artifacts:", sum(d["status"] == "raw_bytes_captured_for_review" for d in extra["documents"]), "; approved: 0; posted: 0")
+
+
+    kead_out = out / KEAD_NOTICE
+    kead = capture(bundle, kead_out, notice=KEAD_NOTICE,
+                   post_sha=KEAD_POST_SHA, detail_sha=KEAD_DETAIL_SHA,
+                   deadline=KEAD_DEADLINE, documents=KEAD_DOCUMENTS)
+    if kead["documents"]:
+        (kead_out / "manifest.json").write_text(json.dumps(kead, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("KEAD pinned raw-document review artifacts:", sum(d["status"] == "raw_bytes_captured_for_review" for d in kead["documents"]), "; approved: 0; posted: 0")
 
 
 if __name__ == "__main__":
