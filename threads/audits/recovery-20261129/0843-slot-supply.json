@@ -1,0 +1,93 @@
+{
+  "run_started_at": "2026-11-29T08:43:23+09:00",
+  "state_observed": "e19bfcb35349874e6571db452a08cbf62f6d610d",
+  "queue_blob": "bae4bd214b6322b80ca14398242fc0b453c27efc",
+  "handoff_blob": "925cb58129e463dbf217a5dd235d8530e91fc3ad",
+  "production_preflight_run": 46201431303,
+  "confirmed_publication": {
+    "slot": "2026-11-29T08:00:00+09:00",
+    "notice_id": "a307529",
+    "run_id": 46201758192,
+    "post_id": "18146102527614494",
+    "permalink": "https://www.threads.com/@hid_119/post/DgTb7vAEQXK",
+    "published_at": "2026-11-29T08:29:21.111177+09:00",
+    "verified_at": "2026-11-29T08:29:21.751719+09:00",
+    "media": "IMAGE",
+    "automatic_replies": 0,
+    "own_replies": 0,
+    "ledger_commit": "e2c1cfcb25b3d27bbd165dea2dded86ce3ace55b",
+    "claim_state": "accepted"
+  },
+  "future_slots": [
+    {
+      "slot": "2026-11-29T12:00:00+09:00",
+      "notice_id": "a307341",
+      "status": "ready",
+      "deadline": "2026-12-08T18:00:00+09:00"
+    },
+    {
+      "slot": "2026-11-29T16:00:00+09:00",
+      "notice_id": "a307565",
+      "status": "ready",
+      "deadline": "2026-12-14T10:00:00+09:00"
+    },
+    {
+      "slot": "2026-11-29T20:00:00+09:00",
+      "notice_id": "a307324",
+      "status": "hold",
+      "reason": "Prior OFFICIAL_SOURCE_BYTES_CHANGED; employer HTML SHA changed again; original HWP not yet independently obtained. Existing submission retained, no duplicate.",
+      "candidate_source_url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
+      "source_capture_at": "2026-11-29T08:24:35.661120+09:00",
+      "source_sha256": "d69edb320223d548ff1c0a9fc0e5c6a40878c569cb7fb4994465eb7c8a45e8a4",
+      "deadline": "2026-11-30T14:00:00+09:00"
+    },
+    {
+      "slot": "2026-11-30T08:00:00+09:00",
+      "status": "unfilled",
+      "reason": "Existing unapproved candidates; source snapshot 00:59 today older than 24h at next-day 08:00; refresh source and finish validation/card if IMAGE.",
+      "candidates": [
+        {
+          "notice_id": "a307396",
+          "org": "한전KPS",
+          "unit": "영광 사무보조 1명",
+          "deadline": "2026-12-01",
+          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307396",
+          "employer_list": "https://www.kps.co.kr/web/company/recruit/posting/rolling.do",
+          "source_sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
+          "source_capture_at": "2026-11-29T08:24:35.891784+09:00",
+          "attachment": "ALIO 3089853 HTTP403 via web"
+        },
+        {
+          "notice_id": "a307326",
+          "org": "KDI국제정책대학원",
+          "unit": "교육행정 입학팀 인턴 1명",
+          "deadline": "2026-12-08",
+          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+          "crosscheck": "https://nrc.re.kr/board.es?act=view&bid=0012&list_no=300904&mid=a12105100000&nPage=1",
+          "source_sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
+          "source_capture_at": "2026-11-29T08:24:35.655337+09:00",
+          "attachment": "ALIO 3089374 HTTP403 via web"
+        }
+      ]
+    }
+  ],
+  "inventory": {
+    "approved_future": 2,
+    "target": 8,
+    "nearest_four_approved": 2
+  },
+  "recovery": {
+    "pr": 181,
+    "checks": "5/5 success",
+    "merge": "b3ecfa5c5d68fae35f22dbef08c3a62ab57b6494",
+    "backup": "backup/threads-before-kead-hwp-20261129-0843",
+    "direct_get": "URLError [Errno -3] Temporary failure in name resolution",
+    "web_hwp": "400 Unsupported content-type application/octet-stream",
+    "next": "Existing regular collection should capture original HWP via merged code; inspect actual bytes and compare exact existing submission before production intake. If it fails, consider existing KPS/KDI candidates with fresh verification. No manual dispatch."
+  },
+  "new_approved": 0,
+  "manual_post": false,
+  "astra_invoked": false,
+  "independent_model_review": false,
+  "production_validation_executed_here": false
+}
