@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-29T08:24:36.906421+09:00",
-  "run_id": "46201431303",
-  "source_commit": "4a6f3fece4e98244dbc952d5bcab6ce9b5838502",
+  "captured_at": "2026-11-29T08:56:02.822525+09:00",
+  "run_id": "46203906228",
+  "source_commit": "b3ecfa5c5d68fae35f22dbef08c3a62ab57b6494",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-11-29T08:24:28.028396+09:00",
+    "time": "2026-11-29T08:55:50.057297+09:00",
     "future_slots": [
       "2026-11-29T12:00:00+09:00",
       "2026-11-29T16:00:00+09:00",
@@ -18,7 +18,7 @@
       "2026-11-30T20:00:00+09:00",
       "2026-12-01T08:00:00+09:00"
     ],
-    "next_media": "IMAGE",
+    "next_media": "TEXT",
     "promoted": [],
     "refused": [
       {
@@ -171,7 +171,7 @@
       },
       {
         "notice_id": "a307529",
-        "reason": "SLOT_ALREADY_OCCUPIED"
+        "reason": "DUPLICATE_POST"
       },
       {
         "notice_id": "a307341",
@@ -192,10 +192,8 @@
     "inventory_shortfall": 6,
     "replenishment_required": true,
     "invalid_ready_entries": [],
-    "pending_active_slots": [
-      "2026-11-29T08:00:00+09:00"
-    ],
-    "media_forecast_conditional_on_active_slot": true,
+    "pending_active_slots": [],
+    "media_forecast_conditional_on_active_slot": false,
     "approved_future_slots": [
       "2026-11-29T12:00:00+09:00",
       "2026-11-29T16:00:00+09:00"
@@ -2702,7 +2700,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:32.633544+09:00",
+          "checked_at": "2026-11-29T08:55:55.822679+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2725,7 +2723,7 @@
           "sha256": "d6c5184604f059ece96a96bcf14ffac6f72b0904a3cb223d0bfd2fd3319ff867",
           "size_bytes": 9246,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:32.257611+09:00",
+          "checked_at": "2026-11-29T08:55:56.808944+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2748,7 +2746,7 @@
           "sha256": "659e4d750e04be368792caa3cf2d486bb513ad83912a55db5d147314e1a3259f",
           "size_bytes": 11352,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:32.895528+09:00",
+          "checked_at": "2026-11-29T08:55:56.598474+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2771,7 +2769,7 @@
           "sha256": "c8e6c393b18f4dd4bc89693364e166279bbb645e22698468aced7ca084aa36ac",
           "size_bytes": 10808,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:32.431853+09:00",
+          "checked_at": "2026-11-29T08:55:56.411656+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2794,7 +2792,7 @@
           "sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
           "size_bytes": 11152,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:35.891784+09:00",
+          "checked_at": "2026-11-29T08:55:58.429583+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2817,7 +2815,7 @@
           "sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
           "size_bytes": 9310,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:35.655337+09:00",
+          "checked_at": "2026-11-29T08:55:58.316130+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2840,7 +2838,7 @@
           "sha256": "ab221824163ce36666f053ab9e956a0538edfe77459b5fa0d5f64013fa68fa5e",
           "size_bytes": 17367,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T08:24:34.956926+09:00",
+          "checked_at": "2026-11-29T08:55:58.924592+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2860,10 +2858,10 @@
         "source": {
           "url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
           "final_url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=217789",
-          "sha256": "d69edb320223d548ff1c0a9fc0e5c6a40878c569cb7fb4994465eb7c8a45e8a4",
+          "sha256": "65213b8dbc01ead57eea74066402d640b6d737def632e03d0e5ff8ee34d218c9",
           "size_bytes": 238552,
           "content_type": "text/html; charset=utf-8",
-          "checked_at": "2026-11-29T08:24:35.661120+09:00",
+          "checked_at": "2026-11-29T08:55:59.027737+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "공단소개 > 뉴스룸 > 공지사항 | 한국장애인고용공단",
@@ -2948,12 +2946,20 @@
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-11-29T08:24:36.032338+09:00",
-    "window_start": "2026-11-26T23:24:36.032338+00:00",
+    "checked_at": "2026-11-29T08:56:01.090683+09:00",
+    "window_start": "2026-11-26T23:56:01.090683+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
     "posts": [
+      {
+        "post_id": "18146102527614494",
+        "timestamp": "2026-11-28T23:29:17+00:00",
+        "permalink": "https://www.threads.com/@hid_119/post/DgTb7vAEQXK",
+        "is_reply": false,
+        "text_available": true,
+        "text_sha256": "601be241b36c27d0ef68f61411ec49f9969ac55d36a37656f5b786b04e66b7d2"
+      },
       {
         "post_id": "18119213674832683",
         "timestamp": "2026-11-28T03:47:31+00:00",
@@ -2993,14 +2999,6 @@
         "is_reply": false,
         "text_available": true,
         "text_sha256": "a2f6c091e7ccf3e08515cdca61a0592f7a453a6d12395bc1223f1e23566c99de"
-      },
-      {
-        "post_id": "18086862605338565",
-        "timestamp": "2026-11-26T23:42:59+00:00",
-        "permalink": "https://www.threads.com/@hid_119/post/DgOT6c8Fdol",
-        "is_reply": false,
-        "text_available": true,
-        "text_sha256": "db9b97e1f685101e4c7c569c5d74b0ceb5582229e56e0fda683c589ec65e1f0a"
       }
     ],
     "meta_posted": false,
