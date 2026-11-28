@@ -80,5 +80,34 @@ class RawReviewTests(unittest.TestCase):
             self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("unexpected GET"), self.now(), **args)["documents"], [])
 
 
+    def test_kead_original_is_snapshot_bound_and_review_only(self):
+        bundle = {"status": "review_required", "approved_for_queue": False,
+                  "drafts": [], "official_source_alternatives": [
+                      {"notice_id": m.KEAD_NOTICE, "status": "unreviewed",
+                       "source_post_sha256": m.KEAD_POST_SHA,
+                       "source_detail_sha256": m.KEAD_DETAIL_SHA}]}
+        args = dict(notice=m.KEAD_NOTICE, post_sha=m.KEAD_POST_SHA,
+                    detail_sha=m.KEAD_DETAIL_SHA, deadline=m.KEAD_DEADLINE,
+                    documents=m.KEAD_DOCUMENTS)
+        with tempfile.TemporaryDirectory() as d:
+            seen = []
+            data = bytes.fromhex("d0cf11e0a1b11ae1") + b"test-only"
+            def fetch(url):
+                seen.append(url)
+                if "kead.or.kr" in url:
+                    return b"<html>download error</html>", url, "text/html"
+                return data, url, "application/octet-stream"
+            result = m.capture(bundle, Path(d), fetch, self.now(), **args)
+            self.assertEqual(seen, ["https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=6677C4C063006DDA93D1", m.ALIO + "3089361"])
+            self.assertEqual(result["documents"][0]["status"], "raw_bytes_captured_for_review")
+            self.assertEqual(result["documents"][0]["sha256"], hashlib.sha256(data).hexdigest())
+            self.assertEqual((Path(d) / "notice.hwp").read_bytes(), data)
+            self.assertFalse(result["approved_for_queue"])
+            self.assertFalse(result["meta_posted"])
+            self.assertEqual(result["semantic_review"], "required")
+            bundle["official_source_alternatives"][0]["source_detail_sha256"] = "0" * 64
+            self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("unexpected GET"), self.now(), **args)["documents"], [])
+
+
 if __name__ == "__main__":
     unittest.main()
