@@ -401,5 +401,106 @@
     "independent_model_review": false,
     "production_validated": false,
     "approved_for_queue": false
+  },
+  "raw_artifact_revision_1850": {
+    "checked_at": "2026-11-29T18:50:30+09:00",
+    "main_sha": "626313e18729e111584a4b72281a09ff766e772a",
+    "state_head": "9931dbfb0f65af5c1d7dfe3f64164f06fdda1a7d",
+    "preflight": {
+      "run_id": 46245541536,
+      "checked_at": "2026-11-29T18:04:05.121059+09:00",
+      "approved_supply_count": 1,
+      "inventory_target": 8,
+      "next_media": "TEXT",
+      "queue_blob": "63552bd4dad3d186f293ae977f27f7986e1cc568",
+      "staging_blob": "e72ad9fa53a188c5c3cd1c348bece98b23e0812e",
+      "queue_entries": 72,
+      "staging_entries": 41,
+      "approved_future_slots": [
+        "2026-11-29T20:00:00+09:00"
+      ],
+      "missing_next_four": [
+        "2026-11-30T08:00:00+09:00",
+        "2026-11-30T12:00:00+09:00",
+        "2026-11-30T16:00:00+09:00"
+      ],
+      "invalid_ready_entries": [],
+      "live_inventory_at": "2026-11-29T18:04:21.927756+09:00",
+      "actual_posts_today": 3
+    },
+    "raw_artifact": {
+      "id": 15303713091,
+      "run_id": 46245541536,
+      "sha256": "ba54f7a627f261eac28aebfe82b9e65d4a1bd6b05e025673a8e7dd11934ebcae",
+      "digest_verified": true,
+      "raw_files_checked": true
+    },
+    "caregiver": {
+      "notice_id": "a307403",
+      "source_url": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+      "raw_path": "threads-official-raw-review/a307403/notice.pdf",
+      "source_checked_at": "2026-11-29T18:04:20.345636+09:00",
+      "size_bytes": 504694,
+      "sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+      "extracted_layout_text_sha256": "46453a6abbe2b76ad88bae2598b3a201cf51102ccb9ef1432bdb3c300c4a62c7",
+      "pages": 11,
+      "visually_checked_pages": [
+        2,
+        8
+      ],
+      "extractor_warning": "PDF dictionary syntax warnings; text extracted and key pages visually readable",
+      "facts": "p1: 요양보호직 8명(전체 11명). p2: 요양보호사 자격증, 정년 60세 초과 금지, 3교대 가능, 남성 군필 또는 면제; 3개월 수습 후 근무성적 양호 시 정규직 임용. p8: 1명 2027-01-04 임용, 7명은 2027년 내 결원 발생 시 합격순으로 수시 임용(정원 범위). 접수 12/8 17:30 도착분.",
+      "draft_text": "한국보훈복지의료공단 수원보훈요양원 요양보호사 8명 모집해요.\n\n경기 수원 근무, 1명 우선·7명 결원 시 순차 임용이며 3개월 수습 후 근무성적이 양호하면 정규직으로 임용해요.\n요양보호사 자격증·3교대 근무 가능 필수, 남성은 군필 또는 면제자여야 해요. 정년 등 공통요건도 확인하세요. 12월 8일 17:30까지 이메일·등기우편·방문 도착분 접수예요.\n\n자세한 사항은 프로필링크 확인",
+      "existing_card_preview_sha256": "6ccfd8cc4249a7745646202fec57f2ab3516c816a719d708eeaac350b2d9f0c5",
+      "existing_card_jpeg_sha256": "a68c18fdb847d26b199f116f3229d7f628fdb475a8f801e5d08bb0747d3b0d95",
+      "preview_reopened": true,
+      "production_card_validation": false,
+      "correction_scope": "공식 수원요양원 채용 게시판 첫 페이지 11/24 공고 최상단, 해당 정정/취소 별도 게시 미발견; ALIO 진행중",
+      "correction_url": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+      "alio_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307403"
+    },
+    "kps": {
+      "notice_id": "a307413",
+      "raw_path": "threads-official-raw-review/a307413/notice.hwp",
+      "source_url": "https://www.alio.go.kr/download/download.json?fileNo=3090165",
+      "source_checked_at": "2026-11-29T18:04:21.864265+09:00",
+      "size_bytes": 73728,
+      "sha256": "200bab4d68552654df8e6acd52551c00a689dfcfa639a7ab5334c5bb45bf1825",
+      "extracted_text_sha256": "3538927521d94ec66faac6ecb1d8b577d9e78dfa77f1e27f11a87c10618bb0e4",
+      "method": "OLE FileHeader compressed Section paragraph text records decoded; LibreOffice unsupported; no visual HWP render",
+      "facts": "공식 HWP 모집분야 표: 설비안전관리보조 2명 총원. 서로 다른 지원직무 1/2 계약기간: 2027-01-01~07-31 및 2027-01-01~05-22. 월별계약, 정규직 전환 혜택 없음, 자동차운전면허 2종 이상, 12/11 12:00 이메일 마감. ALIO 별도 전형 단위 1/2 각각 인원은 미확인. 통합 단일모집단위 승인 금지까지 확인 필요.",
+      "correction_scope": "한전KPS 공식 수시채용 첫 페이지와 ALIO 현재 진행중 조회, 해당 정정·취소 별도 항목 미발견",
+      "board_url": "https://www.kps.co.kr/web/company/recruit/posting/rolling.do"
+    },
+    "guard": {
+      "notice_id": "a307343",
+      "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+      "status": "진행중, 12/4 18:00 마감, 총 4명, 무기계약직 및 비정규직 혼합; 세부 고용형태별 인원 및 원본 미확보"
+    },
+    "alternate": {
+      "notice_id": "a307361",
+      "status": "18:04 공식 ALIO 본문 실제 수집 영수증 확인, 1명 무기계약직, 12/9 16:00, 취업지원대상자 또는 장애인 한정. 공식 원문 PDF/단위 및 최종 생산검사 전 예비 후보."
+    },
+    "source_artifacts": {
+      "run_id": 46238111714,
+      "operation_artifact_id": 15300866820,
+      "operation_digest": "043e9b1e9d813c9df8d4add644d39ff4d06ab84ca3c4167b9ac31ef26957ea0e",
+      "pages_artifact_id": 15300133814,
+      "pages_digest": "de09f640e983a7f735352ea9e37354381e182e138625ec2d961f05cef4677057",
+      "verified_at": "2026-11-29T16:28:35+09:00",
+      "alio_sha256": "2e2e40e63995c4d83df5919cf4daacc938cbfc282bd0413a21dd56814d896445",
+      "alio_detail_sha256": "d75f8f8f709609c0c5ea9851b9127641da62a4f71e29b6a90be004161cad2e83",
+      "both_zip_and_alio_file_digests_verified": true,
+      "production_inspect_bundle_this_run": false
+    },
+    "duplicates": "a307403,a307413,a307343,a307361 absent from queue/staging/posted ledger; relevant claims absent in read state tree",
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "production_validated": false,
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "queue_mutated": false,
+    "remaining": "local git ls-remote actual DNS failure; no production validate_entry/verify_official_receipt/queue checks executed; original artifact acquisition resolved, do not repeat raw acquisition if still fresh; actual production card renderer and public asset readback pending; guard exact unit split pending",
+    "manual_dispatch": false
   }
 }
