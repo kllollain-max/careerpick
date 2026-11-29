@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-30T08:28:16.499559+09:00",
-  "run_id": "46323452932",
-  "source_commit": "9788e497512ff080cebd7a26d0d2dad1cd1f8afb",
+  "captured_at": "2026-11-30T08:59:12.509532+09:00",
+  "run_id": "46326186712",
+  "source_commit": "dbe0b596462b9c96738e9cca085db73188e82bb8",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-11-30T08:28:07.259611+09:00",
+    "time": "2026-11-30T08:59:03.870776+09:00",
     "future_slots": [
       "2026-11-30T12:00:00+09:00",
       "2026-11-30T16:00:00+09:00",
@@ -18,7 +18,7 @@
       "2026-12-01T20:00:00+09:00",
       "2026-12-02T08:00:00+09:00"
     ],
-    "next_media": "IMAGE",
+    "next_media": "TEXT",
     "promoted": [],
     "refused": [
       {
@@ -187,7 +187,7 @@
       },
       {
         "notice_id": "a307403",
-        "reason": "SLOT_ALREADY_OCCUPIED"
+        "reason": "DUPLICATE_POST"
       },
       {
         "notice_id": "a307413",
@@ -204,10 +204,8 @@
     "inventory_shortfall": 7,
     "replenishment_required": true,
     "invalid_ready_entries": [],
-    "pending_active_slots": [
-      "2026-11-30T08:00:00+09:00"
-    ],
-    "media_forecast_conditional_on_active_slot": true,
+    "pending_active_slots": [],
+    "media_forecast_conditional_on_active_slot": false,
     "approved_future_slots": [
       "2026-11-30T12:00:00+09:00"
     ],
@@ -248,8 +246,8 @@
         "a307338",
         "a307089",
         "a307090",
-        "a307177",
-        "a307343"
+        "a307343",
+        "a307177"
       ],
       "candidates": [
         {
@@ -757,42 +755,6 @@
           "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
         },
         {
-          "notice_id": "a307177",
-          "org": "한국보훈복지의료공단",
-          "title": "[전주보훈요양원] 보훈특별고용 직원 채용 공고",
-          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
-          "employment": "정규직,무기계약직",
-          "recruiting_unit_title": null,
-          "recruiting_unit_count": null,
-          "recruiting_unit_scope": "unit_count_unconfirmed",
-          "selection_review_reasons": [
-            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-          ],
-          "application_period": {
-            "start": "2026-11-18",
-            "end": "2026-12-03T10:00:00+09:00",
-            "start_date_only": true,
-            "date_only": false,
-            "source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
-            "evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지"
-          },
-          "source_post_sha256": "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f",
-          "source_detail_sha256": "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d",
-          "official_detail_fields_for_review": {
-            "aplyQlfcCn": "□ 공통 필수요건\r\nㆍ학력, 전공, 나이, 성별 등 제한 없음\r\n ※ 단, 임용일 기준 해당 채용분야의 정년 미만인 자(요양보호사·세탁 60세, 청소 65세)\r\nㆍ남성의 경우 군필 또는 면제자\r\nㆍ공단 인사규정 채용 결격사유에 해당하지 않는 자 \r\nㆍ「국가유공자 등 예우 및 지원에 관한 법률」 제29조 등 관련 법령에 따라 취업지원대상자 기준에 해당하는 자 중 전북동부보훈지청의 입사지원 추천을 받은 자\r\n\r\n□ 채용분야별 필수요건\r\n ○ 요양보호직(요양보호사)\r\n  ㆍ 요양보호사 자격증 소지자\r\n  ㆍ 3교대 근무 가능한 자\r\n\r\n ○ 업무지원직(세탁)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n ○ 업무지원직(청소)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n※ 모든 채용분야는 공통 필수요건을 충족하여야 함",
-            "hireTypeNmLst": "정규직,무기계약직",
-            "prefCn": "○ 가산점\r\n- 취업지원대상자 면접전형 만점의 5 또는 10%, 장애인 면접전형 만점의 10%",
-            "recrutNope": "3",
-            "recrutSe": "R2010",
-            "scrnprcdrMthdExpln": "○ (1차) 서류전형\r\n- 지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지\r\n- 접수방법: 채용지원사이트를 통한 온라인 접수(https://bohun.fairyhr.com)\r\n- 자격요건 충족자 선발\r\n- 합격자 발표: 2026. 12. 04.(금) 17:00 예정\r\n\r\n○ (2차) 면접전형\r\n- 면접일시: 2026. 12. 8.(화) 10:00 예정\r\n- 블라인드 면접 실시\r\n- 면접전형 60점 미만 시 불합격\r\n\r\n○ 최종합격자 결정\r\n- 면접전형(100점 만점 기준) 가점 포함한 점수가 60점 이상인 자 중 고득점 순\r\n- 합격자 발표: 2026. 12. 9.(수)\r\n- 임용예정일: 2026. 12. 28.(월)\r\n\r\n※ 세부사항은 첨부파일의 채용 공고문을 참조",
-            "workRgnNmLst": "전북"
-          },
-          "review_status": "official_review_required",
-          "application_evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지",
-          "application_source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
-        },
-        {
           "notice_id": "a307343",
           "org": "한국장애인고용공단",
           "title": "[한국장애인고용공단 경기남부직업능력개발원] 특정업무직(경비원) 채용",
@@ -826,6 +788,42 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지",
           "application_source_ref": "alio-detail.json#307343/scrnprcdrMthdExpln",
+          "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
+        },
+        {
+          "notice_id": "a307177",
+          "org": "한국보훈복지의료공단",
+          "title": "[전주보훈요양원] 보훈특별고용 직원 채용 공고",
+          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
+          "employment": "정규직,무기계약직",
+          "recruiting_unit_title": null,
+          "recruiting_unit_count": null,
+          "recruiting_unit_scope": "unit_count_unconfirmed",
+          "selection_review_reasons": [
+            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+          ],
+          "application_period": {
+            "start": "2026-11-18",
+            "end": "2026-12-03T10:00:00+09:00",
+            "start_date_only": true,
+            "date_only": false,
+            "source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
+            "evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지"
+          },
+          "source_post_sha256": "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f",
+          "source_detail_sha256": "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d",
+          "official_detail_fields_for_review": {
+            "aplyQlfcCn": "□ 공통 필수요건\r\nㆍ학력, 전공, 나이, 성별 등 제한 없음\r\n ※ 단, 임용일 기준 해당 채용분야의 정년 미만인 자(요양보호사·세탁 60세, 청소 65세)\r\nㆍ남성의 경우 군필 또는 면제자\r\nㆍ공단 인사규정 채용 결격사유에 해당하지 않는 자 \r\nㆍ「국가유공자 등 예우 및 지원에 관한 법률」 제29조 등 관련 법령에 따라 취업지원대상자 기준에 해당하는 자 중 전북동부보훈지청의 입사지원 추천을 받은 자\r\n\r\n□ 채용분야별 필수요건\r\n ○ 요양보호직(요양보호사)\r\n  ㆍ 요양보호사 자격증 소지자\r\n  ㆍ 3교대 근무 가능한 자\r\n\r\n ○ 업무지원직(세탁)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n ○ 업무지원직(청소)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n※ 모든 채용분야는 공통 필수요건을 충족하여야 함",
+            "hireTypeNmLst": "정규직,무기계약직",
+            "prefCn": "○ 가산점\r\n- 취업지원대상자 면접전형 만점의 5 또는 10%, 장애인 면접전형 만점의 10%",
+            "recrutNope": "3",
+            "recrutSe": "R2010",
+            "scrnprcdrMthdExpln": "○ (1차) 서류전형\r\n- 지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지\r\n- 접수방법: 채용지원사이트를 통한 온라인 접수(https://bohun.fairyhr.com)\r\n- 자격요건 충족자 선발\r\n- 합격자 발표: 2026. 12. 04.(금) 17:00 예정\r\n\r\n○ (2차) 면접전형\r\n- 면접일시: 2026. 12. 8.(화) 10:00 예정\r\n- 블라인드 면접 실시\r\n- 면접전형 60점 미만 시 불합격\r\n\r\n○ 최종합격자 결정\r\n- 면접전형(100점 만점 기준) 가점 포함한 점수가 60점 이상인 자 중 고득점 순\r\n- 합격자 발표: 2026. 12. 9.(수)\r\n- 임용예정일: 2026. 12. 28.(월)\r\n\r\n※ 세부사항은 첨부파일의 채용 공고문을 참조",
+            "workRgnNmLst": "전북"
+          },
+          "review_status": "official_review_required",
+          "application_evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지",
+          "application_source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
           "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
         }
       ],
@@ -1030,8 +1028,8 @@
       "a307338",
       "a307089",
       "a307090",
-      "a307177",
-      "a307343"
+      "a307343",
+      "a307177"
     ],
     "candidates": [
       {
@@ -1539,42 +1537,6 @@
         "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
       },
       {
-        "notice_id": "a307177",
-        "org": "한국보훈복지의료공단",
-        "title": "[전주보훈요양원] 보훈특별고용 직원 채용 공고",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
-        "employment": "정규직,무기계약직",
-        "recruiting_unit_title": null,
-        "recruiting_unit_count": null,
-        "recruiting_unit_scope": "unit_count_unconfirmed",
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "application_period": {
-          "start": "2026-11-18",
-          "end": "2026-12-03T10:00:00+09:00",
-          "start_date_only": true,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
-          "evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지"
-        },
-        "source_post_sha256": "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f",
-        "source_detail_sha256": "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d",
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "□ 공통 필수요건\r\nㆍ학력, 전공, 나이, 성별 등 제한 없음\r\n ※ 단, 임용일 기준 해당 채용분야의 정년 미만인 자(요양보호사·세탁 60세, 청소 65세)\r\nㆍ남성의 경우 군필 또는 면제자\r\nㆍ공단 인사규정 채용 결격사유에 해당하지 않는 자 \r\nㆍ「국가유공자 등 예우 및 지원에 관한 법률」 제29조 등 관련 법령에 따라 취업지원대상자 기준에 해당하는 자 중 전북동부보훈지청의 입사지원 추천을 받은 자\r\n\r\n□ 채용분야별 필수요건\r\n ○ 요양보호직(요양보호사)\r\n  ㆍ 요양보호사 자격증 소지자\r\n  ㆍ 3교대 근무 가능한 자\r\n\r\n ○ 업무지원직(세탁)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n ○ 업무지원직(청소)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n※ 모든 채용분야는 공통 필수요건을 충족하여야 함",
-          "hireTypeNmLst": "정규직,무기계약직",
-          "prefCn": "○ 가산점\r\n- 취업지원대상자 면접전형 만점의 5 또는 10%, 장애인 면접전형 만점의 10%",
-          "recrutNope": "3",
-          "recrutSe": "R2010",
-          "scrnprcdrMthdExpln": "○ (1차) 서류전형\r\n- 지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지\r\n- 접수방법: 채용지원사이트를 통한 온라인 접수(https://bohun.fairyhr.com)\r\n- 자격요건 충족자 선발\r\n- 합격자 발표: 2026. 12. 04.(금) 17:00 예정\r\n\r\n○ (2차) 면접전형\r\n- 면접일시: 2026. 12. 8.(화) 10:00 예정\r\n- 블라인드 면접 실시\r\n- 면접전형 60점 미만 시 불합격\r\n\r\n○ 최종합격자 결정\r\n- 면접전형(100점 만점 기준) 가점 포함한 점수가 60점 이상인 자 중 고득점 순\r\n- 합격자 발표: 2026. 12. 9.(수)\r\n- 임용예정일: 2026. 12. 28.(월)\r\n\r\n※ 세부사항은 첨부파일의 채용 공고문을 참조",
-          "workRgnNmLst": "전북"
-        },
-        "review_status": "official_review_required",
-        "application_evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지",
-        "application_source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
-      },
-      {
         "notice_id": "a307343",
         "org": "한국장애인고용공단",
         "title": "[한국장애인고용공단 경기남부직업능력개발원] 특정업무직(경비원) 채용",
@@ -1608,6 +1570,42 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지",
         "application_source_ref": "alio-detail.json#307343/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
+      },
+      {
+        "notice_id": "a307177",
+        "org": "한국보훈복지의료공단",
+        "title": "[전주보훈요양원] 보훈특별고용 직원 채용 공고",
+        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
+        "employment": "정규직,무기계약직",
+        "recruiting_unit_title": null,
+        "recruiting_unit_count": null,
+        "recruiting_unit_scope": "unit_count_unconfirmed",
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "application_period": {
+          "start": "2026-11-18",
+          "end": "2026-12-03T10:00:00+09:00",
+          "start_date_only": true,
+          "date_only": false,
+          "source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
+          "evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지"
+        },
+        "source_post_sha256": "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f",
+        "source_detail_sha256": "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d",
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "□ 공통 필수요건\r\nㆍ학력, 전공, 나이, 성별 등 제한 없음\r\n ※ 단, 임용일 기준 해당 채용분야의 정년 미만인 자(요양보호사·세탁 60세, 청소 65세)\r\nㆍ남성의 경우 군필 또는 면제자\r\nㆍ공단 인사규정 채용 결격사유에 해당하지 않는 자 \r\nㆍ「국가유공자 등 예우 및 지원에 관한 법률」 제29조 등 관련 법령에 따라 취업지원대상자 기준에 해당하는 자 중 전북동부보훈지청의 입사지원 추천을 받은 자\r\n\r\n□ 채용분야별 필수요건\r\n ○ 요양보호직(요양보호사)\r\n  ㆍ 요양보호사 자격증 소지자\r\n  ㆍ 3교대 근무 가능한 자\r\n\r\n ○ 업무지원직(세탁)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n ○ 업무지원직(청소)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n※ 모든 채용분야는 공통 필수요건을 충족하여야 함",
+          "hireTypeNmLst": "정규직,무기계약직",
+          "prefCn": "○ 가산점\r\n- 취업지원대상자 면접전형 만점의 5 또는 10%, 장애인 면접전형 만점의 10%",
+          "recrutNope": "3",
+          "recrutSe": "R2010",
+          "scrnprcdrMthdExpln": "○ (1차) 서류전형\r\n- 지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지\r\n- 접수방법: 채용지원사이트를 통한 온라인 접수(https://bohun.fairyhr.com)\r\n- 자격요건 충족자 선발\r\n- 합격자 발표: 2026. 12. 04.(금) 17:00 예정\r\n\r\n○ (2차) 면접전형\r\n- 면접일시: 2026. 12. 8.(화) 10:00 예정\r\n- 블라인드 면접 실시\r\n- 면접전형 60점 미만 시 불합격\r\n\r\n○ 최종합격자 결정\r\n- 면접전형(100점 만점 기준) 가점 포함한 점수가 60점 이상인 자 중 고득점 순\r\n- 합격자 발표: 2026. 12. 9.(수)\r\n- 임용예정일: 2026. 12. 28.(월)\r\n\r\n※ 세부사항은 첨부파일의 채용 공고문을 참조",
+          "workRgnNmLst": "전북"
+        },
+        "review_status": "official_review_required",
+        "application_evidence": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지",
+        "application_source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
         "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00"
       }
     ],
@@ -2180,49 +2178,6 @@
         "meta_posted": false
       },
       {
-        "notice_id": "a307177",
-        "suggested_slot": "2026-12-01T16:00:00+09:00",
-        "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [전주보훈요양원] 보훈특별고용 직원 채용 공고\n고용형태: 정규직,무기계약직\n접수 마감: 2026-12-03 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
-        "source_post_sha256": "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f",
-        "source_detail_sha256": "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d",
-        "application_evidence_for_review": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지",
-        "application_source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00",
-        "recruiting_unit_for_review": {
-          "title": null,
-          "count": null,
-          "scope": "unit_count_unconfirmed",
-          "verification_status": "not_verified"
-        },
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "□ 공통 필수요건\r\nㆍ학력, 전공, 나이, 성별 등 제한 없음\r\n ※ 단, 임용일 기준 해당 채용분야의 정년 미만인 자(요양보호사·세탁 60세, 청소 65세)\r\nㆍ남성의 경우 군필 또는 면제자\r\nㆍ공단 인사규정 채용 결격사유에 해당하지 않는 자 \r\nㆍ「국가유공자 등 예우 및 지원에 관한 법률」 제29조 등 관련 법령에 따라 취업지원대상자 기준에 해당하는 자 중 전북동부보훈지청의 입사지원 추천을 받은 자\r\n\r\n□ 채용분야별 필수요건\r\n ○ 요양보호직(요양보호사)\r\n  ㆍ 요양보호사 자격증 소지자\r\n  ㆍ 3교대 근무 가능한 자\r\n\r\n ○ 업무지원직(세탁)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n ○ 업무지원직(청소)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n※ 모든 채용분야는 공통 필수요건을 충족하여야 함",
-          "hireTypeNmLst": "정규직,무기계약직",
-          "prefCn": "○ 가산점\r\n- 취업지원대상자 면접전형 만점의 5 또는 10%, 장애인 면접전형 만점의 10%",
-          "recrutNope": "3",
-          "recrutSe": "R2010",
-          "scrnprcdrMthdExpln": "○ (1차) 서류전형\r\n- 지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지\r\n- 접수방법: 채용지원사이트를 통한 온라인 접수(https://bohun.fairyhr.com)\r\n- 자격요건 충족자 선발\r\n- 합격자 발표: 2026. 12. 04.(금) 17:00 예정\r\n\r\n○ (2차) 면접전형\r\n- 면접일시: 2026. 12. 8.(화) 10:00 예정\r\n- 블라인드 면접 실시\r\n- 면접전형 60점 미만 시 불합격\r\n\r\n○ 최종합격자 결정\r\n- 면접전형(100점 만점 기준) 가점 포함한 점수가 60점 이상인 자 중 고득점 순\r\n- 합격자 발표: 2026. 12. 9.(수)\r\n- 임용예정일: 2026. 12. 28.(월)\r\n\r\n※ 세부사항은 첨부파일의 채용 공고문을 참조",
-          "workRgnNmLst": "전북"
-        },
-        "required_review": {
-          "official_notice_and_attachments": "not_verified",
-          "recruiting_unit_and_headcount": "not_verified",
-          "employment_type": "not_verified",
-          "eligibility_and_restrictions": "not_verified",
-          "application_window": "not_verified",
-          "profile_target": "not_verified",
-          "v5_copy_and_image": "not_verified",
-          "publisher_validate_entry": "not_run"
-        },
-        "status": "unreviewed",
-        "requires_official_source_review": true,
-        "approved_for_queue": false,
-        "meta_posted": false
-      },
-      {
         "notice_id": "a307343",
         "suggested_slot": "2026-12-01T16:00:00+09:00",
         "draft_text": "한국장애인고용공단 채용 공고를 확인해 보세요.\n\n모집 공고: [한국장애인고용공단 경기남부직업능력개발원] 특정업무직(경비원) 채용\n고용형태: 무기계약직,비정규직\n접수 마감: 2026-12-04 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
@@ -2249,6 +2204,49 @@
           "recrutSe": "R2030",
           "scrnprcdrMthdExpln": "가. 접수기간: 2026.11.23.(월) ∼ 2026.12.04.(금) 18:00 까지\r\n나. 접수방법: 전자메일 접수만 가능(방문, 우편접수 불가)\r\n※ 접수마감일 18:00까지 전자메일 접수분에 한하며, 서류제출 후 유선확인 요망\r\n(이메일 주소) choi0413@kead.or.kr\r\n※ 이메일 제목\r\n-‘특정업무직(경비원) 응시원서(성명)’\r\n(전화번호) 031-8058-4218\r\n- 서류심사 및 결과발표: 2026.12.08.(화)\r\n※ 채용예정인원의 5배수 선발\r\n- 증빙서류 제출기간: 2026.12.08.(화) ~ 2026.12.10.(목)\r\n※ 자격 및 경력사항, 취업지원대상자 및 장애인 증빙 자료 등\r\n다. 면접시험\r\n- 일시 및 장소: 2026.12.10.(목) , 경기남부직업능력개발원 회의실\r\n- 평가기준: 면접점수(100)\r\n라. 최종합격자 발표: 2026.12.11.(금) 예정, 개별통보\r\n마. 임용예정일: 2027.01.01.(금)\r\n\r\n※ 상기일정은 기관 사정으로 변동 될 수 있음\r\n※ 자세한 내용은 공고문을 참조해주시기 바랍니다.",
           "workRgnNmLst": "경기"
+        },
+        "required_review": {
+          "official_notice_and_attachments": "not_verified",
+          "recruiting_unit_and_headcount": "not_verified",
+          "employment_type": "not_verified",
+          "eligibility_and_restrictions": "not_verified",
+          "application_window": "not_verified",
+          "profile_target": "not_verified",
+          "v5_copy_and_image": "not_verified",
+          "publisher_validate_entry": "not_run"
+        },
+        "status": "unreviewed",
+        "requires_official_source_review": true,
+        "approved_for_queue": false,
+        "meta_posted": false
+      },
+      {
+        "notice_id": "a307177",
+        "suggested_slot": "2026-12-01T16:00:00+09:00",
+        "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [전주보훈요양원] 보훈특별고용 직원 채용 공고\n고용형태: 정규직,무기계약직\n접수 마감: 2026-12-03 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
+        "source_post_sha256": "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f",
+        "source_detail_sha256": "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d",
+        "application_evidence_for_review": "지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지",
+        "application_source_ref": "alio-detail.json#307177/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00",
+        "recruiting_unit_for_review": {
+          "title": null,
+          "count": null,
+          "scope": "unit_count_unconfirmed",
+          "verification_status": "not_verified"
+        },
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "□ 공통 필수요건\r\nㆍ학력, 전공, 나이, 성별 등 제한 없음\r\n ※ 단, 임용일 기준 해당 채용분야의 정년 미만인 자(요양보호사·세탁 60세, 청소 65세)\r\nㆍ남성의 경우 군필 또는 면제자\r\nㆍ공단 인사규정 채용 결격사유에 해당하지 않는 자 \r\nㆍ「국가유공자 등 예우 및 지원에 관한 법률」 제29조 등 관련 법령에 따라 취업지원대상자 기준에 해당하는 자 중 전북동부보훈지청의 입사지원 추천을 받은 자\r\n\r\n□ 채용분야별 필수요건\r\n ○ 요양보호직(요양보호사)\r\n  ㆍ 요양보호사 자격증 소지자\r\n  ㆍ 3교대 근무 가능한 자\r\n\r\n ○ 업무지원직(세탁)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n ○ 업무지원직(청소)\r\n  ㆍ 공통 필수요건 충족자\r\n\r\n※ 모든 채용분야는 공통 필수요건을 충족하여야 함",
+          "hireTypeNmLst": "정규직,무기계약직",
+          "prefCn": "○ 가산점\r\n- 취업지원대상자 면접전형 만점의 5 또는 10%, 장애인 면접전형 만점의 10%",
+          "recrutNope": "3",
+          "recrutSe": "R2010",
+          "scrnprcdrMthdExpln": "○ (1차) 서류전형\r\n- 지원서 접수: 2026. 11. 18.(수) ~ 2026. 12. 03.(목) 10:00까지\r\n- 접수방법: 채용지원사이트를 통한 온라인 접수(https://bohun.fairyhr.com)\r\n- 자격요건 충족자 선발\r\n- 합격자 발표: 2026. 12. 04.(금) 17:00 예정\r\n\r\n○ (2차) 면접전형\r\n- 면접일시: 2026. 12. 8.(화) 10:00 예정\r\n- 블라인드 면접 실시\r\n- 면접전형 60점 미만 시 불합격\r\n\r\n○ 최종합격자 결정\r\n- 면접전형(100점 만점 기준) 가점 포함한 점수가 60점 이상인 자 중 고득점 순\r\n- 합격자 발표: 2026. 12. 9.(수)\r\n- 임용예정일: 2026. 12. 28.(월)\r\n\r\n※ 세부사항은 첨부파일의 채용 공고문을 참조",
+          "workRgnNmLst": "전북"
         },
         "required_review": {
           "official_notice_and_attachments": "not_verified",
@@ -2321,7 +2319,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:13.011635+09:00",
+          "checked_at": "2026-11-30T08:59:09.201421+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2344,7 +2342,7 @@
           "sha256": "d6c5184604f059ece96a96bcf14ffac6f72b0904a3cb223d0bfd2fd3319ff867",
           "size_bytes": 9246,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:12.517347+09:00",
+          "checked_at": "2026-11-30T08:59:09.395138+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2367,7 +2365,7 @@
           "sha256": "659e4d750e04be368792caa3cf2d486bb513ad83912a55db5d147314e1a3259f",
           "size_bytes": 11352,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:12.740161+09:00",
+          "checked_at": "2026-11-30T08:59:09.545199+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2390,7 +2388,7 @@
           "sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
           "size_bytes": 11152,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:12.170907+09:00",
+          "checked_at": "2026-11-30T08:59:09.154875+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2413,7 +2411,7 @@
           "sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
           "size_bytes": 9310,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:15.427070+09:00",
+          "checked_at": "2026-11-30T08:59:10.978541+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2436,7 +2434,7 @@
           "sha256": "ab221824163ce36666f053ab9e956a0538edfe77459b5fa0d5f64013fa68fa5e",
           "size_bytes": 17367,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:14.799140+09:00",
+          "checked_at": "2026-11-30T08:59:11.347693+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2459,7 +2457,7 @@
           "sha256": "7c8ae19fc0b69f0bfb434e623f4399fb2831d2625983e23687944497aeeb51cd",
           "size_bytes": 14344,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:14.909922+09:00",
+          "checked_at": "2026-11-30T08:59:11.299642+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2482,7 +2480,7 @@
           "sha256": "ca974879f62824265ee8f80357aa585eae3986465485ab7dd0056ff7f536cc20",
           "size_bytes": 14344,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-30T08:28:15.182374+09:00",
+          "checked_at": "2026-11-30T08:59:11.509667+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2567,12 +2565,20 @@
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-11-30T08:28:15.540352+09:00",
-    "window_start": "2026-11-27T23:28:15.540352+00:00",
+    "checked_at": "2026-11-30T08:59:11.614067+09:00",
+    "window_start": "2026-11-27T23:59:11.614067+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
     "posts": [
+      {
+        "post_id": "18122076388989827",
+        "timestamp": "2026-11-29T23:32:14+00:00",
+        "permalink": "https://www.threads.com/@hid_119/post/DgWBEJgm_DH",
+        "is_reply": false,
+        "text_available": true,
+        "text_sha256": "b54006b0694169b8c8097b291a2cbb7a10de8e115bdbdc52d315889c73e2443b"
+      },
       {
         "post_id": "18025632602954824",
         "timestamp": "2026-11-29T11:42:45+00:00",
@@ -2612,14 +2618,6 @@
         "is_reply": false,
         "text_available": true,
         "text_sha256": "60e14d5908b0ba6a67e5d0e15b3ca1968c05ac5c4aae86e54b344a5f9bff1507"
-      },
-      {
-        "post_id": "18140511127651232",
-        "timestamp": "2026-11-27T23:41:25+00:00",
-        "permalink": "https://www.threads.com/@hid_119/post/DgQ4hxgjzwJ",
-        "is_reply": false,
-        "text_available": true,
-        "text_sha256": "52f95ebfe3bcae4ff025ac193f20e5e77f26898f21291c1299c2e4d22656ef71"
       }
     ],
     "meta_posted": false,
