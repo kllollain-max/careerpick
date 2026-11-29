@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-11-29T18:44:54.948Z",
+  "source_state_sha": "06961a825d18cd75e5146f8315a0dbafe63296f3",
+  "main_sha": "9788e497512ff080cebd7a26d0d2dad1cd1f8afb",
+  "production_run": "46292454074",
+  "production_checked_at": "2026-11-30T02:57:33.098848+09:00",
+  "queue_sha": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+  "queue_entries": 74,
+  "staging_entries": 43,
+  "submissions_entries": 27,
+  "approved_supply_count": 2,
+  "inventory_target": 8,
+  "invalid_ready_entries": [],
+  "newly_observed_promotion": {
+    "notice_id": "a307413",
+    "scheduled_at": "2026-11-30T12:00:00+09:00",
+    "fingerprint": "abdbc3f96561a9126c770f4999b727d0013e90fde5962178a88ad19964e40c2e",
+    "readback_status": "writer.status=ready"
+  },
+  "slots": [
+    {
+      "slot": "2026-11-30T08:00:00+09:00",
+      "notice_id": "a307403",
+      "status": "ready",
+      "posted": false
+    },
+    {
+      "slot": "2026-11-30T12:00:00+09:00",
+      "notice_id": "a307413",
+      "status": "ready",
+      "posted": false
+    },
+    {
+      "slot": "2026-11-30T16:00:00+09:00",
+      "status": "missing",
+      "candidate": "a307343",
+      "candidate_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+      "findings": "접수 진행중, 12/4 18:00 마감, 총 4명(무기계약직 및 비정규직 혼합). 기관 공지사항 3182번 실제 확인. 고용형태별 인원 미확정, ALIO HWP fileNo3089531 HTTP403. 이미지와 생산 검증 미실행.",
+      "alternative": {
+        "id": "a307039",
+        "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307039",
+        "findings": "군산발전본부 기간제 후생담당원 1명, 만55세 이상 및 건강진단 요건, 12/2 14:00 마감. 공식 상세 확인; 첨부·카드 및 생산 검증 대기.",
+        "official_page_receipt_sha256": "d6c5184604f059ece96a96bcf14ffac6f72b0904a3cb223d0bfd2fd3319ff867",
+        "receipt_checked_at": "2026-11-30T02:57:38.608358+09:00"
+      }
+    },
+    {
+      "slot": "2026-11-30T20:00:00+09:00",
+      "status": "missing",
+      "candidate": "a307177",
+      "candidate_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
+      "findings": "보훈지청 추천 필수, 12/3 10:00 마감. ALIO PDF fileNo3088260 HTTP403, 기관 상세 게시판 접근은 성공했으나 첨부 내용 미확인.",
+      "alternative": {
+        "id": "a307326",
+        "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+        "findings": "교육행정(입학팀) 인턴 1명, 만34세 이하 및 전일제 근무 가능, 12/8까지 접수(시간 미명시). 공식 상세 확인; 첨부 및 생산 검증 대기."
+      }
+    }
+  ],
+  "duplicate_check": {
+    "queue_and_posted_ids": "a307343,a307177,a307039,a307326 absent",
+    "today_claims_in_state_tree": 0
+  },
+  "local_error": "git ls-remote https://github.com/kllollain-max/careerpick.git HEAD: Could not resolve host: github.com; exit 128",
+  "new_approved_by_this_run": 0,
+  "actual_posts_this_run": 0,
+  "astra_invoked": false,
+  "independent_model_review": false,
+  "production_validation_this_run": "not_run",
+  "next_action": "16시 후보 우선: 기존 공식 원본 수집 경로에서 정확한 모집표 확인 또는 a307039 검토. 20시 후보와 대체 후보 이어서 검토. 기존 정규 검사로만 승격.",
+  "schedule_changed": false,
+  "manual_dispatch": false
+}
