@@ -248,5 +248,88 @@
       "2026-11-30T08:00:00+09:00",
       "2026-11-30T12:00:00+09:00"
     ]
+  },
+  "source_proof_revision_1547": {
+    "checked_at": "2026-11-29T15:47:14+09:00",
+    "recorded_at": "2026-11-29T15:49:28+09:00",
+    "state_head": "9e57b96515720bfc44925dd964a0ad54789ec64b",
+    "main_sha": "9c655a3b6a43446404b37555b9f8c5d2b51eb9fb",
+    "queue_blob": "63552bd4dad3d186f293ae977f27f7986e1cc568",
+    "handoff_blob": "cda380fde144c63994dc0626fcade3d2ba2df30e",
+    "source_verification": {
+      "status": "production_inspect_bundle_passed_alio_only",
+      "script": "scripts/threads_source_verification.py",
+      "exact_git_blob": "93b99925e300f6b9ddaa83db0b5b745999e09f6d",
+      "run_id": 46223595275,
+      "operation_artifact_id": 15294917838,
+      "operation_artifact_sha256": "0603c9dba25ca8367a869c121c867accc22d7b67d46a7f7bfc18e9c9488e48b0",
+      "pages_artifact_id": 15294638757,
+      "pages_artifact_sha256": "14b9f6b5bb9a8ca8ddc50695a460f8afafda193417bd5dbe8c01b5cbf9bfa36a",
+      "alio_sha256": "2e2e40e63995c4d83df5919cf4daacc938cbfc282bd0413a21dd56814d896445",
+      "alio_detail_sha256": "d75f8f8f709609c0c5ea9851b9127641da62a4f71e29b6a90be004161cad2e83",
+      "verified_at": "2026-11-29T13:10:58+09:00",
+      "original_snapshot_at": "2026-11-29T00:58:39+09:00",
+      "source_files_written_to_repository": 0,
+      "local_test": "Fetched exact production file, git hash-object matched remote SHA; downloaded both authenticated artifacts, checked exact ZIP digests, extracted alio and alio-detail exact bytes, called inspect_bundle and attach and verified_time. No time or receipt fabrication. Cleaneye excluded by production inspection.",
+      "slot_test": {
+        "2026-11-30T08:00:00+09:00": "PASS",
+        "2026-11-30T12:00:00+09:00": "PASS",
+        "2026-11-30T16:00:00+09:00": "SOURCE_PROOF_STALE"
+      }
+    },
+    "slots": {
+      "approved_latest_preflight": [
+        "2026-11-29T16:00:00+09:00",
+        "2026-11-29T20:00:00+09:00"
+      ],
+      "missing_next_four": [
+        "2026-11-30T08:00:00+09:00",
+        "2026-11-30T12:00:00+09:00"
+      ],
+      "ready_count": 2,
+      "inventory_target": 8,
+      "preflight_at": "2026-11-29T14:23:30.720331+09:00"
+    },
+    "caregiver_review": {
+      "status": "not_approved",
+      "official_notice": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+      "official_board": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+      "correction_scope": "Latest first page visible; 11/24 notice first, no subsequent correction/cancellation visible on that page.",
+      "pdf_receipt_sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+      "pdf_direct_read": "HTTP403",
+      "local_git_access": "Could not resolve host: github.com",
+      "local_preview_hashes_rechecked": true,
+      "production_card_uploaded": false,
+      "production_validated": false,
+      "remaining": "Actual PDF semantic read/official receipt GET, production card and queue validation, approved submissions and CAS registration. Source-snapshot freshness obstacle cleared for morning and noon only by digest-proven 13:10:58 verification."
+    },
+    "next_noon_alternative": {
+      "notice_id": "a307343",
+      "status": "reserve_official_public_text_reviewed_not_approved",
+      "reason": "a307326 official summary lacks exact deadline time; attached PDF direct GET 403. a307413 total two with two distinct recruitment units and differing durations, unit count not verified. a307343 public official evidence has exact count, time, basic qualification and a single role; prioritize after original if source available.",
+      "official_urls": [
+        "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+        "https://www.kead.or.kr/bbs/deptgongji/bbsPage.do?menuId=MENU0895",
+        "https://www.kead.or.kr/?trk=public_post-text"
+      ],
+      "facts": {
+        "org": "한국장애인고용공단 경기남부직업능력개발원",
+        "role": "특정업무직(경비원)",
+        "count": 4,
+        "location": "경기",
+        "deadline": "2026-12-04T18:00:00+09:00",
+        "application": "이메일 접수만, 제출 후 유선 확인",
+        "conditions": "주야간 교대근무 가능 및 신임교육 이수 또는 법정 이수요건 제외 대상. 고용형태 및 연령 예외는 실제 원본 추가 검증 필요."
+      },
+      "correction_scope": "공단 게시판 최신 첫 페이지 3182번 확인; 이후 별도 정정/취소 표제 미발견. 전체 게시판 부재를 주장하지 않음.",
+      "duplicate_check": "Exact notice ID absent from queue, staging, submissions, and main posted JSON at observed blobs; no matching audit file or slot claim in state tree. Not a completed production duplicate check.",
+      "draft": "한국장애인고용공단 경기남부직업능력개발원 경비원 4명을 모집해요.\n주·야간 교대근무가 가능해야 하며, 일반경비원 신임교육 이수 또는 법정 교육 제외 요건을 충족해야 해요.\n12월 4일 18시까지 이메일 접수만 가능하며 제출 후 전화 확인이 필요해요. 고용형태·나이 등 세부조건은 공고문을 확인하세요.\n자세한 사항은 프로필링크 확인",
+      "production_validated": false,
+      "approved_for_queue": false
+    },
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "new_queue_entries": 0,
+    "meta_posted": false
   }
 }
