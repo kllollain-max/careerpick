@@ -16112,6 +16112,250 @@
           "production_validation_status": "pending_existing_scheduled_ingest"
         }
       }
+    },
+    {
+      "notice_id": "a307403",
+      "source": "alio",
+      "official_id": "307403",
+      "scheduled_at": "2026-11-30T08:00:00+09:00",
+      "format_id": "hiring_core",
+      "prepared_at": "2026-11-29T11:48:53.986Z",
+      "prompt_sha256": "d6da0567d9590ecaa1e1fe3dc35f4667964fc7727570cdcb3af44b93a0e2d4df",
+      "publication_policy_id": "careerpick-threads-v5-20261111",
+      "publication_policy_sha256": "891e69f93cfc5a8b4cbeff9877fda36b5675a44a4daad067da48e6a6e1407f4d",
+      "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
+      "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
+      "image_job": {
+        "id": "a307403",
+        "org": "한국보훈복지의료공단",
+        "title": "요양보호직",
+        "count": 8,
+        "employment": "정규직",
+        "location": "경기",
+        "due": "2026-12-08",
+        "deadline_label": "2026-12-08 17:30"
+      },
+      "writer": {
+        "status": "ready",
+        "post_text": "한국보훈복지의료공단 수원보훈요양원 요양보호직 8명 모집해요.\n\n경기 수원 근무, 1명 우선·7명 결원 발생 시 2027년 내 순차 임용이며 3개월 수습 후 근무성적이 양호하면 정규직으로 임용해요.\n요양보호사 자격증과 3교대 근무가 필요해요. 남성은 군필 또는 면제, 정년 등 공통요건도 확인하세요.\n12월 8일 17:30까지 이메일·등기우편·방문 도착분 접수예요.\n\n자세한 사항은 프로필링크 확인",
+        "draft_text": null,
+        "reply_texts": [],
+        "review": {
+          "notice_id": "a307403",
+          "scheduled_at": "2026-11-30T08:00:00+09:00",
+          "verification_basis": "checked_official_source",
+          "checked_at": "2026-11-29T20:34:03.286538+09:00",
+          "reference_at": "2026-11-29T11:48:53.986Z",
+          "source_refs": [
+            {
+              "url": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+              "checked_at": "2026-11-29T20:34:03.286538+09:00",
+              "document_sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+              "size_bytes": 504694,
+              "content_type": "application/pdf;charset=utf-8",
+              "text": "요양보호직 · 장기요양시설 요양보호관련 업무(신체활동, 일상생활, 정서지 8 간호과 (요양보호사) 원 등)\n정규직(3개월 수습기간 후 근무성적이 양호한 경우 정규직 임용)\n경기도 수원시 장안구 광교산로 95\n요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자\n접수기간: 2026. 11. 24.(화) ~ 12. 8.(화) 17:30\n이메일(songmg124@bohun.or.kr), 등기우편, 방문 접수 ※ 등기 우편 접수 주소: 경기도 수원시 장안구 광교산로 95 요양보호사, 미화 ※ 접수는 마감일인 12. 8.(화) 17:30까지 도착에 한함\n1차 1명 2027. 1. 4.(월) 합격순에 따른 순차 임용(정원 범위 내) 요양보호사 - 요양보호사 추가 결원 발생 상황에 2차 7명 결원 발생 시(수시) 따라 합격자 발표일로부터 ‘27년 내 순차적 수시 임용",
+              "text_basis": "Actual PDF from GitHub Actions artifact 15308259852, manifest 20:34:10 raw retrieval; verified ZIP digest and PDF SHA, pdftotext -layout p1,2,6,8; previous semantic review reused after exact digest match."
+            },
+            {
+              "url": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+              "checked_at": "2026-11-29T20:34:04.912595+09:00",
+              "document_sha256": "80eb4c9d610edb579dddc00c5f19c8aae9d50e1f3e8b4b8466b2051a8a4ed87b",
+              "size_bytes": 84566,
+              "text": "2026년 11월 직원(간호조무사, 요양보호사, 미화, 청년인턴) 공개채용 공고 2026.11.24"
+            }
+          ],
+          "missing_or_conflicting": [],
+          "cta_check": "passed",
+          "media_check": "passed",
+          "length_check": "measured_within_limit",
+          "target_reader": "경기 수원 요양보호사 자격증을 활용해 정규직을 검토하는 구직자",
+          "central_message": "요양보호직 8명 중 1명 우선·7명 결원 시 순차 임용, 수습 조건, 마감",
+          "pattern_id": "P5",
+          "repetition_check": "checked",
+          "pre_publish_checks": [
+            "정규 run 46257847604의 artifact 15308259852 ZIP SHA256 3a5bcba2ff2e2319cee988412e33dd3e137e2ab48288316c47db01d26fe2b908 일치, 실제 PDF 504694바이트 SHA256 일치. PDF 모집표, 자격·신분·접수 및 임용일 표 직접 대조. ALIO 진행중, 기관 게시판 첫 페이지 11/24 공고가 최신이며 그 범위 정정/취소 미발견.",
+            "19시 정규 운영 pages artifact 15305358716 digest 2b7ed836b30aea405bcadfdca4c8e18743482be0bdf6fa834eae635e4eb49efe 확인, 실제 alio.json에 a307403, alio-detail.json에 동일 ID 및 현재 main index.html #job= 경로 확인. 실제 사이트 브라우저 렌더 미실행, snapshot route 확인만.",
+            "최신 큐·staging·제출·게시 이력/08시 claim 대조. 실제 20시 TEXT 게시 accepted. 새 08시 IMAGE 예상. 로컬 DNS github.com 실패, 생산 verify_official_receipt/validate_entry/plan/merge 및 생산 카드 검증 미실행. 이 파일은 검수 제출 전용이며 운영큐 ready 승인 아님. 기존 정규 ingest의 실제 카드 전송 및 검수와 필수 생산 검사 이후에만 승격.",
+            "21:46 KST: actual production card transfer (run 46259929495; facts SHA 09bcdc303dc8c616024b9ec60d63dc936179d5503c750f7a1fd909a53d6f3765) JPEG 1080 and PNG 360 independently displayed in this review, readable Korean and numerals, title/count/employer/deadline/conditional sequential appointment match official excerpt and post. Exact bytes saved to main commit 4a196a2005cb9220db3a71df3f8b84f520c3a56d and authenticated base64 readback matched both; public raw GET via web returned DisabledError; no public access or full production pixel verification claim. Final scheduled ingest/receipt/queue validation and approval still pending."
+          ],
+          "omitted_optional_facts": [
+            "급여·가점·전체 결격사유 등은 생략, 지원자격 전체 판정 아님."
+          ],
+          "application_period": {
+            "start": "2026-11-24",
+            "start_date_only": true,
+            "end": "2026-12-08T17:30:00+09:00",
+            "date_only": false,
+            "official_precision_verified": true,
+            "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+            "evidence": "접수기간: 2026. 11. 24.(화) ~ 12. 8.(화) 17:30",
+            "current_open_verified": true
+          },
+          "profile_target": {
+            "verified": true,
+            "notice_id": "a307403",
+            "url": "https://kllollain-max.github.io/careerpick/",
+            "notice_url": "https://kllollain-max.github.io/careerpick/#job=a307403",
+            "checked_at": "2026-11-29T11:48:53.986Z",
+            "verification_method": "source_snapshot_and_route",
+            "source_commit": "3a678d424eefbe1bf0850ed25565a98f155b7825",
+            "live_rendered": false
+          },
+          "fact_evidence": [
+            {
+              "field": "title",
+              "value": "요양보호직",
+              "excerpt": "요양보호직 · 장기요양시설 요양보호관련 업무(신체활동, 일상생활, 정서지 8 간호과 (요양보호사) 원 등)",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+            },
+            {
+              "field": "count",
+              "value": 8,
+              "excerpt": "요양보호직 · 장기요양시설 요양보호관련 업무(신체활동, 일상생활, 정서지 8 간호과 (요양보호사) 원 등)",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+            },
+            {
+              "field": "employment",
+              "value": "정규직",
+              "excerpt": "정규직(3개월 수습기간 후 근무성적이 양호한 경우 정규직 임용)",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+            },
+            {
+              "field": "location",
+              "value": "경기",
+              "excerpt": "경기도 수원시 장안구 광교산로 95",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+            }
+          ],
+          "v5": {
+            "policy_id": "careerpick-threads-v5-20261111",
+            "contract_version": 2,
+            "restrictions_complete": true,
+            "fact_consistency_check": "passed",
+            "hook_candidates": [
+              {
+                "id": "job",
+                "type": "job",
+                "text": "한국보훈복지의료공단 수원보훈요양원 요양보호직 8명 모집해요."
+              },
+              {
+                "id": "target",
+                "type": "target",
+                "text": "수원에서 요양보호직 정규직을 검토하는 분께 알려드려요."
+              },
+              {
+                "id": "deadline",
+                "type": "deadline",
+                "text": "12월 8일 17:30 마감하는 수원보훈요양원 요양보호직 채용이에요."
+              }
+            ],
+            "selected_hook_id": "job",
+            "first_sentence_type": "job",
+            "hook_review": {
+              "factual": true,
+              "target_clear": true,
+              "natural": true
+            },
+            "key_restrictions": [
+              {
+                "text": "요양보호사 자격증과 3교대 근무가 필요해요.",
+                "excerpt": "요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자",
+                "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+                "classification": "required",
+                "logic": "all_of",
+                "paths": [
+                  {
+                    "summary": "요양보호사 자격증",
+                    "excerpt": "요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자",
+                    "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+                  },
+                  {
+                    "summary": "3교대 근무",
+                    "excerpt": "요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자",
+                    "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+                  }
+                ]
+              },
+              {
+                "text": "남성은 군필 또는 면제",
+                "excerpt": "요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자",
+                "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+                "classification": "required",
+                "logic": "any_of",
+                "paths": [
+                  {
+                    "summary": "군필",
+                    "excerpt": "요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자",
+                    "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+                  },
+                  {
+                    "summary": "면제",
+                    "excerpt": "요양보호사 자격증 소지자 · 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자 · 3교대 근무 가능한 자 · 남자의 경우 병역을 필하였거나 면제된 자",
+                    "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902"
+                  }
+                ]
+              },
+              {
+                "text": "3개월 수습 후 근무성적이 양호하면 정규직으로 임용해요.",
+                "excerpt": "정규직(3개월 수습기간 후 근무성적이 양호한 경우 정규직 임용)",
+                "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+                "classification": "required",
+                "logic": "single"
+              },
+              {
+                "text": "1명 우선·7명 결원 발생 시 2027년 내 순차 임용",
+                "excerpt": "1차 1명 2027. 1. 4.(월) 합격순에 따른 순차 임용(정원 범위 내) 요양보호사 - 요양보호사 추가 결원 발생 상황에 2차 7명 결원 발생 시(수시) 따라 합격자 발표일로부터 ‘27년 내 순차적 수시 임용",
+                "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+                "classification": "required",
+                "logic": "single"
+              }
+            ],
+            "recruitment_unit": {
+              "scope": "single_recruitment_unit",
+              "title": "요양보호직",
+              "count": 8,
+              "employment": "정규직",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+              "excerpt": "요양보호직 · 장기요양시설 요양보호관련 업무(신체활동, 일상생활, 정서지 8 간호과 (요양보호사) 원 등)"
+            },
+            "useful_point": {
+              "text": "12월 8일 17:30까지 이메일·등기우편·방문 도착분 접수예요.",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+              "excerpt": "이메일(songmg124@bohun.or.kr), 등기우편, 방문 접수 ※ 등기 우편 접수 주소: 경기도 수원시 장안구 광교산로 95 요양보호사, 미화 ※ 접수는 마감일인 12. 8.(화) 17:30까지 도착에 한함"
+            },
+            "correction_check": {
+              "result": "none_found",
+              "source_ref": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+              "checked_at": "2026-11-29T11:48:53.986Z",
+              "scope": "기관 공식 채용목록 첫 페이지와 ALIO 307403 진행중 상세, 현재 공개 목록에서 해당 정정/취소 표제 미발견; 전수검사 아님."
+            },
+            "style_rewrites": 1,
+            "selection_reason": "기존 수원보훈요양원 초안 완성, 실제 원본 PDF 동일 SHA 확인. 20시 TEXT 게시 후 08시 IMAGE 예상, 정규 ingest에서 카드 생성/검증 필요.",
+            "public_preview": {
+              "main_text": "한국보훈복지의료공단 수원보훈요양원 요양보호직 8명 모집해요.\n\n경기 수원 근무, 1명 우선·7명 결원 발생 시 2027년 내 순차 임용이며 3개월 수습 후 근무성적이 양호하면 정규직으로 임용해요.\n요양보호사 자격증과 3교대 근무가 필요해요. 남성은 군필 또는 면제, 정년 등 공통요건도 확인하세요.\n12월 8일 17:30까지 이메일·등기우편·방문 도착분 접수예요.\n\n자세한 사항은 프로필링크 확인",
+              "detail_reply": ""
+            },
+            "card_restriction": "1명 우선·7명 결원 발생 시 2027년 내 순차 임용",
+            "experiment_eligible": false,
+            "experiment_exclusion_reason": "Supply recovery",
+            "card_visual_review": {
+              "status": "passed",
+              "reviewed_width": 360,
+              "reviewed_at": "2026-11-29T12:47:10.800Z",
+              "layout_version": "careerpick-single-main-card-v2",
+              "facts_sha256": "09bcdc303dc8c616024b9ec60d63dc936179d5503c750f7a1fd909a53d6f3765",
+              "asset_path": "threads-images/a307403.jpg",
+              "preview_asset_path": "threads-images/a307403-360.png",
+              "sha256": "fddb6fce116f854cd9c455eac3cc4af80bd7f97f0b30f2c99cdbb66b836ddffe",
+              "preview_sha256": "7391e71ee38084e6ba59de56da2ef41235ac561fa2a3485af007d10caadd3339"
+            }
+          },
+          "astra_invoked": false,
+          "independent_model_review": false,
+          "review_mode": "single_official_fact_review",
+          "production_validation_status": "pending_scheduled_ingest_after_actual_card_visual_review"
+        }
+      }
     }
   ]
 }
