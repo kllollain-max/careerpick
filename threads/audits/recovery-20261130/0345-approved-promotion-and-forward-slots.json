@@ -219,6 +219,86 @@
       "independent_model_review": false,
       "production_validation_this_run": "not_run_locally; existing scheduled preflight reports 2 approved only",
       "next_action": "16/20 슬롯 실제 생산 증빙을 갖춘 후보부터 보충; 새 예비 후보는 승인 수량으로 계산 금지; 기존 원고/게시기 설정 변경 금지"
+    },
+    {
+      "observation_kst": "2026-11-30 06:43 KST 회차",
+      "preflight_run_id": "46309820004",
+      "preflight_checked_at": "2026-11-30T06:02:19.382314+09:00",
+      "main_sha": "9788e497512ff080cebd7a26d0d2dad1cd1f8afb",
+      "state_observed": "75b9816f8446811313651c31f44e582d78767bf0",
+      "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+      "queue_entries": 74,
+      "staging_blob": "328655e9274c7e86221e461bd38db2ed755db27b",
+      "staging_entries": 43,
+      "posted_blob": "b2ebe1d69ad806515eab0497e8fe27faa1365d10",
+      "approved_ready": 2,
+      "inventory_target": 8,
+      "invalid_ready_entries": [],
+      "approved_slots": [
+        "2026-11-30T08:00:00+09:00",
+        "2026-11-30T12:00:00+09:00"
+      ],
+      "missing_slots": [
+        "2026-11-30T16:00:00+09:00",
+        "2026-11-30T20:00:00+09:00",
+        "2026-12-01T08:00:00+09:00",
+        "2026-12-01T12:00:00+09:00",
+        "2026-12-01T16:00:00+09:00",
+        "2026-12-01T20:00:00+09:00"
+      ],
+      "meta_inventory_checked_at": "2026-11-30T06:02:25.918745+09:00",
+      "meta_today_posts": 0,
+      "changes": {
+        "new_employer_source_paths": [
+          {
+            "notice_id": "a307313",
+            "existing_handoff_slot": "2026-12-01T12:00:00+09:00",
+            "status": "alternate_unapproved_existing_draft",
+            "alio": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307313",
+            "employer": "https://www.rch.or.kr/web/rchkyungin/bbs/employment/1391",
+            "employer_notice_image": "https://www.rch.or.kr/web/rchkyungin/file/image/uu/0a9a9d8fd245432fb770177ede6f0b51",
+            "finding": "Official ALIO detail and hospital board title read. Incheon, one fixed-term replacement occupational therapist; occupational therapist license mandatory, pediatric occupational therapy experience preferred, age below 60 at appointment, Dec 7 closing date. Employer notice image rendered at low resolution; full text/byte hash not established. ALIO PDF fileNo3089260 HTTP403; Red Cross application portal timeout; exact closing hour unverified. No duplicate draft or promotion."
+          },
+          {
+            "notice_id": "a307310",
+            "existing_handoff_slot": "2026-12-01T08:00:00+09:00",
+            "status": "alternate_unapproved_existing_draft",
+            "alio": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307310",
+            "employer": "https://www.rch.or.kr/web/rchkyungin/bbs/employment/1387",
+            "receipt_sha256": "7c8ae19fc0b69f0bfb434e623f4399fb2831d2625983e23687944497aeeb51cd",
+            "receipt_checked_at": "2026-11-30T06:02:25.766628+09:00",
+            "finding": "Official ALIO and hospital board title match. One Incheon replacement physical therapist (unit 1); physical therapist license AND one of NDT/Bobath/PNF/TONA 120+ hours, pediatric exercise therapy experience preferred. Dec 7 date only. Full notice image/attachment and production verification pending."
+          }
+        ],
+        "additional_checks": [
+          {
+            "notice_id": "a307361",
+            "finding": "ALIO current official notice expressly restricts eligibility to employment-support beneficiaries OR persons with disabilities; title says general competition. Third-party reproduction of government posting omits that restriction; not proof of official contradiction, but official employer original unavailable and ATS list does not show current posting. Do not publish eligibility until resolved.",
+            "receipt_sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
+            "receipt_checked_at": "2026-11-30T06:02:23.880868+09:00"
+          },
+          {
+            "notice_id": "a307326",
+            "finding": "ALIO current, Dec 8 date-only; employer ATS home no readable lines and official PDF fileNo3089374 HTTP403. Existing draft preserved.",
+            "receipt_sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
+            "receipt_checked_at": "2026-11-30T06:02:25.550430+09:00"
+          }
+        ]
+      },
+      "duplicate_check": {
+        "queue_and_posted": "a307313,a307310,a307361,a307326 absent in complete queue and posted blob readback",
+        "staging": "a307313,a307310 absent",
+        "current_slot_claims": 0
+      },
+      "local_error": "git ls-remote failed host resolution; urllib GET to hospital official image and ALIO [Errno -3] Temporary failure in name resolution",
+      "production_validation_this_run": "not_run_locally; existing preflight confirms two ready; no gate bypass",
+      "astra_invoked": false,
+      "independent_model_review": false,
+      "new_ready": 0,
+      "new_posts": 0,
+      "next_action": "Existing 16/20 candidates first if official unit and production checks available. Reuse the two existing rehabilitation hospital drafts and exact employer pages as fallback; verify deadline, official attachment bytes, correction, production gates and image if required, no duplicated drafts. a307271 ends at 16:00 and cannot fill 20:00.",
+      "schedule_changed": false,
+      "manual_dispatch": false
     }
   ]
 }
