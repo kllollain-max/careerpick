@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-29T12:39:29.759611+09:00",
-  "run_id": "46221330706",
-  "source_commit": "b3ecfa5c5d68fae35f22dbef08c3a62ab57b6494",
+  "captured_at": "2026-11-29T13:12:56.259490+09:00",
+  "run_id": "46223773905",
+  "source_commit": "9c655a3b6a43446404b37555b9f8c5d2b51eb9fb",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-11-29T12:39:22.559106+09:00",
+    "time": "2026-11-29T13:12:41.154288+09:00",
     "future_slots": [
       "2026-11-29T16:00:00+09:00",
       "2026-11-29T20:00:00+09:00",
@@ -18,7 +18,7 @@
       "2026-12-01T08:00:00+09:00",
       "2026-12-01T12:00:00+09:00"
     ],
-    "next_media": "TEXT",
+    "next_media": "IMAGE",
     "promoted": [],
     "refused": [
       {
@@ -175,7 +175,7 @@
       },
       {
         "notice_id": "a307341",
-        "reason": "SLOT_ALREADY_OCCUPIED"
+        "reason": "DUPLICATE_POST"
       },
       {
         "notice_id": "a307565",
@@ -196,10 +196,8 @@
     "inventory_shortfall": 6,
     "replenishment_required": true,
     "invalid_ready_entries": [],
-    "pending_active_slots": [
-      "2026-11-29T12:00:00+09:00"
-    ],
-    "media_forecast_conditional_on_active_slot": true,
+    "pending_active_slots": [],
+    "media_forecast_conditional_on_active_slot": false,
     "approved_future_slots": [
       "2026-11-29T16:00:00+09:00",
       "2026-11-29T20:00:00+09:00"
@@ -2624,7 +2622,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:26.319275+09:00",
+          "checked_at": "2026-11-29T13:12:45.682864+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2647,7 +2645,7 @@
           "sha256": "d6c5184604f059ece96a96bcf14ffac6f72b0904a3cb223d0bfd2fd3319ff867",
           "size_bytes": 9246,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:26.076023+09:00",
+          "checked_at": "2026-11-29T13:12:45.953665+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2670,7 +2668,7 @@
           "sha256": "659e4d750e04be368792caa3cf2d486bb513ad83912a55db5d147314e1a3259f",
           "size_bytes": 11352,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:26.221040+09:00",
+          "checked_at": "2026-11-29T13:12:44.816159+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2693,7 +2691,7 @@
           "sha256": "c8e6c393b18f4dd4bc89693364e166279bbb645e22698468aced7ca084aa36ac",
           "size_bytes": 10808,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:26.511126+09:00",
+          "checked_at": "2026-11-29T13:12:45.973126+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2716,7 +2714,7 @@
           "sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
           "size_bytes": 11152,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:28.266750+09:00",
+          "checked_at": "2026-11-29T13:12:48.085140+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2739,7 +2737,7 @@
           "sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
           "size_bytes": 9310,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:27.970169+09:00",
+          "checked_at": "2026-11-29T13:12:47.861430+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2762,7 +2760,7 @@
           "sha256": "ab221824163ce36666f053ab9e956a0538edfe77459b5fa0d5f64013fa68fa5e",
           "size_bytes": 17367,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:28.318430+09:00",
+          "checked_at": "2026-11-29T13:12:48.425721+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -2773,27 +2771,50 @@
         "draft_text_has_notice": true
       },
       {
-        "notice_id": "a307089",
-        "suggested_slot": "2026-11-30T16:00:00+09:00",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307089",
+        "notice_id": "a307403",
+        "suggested_slot": "2026-12-01T12:00:00+09:00",
+        "official_url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
         "publisher_validate_entry": "not_run",
         "source": {
-          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307089",
-          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307089",
-          "sha256": "3bf88a80b74e16a9bd49c16f2c639a863a1d20c841641b0bfc832b28f379d768",
-          "size_bytes": 11981,
+          "url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+          "final_url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+          "sha256": "14ca2b99ea11e107969a8cd5573e6a85e043a8311ada6c3530a50bfa872265f4",
+          "size_bytes": 117259,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-11-29T12:39:28.051240+09:00",
+          "checked_at": "2026-11-29T13:12:47.901153+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
-          "official_page_title": "잡알리오",
-          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 서울적십자병원 계약직(병동 의료지원(A)) 신규채용 공고 2026.11.16 / 진행중 공공기관 채용정보 기관명 대한적십자사 표준직무(NCS) 보건.의료 고용형태 비정규직 학력정보 학력무관 채용구분 신입+경력 근무지 서울 근무분야 보건직 채용인원 2 우대조건 취업지원대상자, 장애인, 북한이탈주민 공고기간 26.11.16 ~ 26.12.02 응시자격 ○ 응급구조사 1급 자격증 제출한 자 ○ 최소학력(응급구조학) 졸업증명서 및 성적증명서 제출한 자 결격사유 1. 피성년후견인과 피한정후견인 2. 파산자로서 복권되지 아니한 자 3. 금고 이상의 실형을 선고받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날부터 5년이 지나지 아니한 자 4. 금고이상의 형을 받고 그 집행유예의 기간이 완료된 날로부터 2년을 경과하지 아니한 자 5. 금고이상의 형의 선고유예를 받은 경우에 그 선고유예기간중에 있는 자 6. 법원의 판결 또는 다른 법률에 의하여 자격이 상실 또는 정지된 자 7. 징계에 의하여 파면의 처분을 받은 때로부터 5년을 경과하지 아니한 자 8. 징계에 의하여 해임의 처분을 받은 때로부터 3년을 경과하지 아니한 자 9. 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 제82조에 따른 비위 면직자 등의 취업제한 적용을 받는 자 10. 공공기관에서 채용비위로 면직 또는 채용취소된 때부터 5년이 지나지 아니한 자 11. 다음 각 목의 어느 하나에 해당하는 죄를 범한 사람으로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 자 가.「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 나.「정보통신망 이용촉진 및 정보보호등에 관한 법률」 제74조제1항제2호 및 제3호에 규정된 죄 다. 「스토킹범죄의 처벌 등에 관한 법률」제2조제2호에 따른 스토킹범죄 12. 미성년자에 대한 다음 각 목의 어느 하나에 해당되는 죄를 저질러 파면·해임되거나 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 자(집행유예를 선고받은 후 그 집행유예기간이 경과한 자를 포함한다) 가.「성폭력범죄의 처벌 등에 관한 특례법」제2조에 따른 성폭력범죄 나.「아동·청소년의 성보호에 관한 법률」제2조제2호에 따른 아동·청소년 대상 성범죄 13. 직무와 관련하여 「형법」 제355조 및 제356조에 규정된 죄를 범한 자로서 300만원 이상의 벌금형을 선고받고 그 형이 확정된 후 2년이 지나지 아니한 자 ※ 대한적십자사직원운영규정 제56조(정년)에 해당되는 자(임용일 기준 만60세 이상인 자) 전형절차/방법 ○ 접수기간: 2026.11.16.~2026.12.02. ○ 서류심사 합격자 발표: 2026.12.07. ○ 면접전형: 2026.12.09. ○ 최종합격자 발표: 2026.12.11. ※ 각종 제출 서류에 ‘사진, 생년월일, 성별, 학교명’이 들어가는 부분은 삭제 후 제출 ※ 전형별 발표방법: 우리병원 홈페이지 (https://www.rch.or.kr/web/rchseoul/bbs/employment) 공고 ※ 서류심사: 모집인원의 7배수 이내 합격 ※ 면접전형: 면접위원이 채점한 평점의 평균이 15점 이상인 자 중 고득점자 순위(25점 만점) 우대내용 ○ 우대사항 - 국가유공자 등 예우 및 지원에 관한 법률 제29조 및 독립유공자예우에 관한 법률 제16조에 해당하는 자 - 5.18민주유공자예우 및 단체설립에 관한 법률 제20조 및 특수임무유공자 예우 및 단체설립에 관한 법률 제 19조의 규정에 의한 취업지원대상자 - 보훈보상대상자 지원에 관한 법률 제33조 및 고엽제후유의증 등 환자지원 및 단체설립에관한 법률 제7조에 해당하는 자 - 장애인고용촉진 및 직업재활법 제2조 제1호 규정에 의한 장애인 - 북한이탈주민 보호 및 정착지원에 관한 법률에 따른 북한이탈주민 전형단계별 채용정보 계약직(병동 의료지원(A)) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 3. 채용공고문(261214_계약직(병동 의료지원(A))).hwp 입사지원서 입사지원서(병동 의료지원).hwpx 직무기술서 직무기술서(병동 의료지원).hwp 기타 첨부파일 미첨부 사유 원문 URL https://www.redcross.or.kr/redrecruit 클립보드에 주소가 복사 되었습니다."
+          "official_page_title": "보훈요양원(복지사업) 상세 < 채용공고 < 채용정보 < 알림마당 < 한국보훈복지의료공단",
+          "visible_text_excerpt": "보훈요양원(복지사업) 상세 < 채용공고 < 채용정보 < 알림마당 < 한국보훈복지의료공단 본문으로 바로가기 메인메뉴 바로가기 화면크기 작게 보통 조금 크게 크게 가장크게 초기화 ENG 개인정보처리방침 통합검색 전체메뉴 고객의 소리 고객의 소리 이사장과의 대화 사이버민원실 민원등록 나의민원 자주하는질문 국민ㆍ고객제안참여 고객서비스 헌장 국가유공자 및 VHS정신 VHS 서비스 이행표준 고객불만족 신고센터 규제개선 신문고 규제개선 신문고 이용안내 규제개선 제안하기 규제개선 발굴과제 기업성장응답센터 정보공개 정보공개 정보공개 안내 정보공개제도란 비공개대상정보 세부기준 자료방 정보공개 청구 정보공개 조회 사전정보공개 사전정보공개목록 사전정보공개 즐겨찾기 사업실명제 공공데이터 경영공시 경영공시 개요 경영공시 자료 ESG경영 ESG경영 공정거래 자율준수 프로그램 이사장 자율준수 의지선언 ESG경영 ESG선언문 ESG경영추진전략 ESG실행체계 지속가능경영보고서 협력사 ESG경영 환경 환경경영 방침 환경경영 체계 사회 인권경영 사회공헌 안전보건 지배구조 윤리경영 규제입증책임제 공단자료실 공단자료실 공단규정 및 관련법령 주요정책자료 규정 제ㆍ개정예고 공단사업 안내 공단사업 안내 의료사업 사업소개 보훈병원소개 진료체계 및 이용대상 고엽제 검진 및 절차 보훈의료복지통합서비스 복지사업 공단이용 안내 보훈병원 이용안내 위탁병원 이용안내 위탁진료안내 보훈요양원 이용안내 국가유공자 지원안내 주거환경개선사업 추진배경 사업내용 사업절차 주거환경개선서비스 소식 알림마당 알림마당 공단소식 기관소식 채용정보 채용공고 인재상 및 채용제도 친인척 채용정보공개 입찰정보 보도자료 자주하는질문 e-홍보관 공단 브로슈어 · 리플릿 홍보 동영상 보훈공단 사보 보훈공단 40년사 사연공모전 수상 작품집 포스터/리플릿 칭찬합시다 온라인 구매제안 플랫폼 공공계약 무료 컨설팅 중소기업기술마켓 공단 소개 공단 소개 이사장 인사말 이사회 이사회 구성 이사회 운영 비상임이사 역대 이사장 설립배경/연혁 CI안내 심벌마크/슬로건 로고타입 시그니처 캐릭터 자료실 미션/비전 조직 및 기능 조직도 직원안내 임무 소속기구 본사 보훈병원 보훈요양병원 복지사업부서 찾아오시는길 패밀리사이트 열기 통합검색 검색 추천검색어 보훈복지 보훈병원 복지사업 진료안내 지원안내 민원실 검색 비활성화 전체메뉴 전체메뉴 모바일 메뉴 닫기 알림마당 공단소식 기관소식 채용정보 채용공고 인재상 및 채용제도 친인척 채용정보공개 입찰정보 보도자료 자주하는질문 e-홍보관 공단 브로슈어 · 리플릿 홍보 동영상 보훈공단 사보 보훈공단 40년사 사연공모전 수상 작품집 포스터/리플릿 칭찬합시다 온라인 구매제안 플랫폼 공공계약 무료 컨설팅 중소기업기술마켓 HOME 알림마당 채용정보 채용공고 보훈요양원(복지사업) 공유 밴드 페이스북 트위터(엑스) URL 복사 인쇄 보훈요양원(복지사업) 본사 보훈병원(의료사업) 보훈요양원(복지사업) 전체 [수원보훈요양원] 2026년 11월 직원(간호조무사, 요양보호사, 미화, 청년인턴) 공개채용 공고 작성자 송○경 등록일 2026.11.24 조회수 676 담당자(팀)명 수원보훈요양원 수원보훈요양원 공고 제2026-16호. [수원보훈요양원] 2026년 11월 직원(간호조무사, 요양보호사, 미화, 청년인턴) 채용공고. 국가유공자의 진료와 재활 및 복지증진사업을 수행하는 한국보훈복지의료공단 수원보훈요양원의 직원 채용 계획을 다음과 같이 공고합니다. 2026년 11월 24일. 수원보훈요양원장. 1. 모집인원 및 자격요건. 모집인원 ※ [붙임1] 직무명세서. 채용분야: 복지기능직(간호조무사), 인원: 1명, 직무내용: 입소자 건강관리 및 상담, 일상생활 지원. 투약관리, 간호처치 및 응급구호 등, 근무부서: 간호과. 채용분야: 요양보호직(요양보호사), 인원: 8명, 직무내용: 장기요양시설 요양보호관련 업무(신체활동, 일상생활, 정서지원 등), 근무부서: 간호과. 채용분야: 업무지원직(미화), 인원: 1명, 직무내용: 본원 공간 및 화장실 등의 청소활동과 청소품질관리 등 청결유지, 근무부서: 운영과. 채용분야: 청년인턴, 인원: 1명, 직무내용: 복지프로그램 보조, 근무부서: 복지과. 자격요건 ※ [붙임2] 결격사유. 필수 응시자격 및 우대사항. 공통 요건, 필수: 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자. 복지기능직(간호조무사), 필수: 간호조무사 자격증 소지자. 간호조무사 자격증을 취득한 후 의료법에 따른 병원급 이상 의료기관, 사회복지사업법에 따른 사회복지시설 또는 노인장기요양보험법에 따른 장기요양기관에서 간호 업무를 수행한 경력이 3년 이상인 자(각 경력 합산 가능). 3교대 근무가 가능한 자. 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자. 우대: 해당없음. 요양보호직(요양보호사), 필수: 요양보호사 자격증 소지자. 공단 인사규정 제44조에서 정하는 정년(60세)을 초과하지 않는 자. 3교대 근무 가능한 자. 남자의 경우 병역을 필하였거나 면제된 자. 우대: 해당없음. 업무지원직(미화), 필수: 청소업무 가능자. 학력제한 없음, 정년규정(65세)을 초과하지 않는 자. 남자의 경우 병역을 필하였거나 면제된 자. 우대: 해당없음. 청년인턴, 필수: 사회복지사 2급 이상 소지자. 청년고용촉진 특별법령에 따른 만15세 이상 만34세 이하인 청년. 학력 제한 없음. 우대: 해당없음. ※ 우대사항 반영 기준: 면접시험에서 비정량 우대. 2. 근무조건. 근무조건. 복지기능직(간호조무사). 신분: 정규직(3개월 수습기간 후 근무성적이 양호한 경우 정규직 임용). 근무시간: 3교대 근무. 근무장소: 수원보훈요양원(수원시 장안구 광교산로 95). 처우: 한국보훈복지의료공단 보수규정에 따름. ※ 4대보험 및 기타 복리후생은 내부규정에 따라 지급. 요양보호직(요양보호사). 신분: 정규직(3개월 수습기간 후 근무성적이 양호한 경우 정규직 임용). 근무시간: 3교대 근무. 근무장소: 수원보훈요양원(수원시 장안구 광교산로 95). 처우: 월 217만원 상당(세전). ※ 기타 수당, 복리후생 별도. ※ 근속기간 1년 미만 월평균 보수 약 "
         },
         "text_requires_independent_review": true,
         "notice_body_has_text": true,
-        "draft_text_has_notice": true
+        "draft_text_has_notice": true,
+        "attachment_receipts": [
+          {
+            "url": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+            "status": "raw_pdf_sha256_captured",
+            "sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+            "size_bytes": 504694,
+            "checked_at": "2026-11-29T13:12:53.651205+09:00",
+            "semantic_review": "required"
+          }
+        ],
+        "attachment_status": "all_raw_pdf_sha256_captured",
+        "attachment_review_required": true,
+        "employer_recruitment_board_receipt": {
+          "url": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+          "status": "board_bytes_fetched_for_independent_review",
+          "correction_absence_verified": false,
+          "publisher_validate_entry": "not_run",
+          "sha256": "146eed7256ac3670247bc3a8870609e19ba72e6e9130ef566ea80b99d1c66a22",
+          "size_bytes": 84566,
+          "checked_at": "2026-11-29T13:12:55.245935+09:00",
+          "target_notice_visible": true,
+          "semantic_review": "required"
+        }
       }
     ],
     "attempted": 8,
@@ -2870,12 +2891,20 @@
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-11-29T12:39:28.432648+09:00",
-    "window_start": "2026-11-27T03:39:28.432648+00:00",
+    "checked_at": "2026-11-29T13:12:55.372348+09:00",
+    "window_start": "2026-11-27T04:12:55.372348+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
     "posts": [
+      {
+        "post_id": "18029670293868353",
+        "timestamp": "2026-11-29T03:50:53+00:00",
+        "permalink": "https://www.threads.com/@hid_119/post/DgT534nERz6",
+        "is_reply": false,
+        "text_available": true,
+        "text_sha256": "5e783250768fc669146bdbd9936300db7437ddc425195015dfb53e1b71717689"
+      },
       {
         "post_id": "18146102527614494",
         "timestamp": "2026-11-28T23:29:17+00:00",
@@ -2915,14 +2944,6 @@
         "is_reply": false,
         "text_available": true,
         "text_sha256": "b2589cca3f5080d130fa481796b8116eb548c93a461f43e40491fa9a8cb41695"
-      },
-      {
-        "post_id": "17994774680865726",
-        "timestamp": "2026-11-27T03:52:01+00:00",
-        "permalink": "https://www.threads.com/@hid_119/post/DgOwaYmkaTP",
-        "is_reply": false,
-        "text_available": true,
-        "text_sha256": "a2f6c091e7ccf3e08515cdca61a0592f7a453a6d12395bc1223f1e23566c99de"
       }
     ],
     "meta_posted": false,
