@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "run_started_at": "2026-11-29T10:49:55+09:00",
+  "status": "unapproved_candidate_official_semantic_review",
+  "approved_for_queue": false,
+  "meta_posted": false,
+  "notice_id": "a307403",
+  "suggested_slot": "2026-11-30T08:00:00+09:00",
+  "media_forecast": "IMAGE_IF_12_16_20_PUBLISH_AS_PLANNED",
+  "source_commit": "b3ecfa5c5d68fae35f22dbef08c3a62ab57b6494",
+  "state_head": "32f8e1f0e409c909c02410697b2a2fb81bb21c72",
+  "queue_blob": "63552bd4dad3d186f293ae977f27f7986e1cc568",
+  "staging_blob": "e72ad9fa53a188c5c3cd1c348bece98b23e0812e",
+  "submissions_blob": "d1e9d0e1dea84d3726eeb27811b3355aa350e15a",
+  "posted_blob": "02e1f6de78cbea76fb3a4dff46243eff4605c5da",
+  "handoff_blob": "4dfcae92a7cc417e18a3221663c84f0fad881adc",
+  "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
+  "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
+  "official_evidence": [
+    {
+      "url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+      "scope": "기관 공고 제2026-16호 공개 본문 모집인원·요건·근무조건·접수방법 직접 읽기",
+      "facts": {
+        "unit_count": 8,
+        "total_count": 11,
+        "employment": "정규직(3개월 수습 후 근무성적 양호 시 임용)",
+        "location": "수원보훈요양원, 수원 장안구",
+        "requirements": "요양보호사 자격증, 3교대, 임용일 기준 정년(60세)을 초과하지 않는 자, 남성 군필 또는 면제, 공통 결격 요건",
+        "deadline": "2026-12-08T17:30:00+09:00",
+        "application": "이메일, 등기우편, 방문; 마감시각 도착분"
+      }
+    },
+    {
+      "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307403",
+      "scope": "진행중·전체 11명·요양보호사 필수조건 및 접수마감 교차 대조"
+    },
+    {
+      "url": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+      "scope": "공식 게시판 최신 목록에서 11/24 공고가 최상단, 해당 정정/취소 별도 게시 확인되지 않음; 조회 범위 첫 페이지 한정"
+    }
+  ],
+  "duplicate_check": "queue 72, staging 41, submissions 25 및 main posted 원문에서 a307403 미발견; 최신 state tree에서 해당 ID 별도 audit 미발견 및 11/30 08 claim 미발견",
+  "draft_text": "수원보훈요양원에서 요양보호사 8명을 모집해요.\n요양보호사 자격증과 3교대 근무가 필요하며 남성은 군필 또는 면제자여야 해요. 정년 등 공통조건도 확인하세요.\n3개월 수습 후 근무성적이 양호하면 정규직으로 임용해요. 12월 8일 17:30까지 이메일·등기우편·방문 접수예요.\n자세한 사항은 프로필링크 확인",
+  "body_chars": 169,
+  "semantic_review": "공식 공개 HTML의 모집인원 8명, 수습 조건, 접수 방식과 마감 사실 대조. 자격 전체 판정 아님. 실제 원문 바이트 및 생산 검증 미완료",
+  "astra_invoked": false,
+  "independent_model_review": false,
+  "production_validated": false,
+  "card_visual_review": false,
+  "remaining": [
+    "공식 첨부 PDF fileNo3089902 GET 403; 기관 HWP 링크는 웹에서 HTML로 돌아옴, 바이너리/SHA 미확보",
+    "로컬 git ls-remote DNS 실패: Could not resolve host: github.com",
+    "정규 원문 수집 경로로 실제 증빙 확보 및 writer_inputs/validate_entry/verify_official_receipt/카드 1080 및 360/queue 검사 필요",
+    "다음 게시 시점 24시간 신선도와 실제 이미지 교대 확인 후 승인"
+  ],
+  "ready_count": 3,
+  "inventory_target": 8,
+  "approved_future_slots": [
+    "2026-11-29T12:00:00+09:00",
+    "2026-11-29T16:00:00+09:00",
+    "2026-11-29T20:00:00+09:00"
+  ],
+  "next_missing_slot": "2026-11-30T08:00:00+09:00"
+}
