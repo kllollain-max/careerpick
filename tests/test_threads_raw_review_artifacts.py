@@ -113,6 +113,9 @@ class RawReviewTests(unittest.TestCase):
         for notice, post, detail, deadline, docs, number, magic in (
             (m.SUWON_NOTICE, m.SUWON_POST_SHA, m.SUWON_DETAIL_SHA, m.SUWON_DEADLINE, m.SUWON_DOCUMENTS, "3089902", b"%PDF-"),
             (m.KPS_NOTICE, m.KPS_POST_SHA, m.KPS_DETAIL_SHA, m.KPS_DEADLINE, m.KPS_DOCUMENTS, "3090165", bytes.fromhex("d0cf11e0a1b11ae1")),
+            (m.GEUMGANG_NOTICE, m.GEUMGANG_POST_SHA, m.GEUMGANG_DETAIL_SHA, m.GEUMGANG_DEADLINE, m.GEUMGANG_DOCUMENTS, "3089664", b"%PDF-"),
+            (m.GYEONGGI_KEAD_NOTICE, m.GYEONGGI_KEAD_POST_SHA, m.GYEONGGI_KEAD_DETAIL_SHA, m.GYEONGGI_KEAD_DEADLINE, m.GYEONGGI_KEAD_DOCUMENTS, "3089531", bytes.fromhex("d0cf11e0a1b11ae1")),
+            (m.JEONJU_NOTICE, m.JEONJU_POST_SHA, m.JEONJU_DETAIL_SHA, m.JEONJU_DEADLINE, m.JEONJU_DOCUMENTS, "3088260", b"%PDF-"),
         ):
             with self.subTest(notice=notice), tempfile.TemporaryDirectory() as d:
                 candidate = {"notice_id": notice, "status": "unreviewed", "source_post_sha256": post, "source_detail_sha256": detail}
