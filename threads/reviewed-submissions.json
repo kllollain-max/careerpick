@@ -6136,7 +6136,8 @@
             "22:16 정규 실행의 preflight artifact digest 4a872160bd92e7d82b73bc7cceb17f23483643bf31ad2368618e1afabe792d54와 HWP 원본 SHA 일치. HWP 모집표는 설비안전관리보조 공통 2명 한 행이며 근로기간 1·2가 구분됨. 각 세부 기간별 인원 추정 금지. 공식 ALIO 상세의 진행중·지원직무 기재 조건과 대조. 본문은 총원 2명만 표시.",
             "22:15 ALIO 정규 수집 성공/unchanged report artifact 15312317994 SHA256 43628fd0b3b1ff24bb065a4790f56cfaec881eba255884a4600b74a262882060, 실제 pages artifact 15311913991 SHA256 3b08dbf048997ebdd7345bb13b717b798521675fd0090029bacc398887adaf01. alio.json 및 alio-detail.json 실제 파일 해시가 report의 두 source_hashes와 일치. a307413 및 ongoingYn=Y·#job= route 확인. 게시 시각 기준 최종 신선도는 정규 검증에서 확인.",
             "현재 큐 73·staging 42·제출 26·게시이력에서 동일 공고/12시 슬롯 미확인, state claim 파일 404. 08시 승인 IMAGE가 성공할 경우 12시 TEXT 예상. 로컬 git ls-remote DNS 실패; 직접 생산 verify_official_receipt/validate_entry/merge 미실행. 제출물 전용; 기존 정규 ingest에서 실제 검증 및 CAS 후에만 운영 승인. 이미지 생성하지 않음.",
-            "2026-11-30 00:58 KST 정규 preflight run 46281354782 / artifact 15318760094 ZIP SHA256 aaab899c28eeefa870b1698648a2af6dbf5689fc0777c09145cb35a3182b8d2b 실측 일치. reviewed-ingest a307413 거절 BODY_ORGANIZATION_MISSING. HWP 원본 73728바이트 SHA256 200bab4d68552654df8e6acd52551c00a689dfcfa639a7ab5334c5bb45bf1825 및 공식 상세 SHA256 c8e6c393b18f4dd4bc89693364e166279bbb645e22698468aced7ca084aa36ac 재수집 일치. 실제 원문 재대조 후 기관명 한전KPS(주)와 고용형태 비정규직을 첫줄에 명시. 동일 사실·기존 근거 유지, 최신 production validator 재실행은 정규 ingest에서만; 최종 승인 아님. 로컬 git ls-remote DNS 오류."
+            "2026-11-30 00:58 KST 정규 preflight run 46281354782 / artifact 15318760094 ZIP SHA256 aaab899c28eeefa870b1698648a2af6dbf5689fc0777c09145cb35a3182b8d2b 실측 일치. reviewed-ingest a307413 거절 BODY_ORGANIZATION_MISSING. HWP 원본 73728바이트 SHA256 200bab4d68552654df8e6acd52551c00a689dfcfa639a7ab5334c5bb45bf1825 및 공식 상세 SHA256 c8e6c393b18f4dd4bc89693364e166279bbb645e22698468aced7ca084aa36ac 재수집 일치. 실제 원문 재대조 후 기관명 한전KPS(주)와 고용형태 비정규직을 첫줄에 명시. 동일 사실·기존 근거 유지, 최신 production validator 재실행은 정규 ingest에서만; 최종 승인 아님. 로컬 git ls-remote DNS 오류.",
+            "2026-11-30 02:46 KST: 기존 정규 run 46287310708 artifact 15320856301의 실제 ingest report a307413 V5_RESTRICTION_EVIDENCE 거절 확인. HWP 원본 73728바이트 SHA256 200bab4d68552654df8e6acd52551c00a689dfcfa639a7ab5334c5bb45bf1825 재수집 일치. 기존 source_refs의 문구에서 계약형태와 정규직 전환 제한을 잇는 중간 근로기간 행이 누락되어 연속 인용 검사 실패. 해당 excerpt만 기존 보존 원문 발췌의 연속 범위로 교체. 본문, 실제 원문 확인 시각, 슬롯, 다른 엔트리 유지. 실제 4개 restriction의 본문 포함·공식근거 보존 문자열 포함 대조 통과; production ingest 미실행, 정규 검증 대기."
           ],
           "omitted_optional_facts": [
             "급여·가점·신체검사 등 상세 결격사유는 공고에서 확인하도록 남김. 전체 자격 충족을 보장하지 않음. 각 세부 지원직무의 별도 인원은 기재하지 않음."
@@ -6226,7 +6227,7 @@
               },
               {
                 "text": "월별 계약이며 정규직 전환 혜택은 없어요.",
-                "excerpt": "채용형태 : 단기노무원(계약기간 만료 후 고용관계 소멸, 정규직 전환 혜택 없음)\n계약형태 : 월별계약",
+                "excerpt": "채용형태 : 단기노무원(계약기간 만료 후 고용관계 소멸, 정규직 전환 혜택 없음)\n근로예정기간 : '27.01.01.∼'27.07.31. 설비안전관리보조1\n'27.01.01.∼'27.05.22. 설비안전관리보조2\n계약형태 : 월별계약",
                 "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3090165",
                 "classification": "required",
                 "logic": "single"
@@ -6279,7 +6280,7 @@
           "astra_invoked": false,
           "independent_model_review": false,
           "review_mode": "single_official_fact_review",
-          "production_validation_status": "pending_existing_scheduled_ingest_after_body_org_fix"
+          "production_validation_status": "pending_existing_scheduled_ingest_after_contiguous_restriction_evidence_fix"
         }
       }
     }
