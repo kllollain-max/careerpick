@@ -331,5 +331,75 @@
     "independent_model_review": false,
     "new_queue_entries": 0,
     "meta_posted": false
+  },
+  "raw_artifact_revision_1645": {
+    "observed_run": 46238284992,
+    "preflight_checked_at": "2026-11-29T16:30:30.416473+09:00",
+    "meta_inventory_checked_at": "2026-11-29T16:30:44.198812+09:00",
+    "main_sha": "9c655a3b6a43446404b37555b9f8c5d2b51eb9fb",
+    "queue_blob": "63552bd4dad3d186f293ae977f27f7986e1cc568",
+    "approved_future_count": 1,
+    "inventory_target": 8,
+    "pending_active_slots": [
+      "2026-11-29T16:00:00+09:00"
+    ],
+    "approved_future_slots": [
+      "2026-11-29T20:00:00+09:00"
+    ],
+    "missing_next_slots": [
+      {
+        "slot": "2026-11-30T08:00:00+09:00",
+        "candidate": "a307403",
+        "reason": "original PDF bytes absent from ZIP; production card/entry/queue checks incomplete"
+      },
+      {
+        "slot": "2026-11-30T12:00:00+09:00",
+        "candidate": "a307343",
+        "alternate": "a307326",
+        "reason": "original and production checks incomplete; KDI exact deadline time unconfirmed"
+      },
+      {
+        "slot": "2026-11-30T16:00:00+09:00",
+        "candidate": "a307413",
+        "reason": "separate contract periods and exact unit count must be verified in original HWP; media depends on last actual post"
+      }
+    ],
+    "artifact": {
+      "id": 15300133951,
+      "sha256": "3c353e88dc8d1b243928ec202480ff20a367f647d758e2777adb12b8c41c7561",
+      "manifest_notice": "a307271",
+      "documents": [],
+      "suwon_receipt": {
+        "size_bytes": 504694,
+        "sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+        "checked_at": "2026-11-29T16:30:42.550272+09:00"
+      },
+      "direct_web_pdf_error": "HTTP 403",
+      "local_git_error": "Could not resolve host: github.com"
+    },
+    "change": {
+      "pr": 183,
+      "head_sha": "39e829b643fb6217e73f01d94b58d584383b3f21",
+      "status": "open_checks_in_progress",
+      "scope": "preserve exact Suwon PDF and KPS HWP bytes for review in existing scheduled artifact only"
+    },
+    "source_verification": {
+      "run_id": 46238111714,
+      "verified_at": "2026-11-29T16:28:35+09:00",
+      "operation_artifact": 15300866820,
+      "pages_artifact": 15300133814,
+      "operation_digest": "043e9b1e9d813c9df8d4add644d39ff4d06ab84ca3c4167b9ac31ef26957ea0e",
+      "pages_digest": "de09f640e983a7f735352ea9e37354381e182e138625ec2d961f05cef4677057",
+      "actual_alio_file_hashes_match": true,
+      "actual_alio_detail_file_hashes_match": true,
+      "production_inspect_bundle_this_run": false,
+      "cleaneye_collection": "excess_records"
+    },
+    "new_approved": 0,
+    "new_meta_posts_confirmed": 0,
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "production_validated": false,
+    "approved_for_queue": false
   }
 }
