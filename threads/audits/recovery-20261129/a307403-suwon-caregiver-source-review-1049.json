@@ -502,5 +502,74 @@
     "queue_mutated": false,
     "remaining": "local git ls-remote actual DNS failure; no production validate_entry/verify_official_receipt/queue checks executed; original artifact acquisition resolved, do not repeat raw acquisition if still fresh; actual production card renderer and public asset readback pending; guard exact unit split pending",
     "manual_dispatch": false
+  },
+  "source_review_revision_1945": {
+    "run_started_at": "2026-11-29T19:44:42+09:00",
+    "latest_preflight_at": "2026-11-29T19:05:17.885929+09:00",
+    "run_id": 46250534950,
+    "main_sha": "626313e18729e111584a4b72281a09ff766e772a",
+    "state_head": "4fa31466647f0c734b4a87f7f342576464a45a31",
+    "queue_blob": "63552bd4dad3d186f293ae977f27f7986e1cc568",
+    "approved_future_count": 1,
+    "approved_future_slots": [
+      "2026-11-29T20:00:00+09:00"
+    ],
+    "missing_next_four": [
+      "2026-11-30T08:00:00+09:00",
+      "2026-11-30T12:00:00+09:00",
+      "2026-11-30T16:00:00+09:00"
+    ],
+    "live_inventory_at": "2026-11-29T19:05:35.824369+09:00",
+    "actual_today": 3,
+    "latest_archive": {
+      "artifact_id": 15305587961,
+      "sha256": "63b3eea1263e31c1cdd1fd55d604c035e585289ea52bcc73dd6e96fa33ef87e2",
+      "digest_verified": true,
+      "caregiver": {
+        "sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+        "size": 504694,
+        "checked_at": "2026-11-29T19:05:34.529441+09:00"
+      },
+      "kps": {
+        "sha256": "200bab4d68552654df8e6acd52551c00a689dfcfa639a7ab5334c5bb45bf1825",
+        "size": 73728,
+        "checked_at": "2026-11-29T19:05:35.764818+09:00"
+      },
+      "note": "Downloaded exact ZIP, independently computed archive and both original SHA256; prior semantic review reused only because bytes match. New production approval not implied."
+    },
+    "new_core_conflict": {
+      "notice_id": "a307361",
+      "status": "hold_conflicting_eligibility",
+      "alio": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
+      "gojobs": "https://www.gojobs.go.kr/apmView.do?empmnsn=400273&searchJobsecode=020",
+      "finding": "ALIO requires 취업지원대상자 OR 장애인; 나라일터 general competition official text omits this condition and lists 장애인 채용/우대 해당없음. Employer board inaccessible via web; no eligibility claim or approval pending official original/ATS clarification."
+    },
+    "reserve": {
+      "notice_id": "a307177",
+      "status": "unapproved_official_public_semantic_review",
+      "official_urls": [
+        "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
+        "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?mi=37032&nttSn=191428",
+        "https://www.bohun.or.kr/jjcare/na/ntt/selectNttList.do?bbsId=1259&mi=34249"
+      ],
+      "unit": "업무지원직(청소) 1명, 전체 3명 아님",
+      "employment": "무기계약직, 3개월 수습",
+      "location": "전주",
+      "deadline": "2026-12-03T10:00:00+09:00",
+      "restriction": "취업지원대상자 AND 전북동부보훈지청 입사지원 추천, 임용일 기준 만65세 미만, 남성 군필 또는 면제, 공통 결격사유 없음",
+      "correction_scope": "기관 최신 게시판 첫 페이지에서 11/18 보훈특별고용 원문과 별도 11/25 요양보호직 공고 확인; 별도 정정/취소 표제 미발견, 전체 부재 주장하지 않음",
+      "draft_text": "전주보훈요양원 청소원 보훈특별고용, 누가 지원할 수 있나요?\n취업지원대상자 중 전북동부보훈지청의 추천을 받은 분을 대상으로 무기계약직 청소원 1명을 모집해요.\n임용일 기준 만 65세 미만이며 남성은 군필 또는 면제자 등 공통요건을 충족해야 해요. 3개월 수습, 12월 3일 10시까지 온라인 접수예요.\n자세한 사항은 프로필링크 확인",
+      "body_chars": 185,
+      "duplicate_check": "latest queue and posted blobs and staging/submissions raw content lack a307177, state tree no matching audit path or Nov30 claim; not production validation",
+      "approved_for_queue": false,
+      "production_validated": false
+    },
+    "remaining": "local git ls-remote failed DNS: Could not resolve host: github.com; actual official receipt live GET, production validation and public card readback not completed. No new approval. Keep queue unchanged. Prefer existing caregiver first and Jeonju as reserve if production gates pass.",
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "manual_dispatch": false,
+    "queue_mutated": false,
+    "new_approved": 0,
+    "new_meta_posts_confirmed": 0
   }
 }
