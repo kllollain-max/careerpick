@@ -596,5 +596,57 @@
       "2026-11-30T20:00:00+09:00"
     ],
     "remaining": "Existing regular ingest actual receipt, validate_entry, production card 1080/360 visual review and CAS queue promotion. No dispatch. Other candidates remain unapproved."
+  },
+  "approval_revision_2254": {
+    "observed_at": "2026-11-29T22:54:00+09:00",
+    "preflight": {
+      "run_id": 46266549796,
+      "observed_at": "2026-11-29T22:16:28+09:00",
+      "handoff_blob": "6bc2661102ae65835c1cbd1bc3031826065a3af5",
+      "queue_blob": "fdc4dd90f7c28c634aa940441f69eddc70250440",
+      "queue_entries": 73,
+      "staging_entries": 42,
+      "approved_supply_count": 1,
+      "inventory_target": 8,
+      "invalid_ready_entries": [],
+      "promoted": [
+        {
+          "notice_id": "a307403",
+          "slot": "2026-11-30T08:00:00+09:00",
+          "fingerprint": "c38ea6f1ef12a3e8f73a5163a0bff609950963137304d9a893d1dbc5a06f8af0"
+        }
+      ]
+    },
+    "submission": {
+      "notice_id": "a307413",
+      "slot": "2026-11-30T12:00:00+09:00",
+      "commit": "4aa9b4f494a989ab1c0acf20efa8d3495cf6c85e",
+      "blob": "8f5efd859720e2c222ad03c414010f1658d55bde",
+      "readback_exact": true,
+      "entries": 27,
+      "approved": false,
+      "raw_hwp_sha256": "200bab4d68552654df8e6acd52551c00a689dfcfa639a7ab5334c5bb45bf1825",
+      "artifact_id": 15312088498,
+      "remaining": "regular production verification and promotion; local GitHub DNS failure"
+    },
+    "missing_slots": [
+      {
+        "slot": "2026-11-30T12:00:00+09:00",
+        "candidate": "a307413",
+        "reason": "submitted, production approval pending"
+      },
+      {
+        "slot": "2026-11-30T16:00:00+09:00",
+        "candidate": "a307343",
+        "reason": "official attachment digest and precise recruitment employment details not yet verified; a307039 alternative has existing historical hold and was not duplicated"
+      },
+      {
+        "slot": "2026-11-30T20:00:00+09:00",
+        "candidate": "a307177",
+        "reason": "official recruitment details checked, original unit evidence digest and production validation pending"
+      }
+    ],
+    "live_posts_today": 4,
+    "new_posts": 0
   }
 }
