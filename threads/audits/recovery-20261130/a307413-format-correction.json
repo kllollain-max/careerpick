@@ -226,5 +226,37 @@
   },
   "checked_queue_blob": "fdc4dd90f7c28c634aa940441f69eddc70250440",
   "checked_staging_blob": "83d87a8ce5c709df64f92a4089db92520a241f4b",
-  "notes": "Only format_id changed. Original review timestamps, body, official evidence and prior submission history preserved. No production validator bypass. Existing approved queue and staging unchanged. 12/16/20 slots missing per 23:58 preflight; 16 and 20 prior candidate plans remain unapproved. Local DNS unavailable. No dispatch."
+  "notes": "Only format_id changed. Original review timestamps, body, official evidence and prior submission history preserved. No production validator bypass. Existing approved queue and staging unchanged. 12/16/20 slots missing per 23:58 preflight; 16 and 20 prior candidate plans remain unapproved. Local DNS unavailable. No dispatch.",
+  "remaining_slots": [
+    {
+      "slot": "2026-11-30T12:00:00+09:00",
+      "notice_id": "a307413",
+      "state": "corrected_submission_pending_production_ingest",
+      "deadline": "2026-12-11T12:00:00+09:00",
+      "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307413"
+    },
+    {
+      "slot": "2026-11-30T16:00:00+09:00",
+      "notice_id": "a307343",
+      "state": "unapproved_existing_candidate",
+      "deadline": "2026-12-04T18:00:00+09:00",
+      "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+      "employer_listing": "https://www.kead.or.kr/bbs/deptgongji/bbsPage.do?menuId=MENU0895",
+      "observed": "ALIO 진행중; 혼합고용 전체 4명, 개별 고용형태별 인원 확정 금지; 일반경비원 신임교육 예외 및 주야 교대; official attachment 3089531 HTTP 403; final production and card not completed"
+    },
+    {
+      "slot": "2026-11-30T20:00:00+09:00",
+      "notice_id": "a307177",
+      "state": "unapproved_existing_candidate",
+      "deadline": "2026-12-03T10:00:00+09:00",
+      "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307177",
+      "employer_url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?mi=37032&nttSn=191428",
+      "observed": "ALIO 진행중; employer official recruitment table and work conditions: 청소 1명 무기계약직, 전북동부보훈지청 추천 필수, 임용일 기준 65세 미만; raw-byte evidence and final production not completed"
+    }
+  ],
+  "claim_readback": {
+    "at_commit": "daa80b4d7422d28391c25cc61eb49a6346a2ae23",
+    "slots_12_16_20": "404_not_found",
+    "not_authorization_to_publish": true
+  }
 }
