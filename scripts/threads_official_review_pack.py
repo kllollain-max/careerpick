@@ -32,6 +32,12 @@ KST = ZoneInfo("Asia/Seoul")
 # Cleaneye source snapshot. Never treat a similarly named future notice as
 # the same source. No semantics, publication, or approval is implied here.
 CANONICAL_REVIEW_URLS = {
+    # Exact Suwon 2026-16 recruiting-unit and conditional regular employment source.
+    "a307403": {
+        "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
+        "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
+        "url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+    },
     # For two already reviewed reserves, ALIO has the general notice but not
     # the exact employment contract or the individual recruiting-unit count.
     # Use the existing bounded evidence attempt for the exact employer fact
@@ -81,6 +87,7 @@ CANONICAL_REVIEW_URLS = {
 # Exact attachments published with the independently located 2026-17 employer
 # advert. These URLs were checked individually; none implies editorial approval.
 CANONICAL_REVIEW_ANNEXES = {
+    "a307403": ["https://www.alio.go.kr/download/download.json?fileNo=3089902"],
     # Two exact PDF attachments published with Yangju notice 2026-2510.
     # Digest receipts cannot substitute for reading and validating the rules.
     "cleaneye-81438": [
@@ -105,6 +112,12 @@ CANONICAL_REVIEW_ANNEXES = {
 # evidence for correction review, never confirmation that every other board
 # contains no amendment, and never automatic editorial approval.
 CANONICAL_REVIEW_BOARDS = {
+    "a307403": {
+        "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
+        "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
+        "url": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+        "expected_notice": "2026년 11월 직원(간호조무사, 요양보호사, 미화, 청년인턴) 공개채용 공고",
+    },
     "a307417": {
         "source_post_sha256": "b3a52f04564d142583f5d90b3866c2e384d97d79414b626128f8749ea67f95c5",
         "source_detail_sha256": "50fcceca68d11f84611f382082ee5672fd350ce36bf6f34a67465b9cecedcc5e",
@@ -228,7 +241,7 @@ def build_packet(bundle, fetch=read_official, limit=8, max_attempts=24):
         seen.add(nid)
         candidates.append(draft)
 
-    # Reuse the existing receipt budget for the three manually reviewed reserves
+    # Reuse the existing receipt budget for manually reviewed reserves
     # identified in the 2026-11-28 21:48 state audit. Exact source fingerprints
     # are required. This is evidence acquisition only, never approval or ranking.
     reserve_fingerprints = {
@@ -238,6 +251,8 @@ def build_packet(bundle, fetch=read_official, limit=8, max_attempts=24):
                     "917ffe360f9483cc8ce4ec311d26d97237b53d72cc1e0e0aa3dcf89b906b0c1a"),
         "a307324": ("7530ce3170ed0d8021a7ef3ba46f74de4b1939faa67263eafaebc355cbb65a09",
                     "5b28db9b04ef423a744d46188ca8b516635dfc6d67c37220e27da89a34088dc7"),
+        "a307403": ("52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
+                    "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb"),
     }
     selected_reserves = []
     if 2 <= limit < len(candidates):
