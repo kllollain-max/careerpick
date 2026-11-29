@@ -155,6 +155,70 @@
       "new_posts": 0,
       "meta_inventory_checked_at": "2026-11-30T04:10:16.779754+09:00",
       "next_action": "Prioritize unresolved 16/20 source unit/deadline and exact official bytes; only promote after existing production validation, image checks when needed and CAS. Do not reuse a307039 unless actual official clarification resolves age contradiction."
+    },
+    {
+      "observation_kst": "2026-11-30 05:45 KST",
+      "preflight_run_id": "46304656581",
+      "preflight_checked_at": "2026-11-30T05:07:13.076051+09:00",
+      "main_sha": "9788e497512ff080cebd7a26d0d2dad1cd1f8afb",
+      "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+      "queue_entries": 74,
+      "approved_ready": 2,
+      "invalid_ready_entries": [],
+      "approved_slots": [
+        "2026-11-30T08:00:00+09:00",
+        "2026-11-30T12:00:00+09:00"
+      ],
+      "missing_slots": [
+        "2026-11-30T16:00:00+09:00",
+        "2026-11-30T20:00:00+09:00",
+        "2026-12-01T08:00:00+09:00",
+        "2026-12-01T12:00:00+09:00",
+        "2026-12-01T16:00:00+09:00",
+        "2026-12-01T20:00:00+09:00"
+      ],
+      "meta_inventory_checked_at": "2026-11-30T05:07:20.235642+09:00",
+      "meta_today_posts": 0,
+      "changes": {
+        "new_alternate": {
+          "notice_id": "a307338",
+          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307338",
+          "candidate_source_sha256": "87ade70db57036ad60e28a8694c8bcbab166db0d2a49c358dd953ffb642d0403",
+          "source_snapshot_checked_at": "2026-11-30T00:58:17+09:00",
+          "status": "unapproved_existing_handoff_candidate",
+          "facts": "대한적십자사 상주적십자병원 보조원 비정규직 총 2명, 등록장애인 또는 국가유공 장애인으로 장애인고용공단 추천 필요, 채용일 기준 만60세 미만, 12/9 접수 종료(시각 미확인), 임용예정일 두 날짜. 추천 경로 경북지사.",
+          "block": "ALIO fileNo3089488 HTTP403; employer redrecruit HTTP400 timeout; exact unit allocation and time not verified; no image/production approval",
+          "candidate_slots": "16/20 or later after verified review; not reserved"
+        },
+        "additional_checks": [
+          {
+            "notice_id": "a307343",
+            "source": "https://www.kead.or.kr/?trk=public_post-text",
+            "finding": "기관 본문에서 경비원 총 4명 및 교대근무, 12/4 18시 이메일 접수 확인. 다만 고용형태별 모집인원은 여전히 미확인."
+          },
+          {
+            "notice_id": "a307280",
+            "source": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307280",
+            "finding": "배전담당 2명 합계, 아산/금산 중 택1, 4개 자격군 모두 충족, 12/4 14시 마감. 기존 미승인 검토 기록 존재. 지사별 단위 인원 미확정으로 신규 초안 만들지 않음."
+          },
+          {
+            "notice_id": "a307326",
+            "source": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+            "finding": "공식 ALIO 현재 진행중, ATS 홈페이지는 본문 추출 없음, PDF fileNo3089374 HTTP403. 기존 예비후보 유지."
+          }
+        ]
+      },
+      "duplicate_check": {
+        "queue_and_posted": "a307338,a307280,a307343,a307177,a307326 absent in current queue and main posted ledger",
+        "current_slot_claims": 0
+      },
+      "local_error": "urllib GET to raw.githubusercontent.com and job.alio.go.kr: [Errno -3] Temporary failure in name resolution",
+      "new_ready": 0,
+      "new_posts": 0,
+      "astra_invoked": false,
+      "independent_model_review": false,
+      "production_validation_this_run": "not_run_locally; existing scheduled preflight reports 2 approved only",
+      "next_action": "16/20 슬롯 실제 생산 증빙을 갖춘 후보부터 보충; 새 예비 후보는 승인 수량으로 계산 금지; 기존 원고/게시기 설정 변경 금지"
     }
   ]
 }
