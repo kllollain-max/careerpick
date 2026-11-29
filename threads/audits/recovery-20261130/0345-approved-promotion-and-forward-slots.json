@@ -69,5 +69,92 @@
   "production_validation_this_run": "not_run",
   "next_action": "16시 후보 우선: 기존 공식 원본 수집 경로에서 정확한 모집표 확인 또는 a307039 검토. 20시 후보와 대체 후보 이어서 검토. 기존 정규 검사로만 승격.",
   "schedule_changed": false,
-  "manual_dispatch": false
+  "manual_dispatch": false,
+  "followups": [
+    {
+      "checked_at": "2026-11-29T19:53:20.405Z",
+      "kst_observation": "2026-11-30 04:48 KST run",
+      "preflight_run_id": "46299334239",
+      "preflight_checked_at": "2026-11-30T04:10:10.250524+09:00",
+      "main_sha": "9788e497512ff080cebd7a26d0d2dad1cd1f8afb",
+      "state_parent": "e83ef8b632a24d98b1502a698f3b84ae8bd99884",
+      "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+      "queue_entries": 74,
+      "approved_ready": 2,
+      "inventory_target": 8,
+      "invalid_ready_entries": [],
+      "slots": {
+        "08:00": {
+          "notice_id": "a307403",
+          "status": "ready",
+          "due": "2026-12-08T17:30:00+09:00"
+        },
+        "12:00": {
+          "notice_id": "a307413",
+          "status": "ready",
+          "due": "2026-12-11T12:00:00+09:00"
+        },
+        "16:00": {
+          "status": "missing",
+          "candidate": "a307343",
+          "reason": "Official ALIO combined 4 persons across permanent-contract and fixed-term categories; unit allocation unconfirmed; existing attachment failure unresolved."
+        },
+        "20:00": {
+          "status": "missing",
+          "candidate": "a307177",
+          "reason": "Official ALIO and employer listing checked; referral required, Dec 3 10:00 deadline, linked PDF response is HTML; production validation pending."
+        }
+      },
+      "candidate_review": [
+        {
+          "notice_id": "a307039",
+          "status": "hold_core_fact_conflict",
+          "existing_submission": "2026-11-26 HOLD",
+          "existing_audit": "threads/audits/recovery-20261124-early/a307039-iwest-age-conflict-and-conversion-unapproved-20261124.json",
+          "finding": "Employer official detail explicitly states both age 55+ and no age restriction. ALIO states 55+. ATS currently accepting, but does not resolve contradiction. Excluded pending clarification; no new draft.",
+          "attachment": "ALIO fileNo3087427 HTTP403"
+        },
+        {
+          "notice_id": "a307396",
+          "status": "alternate_unapproved",
+          "finding": "ALIO and employer list confirm nuclear maintenance technology center office assistant, one short-term worker, Yeonggwang Hanbit 1, Dec 1 date-only; exact closing time not established.",
+          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307396",
+          "receipt_sha256": "f850f237b694e25fd841ed7715c0ec603417ca325b8fe9198404e1d7273f2634",
+          "receipt_checked_at": "2026-11-30T04:10:14.421803+09:00",
+          "attachment": "ALIO fileNo3089853 HTTP403"
+        },
+        {
+          "notice_id": "a307326",
+          "status": "alternate_unapproved",
+          "finding": "KDI graduate school admissions administration intern, 1, Sejong, age <=34 and full-time availability, Dec 8 date-only; exact time not established.",
+          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+          "receipt_sha256": "f82d3a2880f371a6a0eb8056086a6b10076ff2590112d93dbdd23ec97e15563e",
+          "receipt_checked_at": "2026-11-30T04:10:16.494348+09:00",
+          "attachment": "ALIO fileNo3089374 HTTP403"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15324968223,
+          "sha256": "382f4d2ccffb6f31b8aa97510dbe4e45cddf7aeb93357cfdf6a0d07f2939f49e",
+          "verified": true,
+          "ingest_accepted": 0
+        },
+        {
+          "id": 15325576494,
+          "sha256": "5fccf44e2c7963fd9a9c228cc831b01d8ec05ec9291e712fbcd480ab975d26de",
+          "verified": true,
+          "raw_sources_present": false
+        }
+      ],
+      "local_block": "git ls-remote: Could not resolve host github.com; curl: (6) Could not resolve host job.alio.go.kr",
+      "production_validation": "not_run_locally; existing scheduled preflight verified existing ready entries only",
+      "astra_invoked": false,
+      "independent_model_review": false,
+      "new_ready": 0,
+      "new_posts": 0,
+      "meta_inventory_checked_at": "2026-11-30T04:10:16.779754+09:00",
+      "next_action": "Prioritize unresolved 16/20 source unit/deadline and exact official bytes; only promote after existing production validation, image checks when needed and CAS. Do not reuse a307039 unless actual official clarification resolves age contradiction."
+    }
+  ]
 }
