@@ -109,5 +109,29 @@ class RawReviewTests(unittest.TestCase):
             self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("unexpected GET"), self.now(), **args)["documents"], [])
 
 
+    def test_new_pins_preserve_exact_originals_without_approval(self):
+        for notice, post, detail, deadline, docs, number, magic in (
+            (m.SUWON_NOTICE, m.SUWON_POST_SHA, m.SUWON_DETAIL_SHA, m.SUWON_DEADLINE, m.SUWON_DOCUMENTS, "3089902", b"%PDF-"),
+            (m.KPS_NOTICE, m.KPS_POST_SHA, m.KPS_DETAIL_SHA, m.KPS_DEADLINE, m.KPS_DOCUMENTS, "3090165", bytes.fromhex("d0cf11e0a1b11ae1")),
+        ):
+            with self.subTest(notice=notice), tempfile.TemporaryDirectory() as d:
+                candidate = {"notice_id": notice, "status": "unreviewed", "source_post_sha256": post, "source_detail_sha256": detail}
+                bundle = {"status": "review_required", "approved_for_queue": False, "drafts": [candidate]}
+                kwargs = dict(notice=notice, post_sha=post, detail_sha=detail, deadline=deadline, documents=docs)
+                data = magic + b"test-only"
+                def fetch(url):
+                    self.assertEqual(url, m.ALIO + number)
+                    return data, url, "application/octet-stream"
+                result = m.capture(bundle, Path(d), fetch, self.now(), **kwargs)
+                self.assertEqual(result["documents"][0]["sha256"], hashlib.sha256(data).hexdigest())
+                self.assertEqual((Path(d) / docs[0][0]).read_bytes(), data)
+                self.assertFalse(result["approved_for_queue"])
+                self.assertFalse(result["meta_posted"])
+                self.assertEqual(result["semantic_review"], "required")
+                self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("expired GET"), deadline, **kwargs)["documents"], [])
+                candidate["source_detail_sha256"] = "0" * 64
+                self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("mismatch GET"), self.now(), **kwargs)["documents"], [])
+
+
 if __name__ == "__main__":
     unittest.main()

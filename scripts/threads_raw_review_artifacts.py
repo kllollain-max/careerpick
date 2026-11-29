@@ -44,6 +44,22 @@ KEAD_DOCUMENTS = (
 )
 
 
+# Exact ALIO PDF whose bytes were captured by the official review pack.
+# Preserve the original for human semantic review, not automatic approval.
+SUWON_NOTICE = "a307403"
+SUWON_POST_SHA = "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491"
+SUWON_DETAIL_SHA = "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb"
+SUWON_DEADLINE = datetime(2026, 12, 8, 17, 30, tzinfo=KST)
+SUWON_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3089902",)),)
+
+# Exact original linked from the ALIO Tongyeong notice.
+KPS_NOTICE = "a307413"
+KPS_POST_SHA = "773afcc02f03701146f98c7e12943f574e65a8de144903e7c2f7d44fca07d99f"
+KPS_DETAIL_SHA = "c14c4097fe8ca00b6eaedb7d243c9aa423ffbd2a0929adab5c0bd221a6d743b1"
+KPS_DEADLINE = datetime(2026, 12, 11, 12, tzinfo=KST)
+KPS_DOCUMENTS = (("notice.hwp", bytes.fromhex("d0cf11e0a1b11ae1"), (ALIO + "3090165",)),)
+
+
 def fetch_public(url):
     import urllib.request
     from scripts.threads_http import read_response
@@ -120,6 +136,19 @@ def main():
     if kead["documents"]:
         (kead_out / "manifest.json").write_text(json.dumps(kead, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print("KEAD pinned raw-document review artifacts:", sum(d["status"] == "raw_bytes_captured_for_review" for d in kead["documents"]), "; approved: 0; posted: 0")
+
+
+    for notice, post_sha, detail_sha, deadline, documents in (
+        (SUWON_NOTICE, SUWON_POST_SHA, SUWON_DETAIL_SHA, SUWON_DEADLINE, SUWON_DOCUMENTS),
+        (KPS_NOTICE, KPS_POST_SHA, KPS_DETAIL_SHA, KPS_DEADLINE, KPS_DOCUMENTS),
+    ):
+        target = out / notice
+        review = capture(bundle, target, notice=notice, post_sha=post_sha,
+                         detail_sha=detail_sha, deadline=deadline, documents=documents)
+        if review["documents"]:
+            target.mkdir(parents=True, exist_ok=True)
+            (target / "manifest.json").write_text(json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print(notice, "pinned raw-document review artifacts:", sum(d["status"] == "raw_bytes_captured_for_review" for d in review["documents"]), "; approved: 0; posted: 0")
 
 
 if __name__ == "__main__":
