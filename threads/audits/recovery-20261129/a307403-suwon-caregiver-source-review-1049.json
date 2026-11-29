@@ -157,5 +157,96 @@
       "employer_site": "https://kdischool.recruiter.co.kr/career/home",
       "limitation": "채용사이트 본문 추출 불가; 정확한 마감시각 임의 생성 금지"
     }
+  },
+  "preview_revision_1449": {
+    "observed_run": "46228929950",
+    "observed_at": "2026-11-29T14:23:45.106445+09:00",
+    "checked_at": "2026-11-29T14:51:00+09:00",
+    "source_commit": "9c655a3b6a43446404b37555b9f8c5d2b51eb9fb",
+    "handoff_blob": "cda380fde144c63994dc0626fcade3d2ba2df30e",
+    "approved_for_queue": false,
+    "production_validated": false,
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "prior_draft_preserved": true,
+    "draft_text": "한국보훈복지의료공단 수원보훈요양원 요양보호사 8명 모집해요.\n\n경기 수원 근무, 1명 우선·7명 결원 시 순차 임용이며 3개월 수습 후 근무성적이 양호하면 정규직으로 임용해요.\n요양보호사 자격증·3교대 근무 가능 필수, 남성은 군필 또는 면제자여야 해요. 정년 등 공통요건도 확인하세요. 12월 8일 17:30까지 이메일·등기우편·방문 도착분 접수예요.\n\n자세한 사항은 프로필링크 확인",
+    "body_chars": 215,
+    "changes": [
+      "현재 생산 copy_check에서 요구하는 기관 정식명칭 및 근무지역을 본문에 명시",
+      "CTA 앞 빈 줄과 카드 임용 조건 문구 일치",
+      "실제 운영 렌더러를 조회하여 동일 레이아웃의 로컬 검토용 카드와 360px 미리보기 생성 및 시각 확인. 전체 생산 모듈 실행 및 공개 자산 등록은 아님."
+    ],
+    "source_review": {
+      "official_notice": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+      "official_board": "https://www.bohun.or.kr/suwon/na/ntt/selectNttList.do?bbsId=1768&mi=37037",
+      "correction_scope": "공식 채용목록 첫 페이지에서 11월 24일 공고가 최신, 해당 정정·취소 게시 없음",
+      "attachment_receipt": [
+        {
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3089902",
+          "status": "raw_pdf_sha256_captured",
+          "sha256": "51afd93475bdeae06e3e9916fb094cd44d677d7f12c90304bc5877b6b8b242e8",
+          "size_bytes": 504694,
+          "checked_at": "2026-11-29T14:23:42.754951+09:00",
+          "semantic_review": "required"
+        }
+      ],
+      "source_snapshot_checked_at": "2026-11-29T00:59:04+09:00"
+    },
+    "local_preview_only": {
+      "renderer_reference": "scripts/create_thumbnail.py",
+      "renderer_git_blob": "b083d340b9b95bbf9598dcbe77f19925746b2e25",
+      "method": "retrieved layout and local equivalent functions; not full production module",
+      "visual_inspected_both": true,
+      "asset_uploaded": false,
+      "production_card_visual_review": false,
+      "jpeg": {
+        "filename": "a307403-draft.jpg",
+        "width": 1080,
+        "size": 132797,
+        "sha256": "a68c18fdb847d26b199f116f3229d7f628fdb475a8f801e5d08bb0747d3b0d95"
+      },
+      "preview": {
+        "filename": "a307403-draft-360.png",
+        "width": 360,
+        "size": 38740,
+        "sha256": "6ccfd8cc4249a7745646202fec57f2ab3516c816a719d708eeaac350b2d9f0c5"
+      },
+      "review": "직무, 정규직·8명, 기관명, 12월8일17:30, 1명 우선·7명 순차 임용 모두 읽을 수 있으며 잘림 없음. 정규직 수습 조건은 본문에 명시."
+    },
+    "candidate_alternative_review": [
+      {
+        "notice_id": "a307326",
+        "status": "exact_deadline_time_unconfirmed",
+        "source": "https://job.alio.go.kr/recruitview.do?idx=307326"
+      },
+      {
+        "notice_id": "a307413",
+        "status": "reserve_only_unit_count_unconfirmed",
+        "source": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307413",
+        "employer_board": "https://www.kps.co.kr/web/company/recruit/posting/rolling.do",
+        "facts": "총 2명, 설비안전관리보조1·2 별도 계약기간, 2종 이상 운전면허, 12월11일12:00 접수마감, 각 모집단위 인원 추가 검증 필요"
+      },
+      {
+        "notice_id": "a307039",
+        "status": "hold_core_eligibility_conflict",
+        "source": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307039",
+        "employer_board": "https://www.iwest.co.kr/iwest/919/subview.do",
+        "facts": "기관 상세에서 만55세 이상과 연령 제한 없음 표현 혼재. 정정 확인 전 승인하지 않음."
+      }
+    ],
+    "remaining": [
+      "공식 PDF 실제 바이트/본문 직접 확인 및 필요한 생산 증빙",
+      "최신 source snapshot의 24시간 게시시점 검증: 현재 00:59 수집본으로 11/30 08:00 충족 불가, 다음 신선한 운영 수집 필요",
+      "로컬 git ls-remote DNS 실패; 생산 검증 및 공개 이미지 등록 불가, 승인 큐 변경 없음"
+    ],
+    "approved_future_slots": [
+      "2026-11-29T16:00:00+09:00",
+      "2026-11-29T20:00:00+09:00"
+    ],
+    "ready_count": 2,
+    "missing_slots": [
+      "2026-11-30T08:00:00+09:00",
+      "2026-11-30T12:00:00+09:00"
+    ]
   }
 }
