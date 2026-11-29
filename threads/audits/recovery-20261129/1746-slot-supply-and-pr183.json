@@ -1,0 +1,89 @@
+{
+  "observed_at": "2026-11-29T17:46:21+09:00",
+  "main_sha": "626313e18729e111584a4b72281a09ff766e772a",
+  "state_before": "7cfe2a54612d6e3705183b9b0e14bbc5691a7bde",
+  "queue_blob": "63552bd4dad3d186f293ae977f27f7986e1cc568",
+  "queue_entry_count": 72,
+  "latest_preflight": {
+    "run_id": 46240262271,
+    "checked_at": "2026-11-29T16:56:45.654665+09:00",
+    "approved_future_count": 1,
+    "inventory_target": 8
+  },
+  "new_approval_count": 0,
+  "publication": {
+    "slot": "2026-11-29T16:00:00+09:00",
+    "notice_id": "a307565",
+    "run_id": 46241607955,
+    "post_id": "18232926049328274",
+    "permalink": "https://www.threads.com/@hid_119/post/DgUYErzlazg",
+    "published_at": "2026-11-29T17:14:50.473605+09:00",
+    "meta_get_verified": true,
+    "media": "IMAGE",
+    "body_chars": 209,
+    "own_replies": 0,
+    "automatic_reply_count": 0,
+    "claim_blob": "abcf2dd30794b46281b591a9800f33f1d588ff35",
+    "posted_blob": "ed02e082e7f453d0f9a9b7c2b72c15ff768da1bc"
+  },
+  "slots": [
+    {
+      "slot": "2026-11-29T20:00:00+09:00",
+      "notice_id": "a307324",
+      "status": "existing_ready",
+      "expected_media": "TEXT",
+      "deadline": "2026-11-30T14:00:00+09:00"
+    },
+    {
+      "slot": "2026-11-30T08:00:00+09:00",
+      "notice_id": "a307403",
+      "status": "unapproved",
+      "deadline": "2026-12-08T17:30:00+09:00",
+      "source": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1158&bbsSysId=main&mi=37031&nttSn=191638",
+      "facts": "8 care workers; 1 first appointment 2027-01-04 and 7 vacancies as available during 2027; 3-month probation conditional regular appointment; qualification and 3-shift requirements; ALIO also open",
+      "attachment_file_no": "3089902",
+      "block": "ALIO attachment HTTP 403 in web, local official GET DNS Errno -3; actual raw bytes and production validation pending"
+    },
+    {
+      "slot": "2026-11-30T12:00:00+09:00",
+      "notice_id": "a307343",
+      "status": "unapproved",
+      "deadline": "2026-12-04T18:00:00+09:00",
+      "source": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",
+      "facts": "4 total; mixed employment types; training exemptions must be preserved; unit count and employment split pending",
+      "attachment_file_no": "3089531",
+      "block": "HTTP 403 and production validation pending"
+    },
+    {
+      "slot": "2026-11-30T16:00:00+09:00",
+      "notice_id": "a307413",
+      "status": "unapproved",
+      "deadline": "2026-12-11T12:00:00+09:00",
+      "sources": [
+        "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307413",
+        "https://www.kps.co.kr/web/company/recruit/posting/rolling.do"
+      ],
+      "facts": "2 total, two different work periods, second-class or higher license; employer board confirms total; do not represent combined as one unit without verification",
+      "attachment_file_no": "3090165",
+      "block": "HTTP 403; raw capture via merged PR pending; production validation pending"
+    }
+  ],
+  "pr183": {
+    "merged": true,
+    "head": "39e829b643fb6217e73f01d94b58d584383b3f21",
+    "merge_sha": "626313e18729e111584a4b72281a09ff766e772a",
+    "checks": "5/5 success",
+    "scope": "pinned raw review artifact collection only; no automatic approval"
+  },
+  "local_errors": [
+    "git ls-remote: Could not resolve host: github.com",
+    "urllib official notice GET: gaierror(-3, Temporary failure in name resolution)"
+  ],
+  "astra_invoked": false,
+  "independent_model_review": false,
+  "production_validation_new_entries": "not_run",
+  "queue_mutated": false,
+  "manual_dispatch": false,
+  "manual_publish": false,
+  "next_action": "Read next scheduled preflight artifacts for PR183 raw bytes; verify originals, correction state and existing draft/card, production gates and CAS. No fresh approval without gates."
+}
