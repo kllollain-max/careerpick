@@ -467,5 +467,44 @@ class EvidencePacketTests(unittest.TestCase):
                     self.assertEqual(independently_located_notice(dict(draft, **{field: "0" * 64})), fallback)
 
 
+    def test_suwon_caregiver_reserve_uses_pinned_sources_without_approval(self):
+        from scripts.threads_official_review_pack import (
+            CANONICAL_REVIEW_URLS, CANONICAL_REVIEW_ANNEXES, CANONICAL_REVIEW_BOARDS)
+        from scripts.threads_reviewed_ingest import official_url_allowed
+        nid = "a307403"
+        pin = CANONICAL_REVIEW_URLS[nid]
+        pdf = CANONICAL_REVIEW_ANNEXES[nid][0]
+        board = CANONICAL_REVIEW_BOARDS[nid]
+        drafts = [{"notice_id": str(i), "status": "unreviewed",
+                   "official_url_for_private_review": self.url + "/" + str(i)}
+                  for i in range(12)]
+        candidate = {"notice_id": nid, "status": "unreviewed",
+                     "source_post_sha256": pin["source_post_sha256"],
+                     "source_detail_sha256": pin["source_detail_sha256"],
+                     "official_url_for_private_review": self.url + "/" + nid}
+        bundle = {"status": "review_required", "approved_for_queue": False,
+                  "drafts": drafts + [candidate]}
+        for url in (pin["url"], pdf, board["url"]):
+            self.assertTrue(official_url_allowed(url))
+        def fetch(url):
+            return {"url": url, "sha256": "a" * 64,
+                    "pdf_magic_valid": url == pdf,
+                    "visible_text_excerpt": board["expected_notice"]}
+        packet = build_packet(bundle, fetch=fetch)
+        self.assertEqual(packet["attempted"], 8)
+        self.assertEqual([r["notice_id"] for r in packet["records"]],
+                         [str(i) for i in range(7)] + [nid])
+        record = packet["records"][-1]
+        self.assertEqual(record["official_url"], pin["url"])
+        self.assertEqual(record["attachment_status"], "all_raw_pdf_sha256_captured")
+        self.assertFalse(record["employer_recruitment_board_receipt"]["correction_absence_verified"])
+        self.assertEqual(record["publisher_validate_entry"], "not_run")
+        self.assertFalse(packet["approved_for_queue"])
+        self.assertFalse(packet["meta_posted"])
+        candidate["source_detail_sha256"] = "0" * 64
+        changed = build_packet(bundle, fetch=fetch)
+        self.assertNotIn(nid, [r["notice_id"] for r in changed["records"]])
+
+
 if __name__ == "__main__":
     unittest.main()
