@@ -135,6 +135,53 @@ class RawReviewTests(unittest.TestCase):
                 candidate["source_detail_sha256"] = "0" * 64
                 self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("mismatch GET"), self.now(), **kwargs)["documents"], [])
 
+    def test_correction_html_is_separate_review_evidence(self):
+        html = b"<!DOCTYPE html><html><body>official correction listing</body></html>"
+        for notice, post, detail, deadline, docs in (
+            (m.GYEONGGI_KEAD_NOTICE, m.GYEONGGI_KEAD_POST_SHA,
+             m.GYEONGGI_KEAD_DETAIL_SHA, m.GYEONGGI_KEAD_DEADLINE, m.GYEONGGI_KEAD_CORRECTION),
+            (m.JEONJU_NOTICE, m.JEONJU_POST_SHA,
+             m.JEONJU_DETAIL_SHA, m.JEONJU_DEADLINE, m.JEONJU_CORRECTION),
+        ):
+            with self.subTest(notice=notice), tempfile.TemporaryDirectory() as d:
+                candidate = {"notice_id": notice, "status": "unreviewed",
+                             "source_post_sha256": post, "source_detail_sha256": detail}
+                bundle = {"status": "review_required", "approved_for_queue": False, "drafts": [candidate]}
+                args = dict(notice=notice, post_sha=post, detail_sha=detail,
+                            deadline=deadline, documents=docs)
+                def fetch(url):
+                    self.assertEqual(url, docs[0][2][0])
+                    return html, url, "text/html;charset=utf-8"
+                result = m.capture(bundle, Path(d), fetch, self.now(), **args)
+                self.assertEqual(result["documents"][0]["sha256"], hashlib.sha256(html).hexdigest())
+                self.assertEqual((Path(d) / "correction.html").read_bytes(), html)
+                self.assertFalse(result["approved_for_queue"])
+                self.assertFalse(result["meta_posted"])
+                self.assertEqual(result["semantic_review"], "required")
+                self.assertFalse(m.review_bytes_valid(html, b"%PDF-", "text/html", "notice.pdf"))
+                self.assertFalse(m.review_bytes_valid(html, None, "text/html", "notice.pdf"))
+                self.assertFalse(m.review_bytes_valid(html, None, "application/pdf", "correction.html"))
+                candidate["source_detail_sha256"] = "0" * 64
+                self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("mismatch GET"), self.now(), **args)["documents"], [])
+
+    def test_next_candidates_use_exact_pdf_pins(self):
+        for notice, post, detail, deadline, docs, number in (
+            (m.KDI_NOTICE, m.KDI_POST_SHA, m.KDI_DETAIL_SHA, m.KDI_DEADLINE, m.KDI_DOCUMENTS, "3089374"),
+            (m.PHYSIO_NOTICE, m.PHYSIO_POST_SHA, m.PHYSIO_DETAIL_SHA, m.PHYSIO_DEADLINE, m.PHYSIO_DOCUMENTS, "3089251"),
+        ):
+            with self.subTest(notice=notice), tempfile.TemporaryDirectory() as d:
+                candidate = {"notice_id": notice, "status": "unreviewed", "source_post_sha256": post, "source_detail_sha256": detail}
+                bundle = {"status": "review_required", "approved_for_queue": False, "drafts": [candidate]}
+                args = dict(notice=notice, post_sha=post, detail_sha=detail, deadline=deadline, documents=docs)
+                def fetch(url):
+                    self.assertEqual(url, m.ALIO + number)
+                    return b"%PDF-test-only", url, "application/pdf"
+                result = m.capture(bundle, Path(d), fetch, self.now(), **args)
+                self.assertEqual(result["documents"][0]["status"], "raw_bytes_captured_for_review")
+                self.assertFalse(result["approved_for_queue"])
+                self.assertFalse(result["meta_posted"])
+                self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("expired GET"), deadline, **args)["documents"], [])
+
 
 if __name__ == "__main__":
     unittest.main()
