@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-11-30T01:59:59.889Z",
+  "source_preflight_run": 46335895629,
+  "source_capture_kst": "2026-11-30 10:37",
+  "artifact_id": 15339888113,
+  "artifact_sha256": "08e6dc166023dc8ec7f646ad0fdcc8d4b1fab28ac15ca017a88e7376ca6f603c",
+  "approved_count_at_preflight": 1,
+  "target": 8,
+  "next_four": {
+    "2026-11-30T12:00:00+09:00": {
+      "notice_id": "a307413",
+      "status": "approved_at_preflight"
+    },
+    "2026-11-30T16:00:00+09:00": {
+      "notice_id": "a307343",
+      "status": "submitted_not_approved",
+      "source_sha256": "6c700010c048a0283a6c2fa83f0b1fb5b268351cafacda1732b568ad7cb22d27",
+      "source_bytes": 83968,
+      "extracted_sha256": "9dccafafb33e49ce5ae182999066b6998de8393fe973decffa3dc22534821efd",
+      "remaining": "production validation, image when required, CAS queue promotion"
+    },
+    "2026-11-30T20:00:00+09:00": {
+      "notice_id": "a307177",
+      "status": "submitted_not_approved",
+      "source_sha256": "a2bc142f2f7cc1997da376fb2312f75d118c7419a0877486c09655db15ffa9aa",
+      "source_bytes": 1109889,
+      "extracted_sha256": "bb3420d6d9843974eb07327a875b4e577f11846d791e521eaa5f3abb5aeac26f",
+      "remaining": "production validation, media depends on actual successful posts, CAS queue promotion"
+    },
+    "2026-12-01T08:00:00+09:00": {
+      "notice_id": "a307326",
+      "status": "backup_not_approved",
+      "official": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+      "facts": "교육행정(입학팀) 1명, 세종, 12월8일 마감일, 만34세 이하, 전일제 근무 가능",
+      "remaining": "exact closing clock, official attachment GET HTTP403; recruiter home has no readable lines; fresh production verification and duplicate check"
+    }
+  },
+  "excluded": {
+    "notice_id": "a307361",
+    "reason": "ALIO official detail restricts applicants to 취업지원대상자 OR 장애인; attachment general competition eligibility list lacks restriction. Material conflict, no publication.",
+    "source_sha256": "3748b411e779c6cb39257596909d0e310d4a5a4008dbf3dd15869b21507f980c"
+  },
+  "submission_commit": "bbf1cd232789567b22e5dec9cab4c0d2b2d06d34",
+  "submission_blob": "a6ed71bd03aa1ad79c350a8313adb4a83feb2e55",
+  "submission_readback": "29 entries, prior 27 preserved, automatic_approval=false",
+  "claim_paths_http404": [
+    "threads-claims/20261130T0700Z.json",
+    "threads-claims/20261130T1100Z.json",
+    "threads-claims/20261130T2300Z.json"
+  ],
+  "local_limit": "git DNS error; no local production gate result; no manual workflow dispatch or Meta POST",
+  "actual_inventory": {
+    "checked_kst": "2026-11-30 10:37",
+    "today_count": 1,
+    "post_id": "18122076388989827",
+    "url": "https://www.threads.com/@hid_119/post/DgWBEJgm_DH"
+  }
+}
