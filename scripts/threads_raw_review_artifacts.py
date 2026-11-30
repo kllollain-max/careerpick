@@ -59,6 +59,27 @@ KPS_DETAIL_SHA = "c14c4097fe8ca00b6eaedb7d243c9aa423ffbd2a0929adab5c0bd221a6d743
 KPS_DEADLINE = datetime(2026, 12, 11, 12, tzinfo=KST)
 KPS_DOCUMENTS = (("notice.hwp", bytes.fromhex("d0cf11e0a1b11ae1"), (ALIO + "3090165",)),)
 
+# Exact ALIO attachments linked from live 2026-11-30 candidate pages.
+# Keep every snapshot, deadline and URL bound; capture is never approval.
+GEUMGANG_NOTICE = "a307361"
+GEUMGANG_POST_SHA = "69d2b121e8d77095f2d2758072ab9c2dc7e4bbf32b47bffea4e56060c89e75fe"
+GEUMGANG_DETAIL_SHA = "959c10afd2062bafb102d1de9cf8294bc8b6bdf18b2873b30315e4f822fb6f26"
+GEUMGANG_DEADLINE = datetime(2026, 12, 9, 16, tzinfo=KST)
+GEUMGANG_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3089664",)),)
+
+GYEONGGI_KEAD_NOTICE = "a307343"
+GYEONGGI_KEAD_POST_SHA = "8e2b068594396c6c5005595757b075bd73248d46d6d8f70391116441b70d7349"
+GYEONGGI_KEAD_DETAIL_SHA = "2bf7a9dacc427a8827bede5f65aa426678534f1b8c40a6a99919dee918b0f968"
+GYEONGGI_KEAD_DEADLINE = datetime(2026, 12, 4, 18, tzinfo=KST)
+GYEONGGI_KEAD_DOCUMENTS = (("notice.hwp", bytes.fromhex("d0cf11e0a1b11ae1"), (ALIO + "3089531",)),)
+
+JEONJU_NOTICE = "a307177"
+JEONJU_POST_SHA = "6af36a703fc6111aad68a994248a874339599e425dc7c704bd0dc2d3ee60924f"
+JEONJU_DETAIL_SHA = "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4dad42d"
+JEONJU_DEADLINE = datetime(2026, 12, 3, 10, tzinfo=KST)
+JEONJU_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3088260",)),)
+
+
 
 def fetch_public(url):
     import urllib.request
@@ -141,6 +162,9 @@ def main():
     for notice, post_sha, detail_sha, deadline, documents in (
         (SUWON_NOTICE, SUWON_POST_SHA, SUWON_DETAIL_SHA, SUWON_DEADLINE, SUWON_DOCUMENTS),
         (KPS_NOTICE, KPS_POST_SHA, KPS_DETAIL_SHA, KPS_DEADLINE, KPS_DOCUMENTS),
+        (GEUMGANG_NOTICE, GEUMGANG_POST_SHA, GEUMGANG_DETAIL_SHA, GEUMGANG_DEADLINE, GEUMGANG_DOCUMENTS),
+        (GYEONGGI_KEAD_NOTICE, GYEONGGI_KEAD_POST_SHA, GYEONGGI_KEAD_DETAIL_SHA, GYEONGGI_KEAD_DEADLINE, GYEONGGI_KEAD_DOCUMENTS),
+        (JEONJU_NOTICE, JEONJU_POST_SHA, JEONJU_DETAIL_SHA, JEONJU_DEADLINE, JEONJU_DOCUMENTS),
     ):
         target = out / notice
         review = capture(bundle, target, notice=notice, post_sha=post_sha,
