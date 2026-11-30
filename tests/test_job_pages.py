@@ -174,13 +174,24 @@ class JobPageTests(unittest.TestCase):
         for pid,count in [('a307315','8'),('a307314','6')]:
             self.assertEqual(posts[pid]['n'],count)
             self.assertNotIn(pid,VERIFIED_DUTIES)  # curriculum is not actual assigned duties
-            html=render(posts[pid],{})
-            self.assertIn('2026-11-30 09:00',html)
-            self.assertIn('2026-12-08 17:00',html)
-            self.assertIn('방문접수만',html)
-            self.assertIn('2026년11월23일 확인 시점에는 접수예정',html)
-            self.assertNotIn('"@type": "JobPosting"',html)
-            self.assertNotIn('<h2>공식 직무기술서에서 확인한 담당업무</h2>',html)
+            # Test the actual KST opening boundary, not the day CI happens to run.
+            with patch('scripts.build_job_pages.datetime') as clock:
+                clock.fromisoformat.side_effect = datetime.fromisoformat
+                clock.now.return_value = datetime(2026, 11, 29, 23, 59, tzinfo=timezone.utc)
+                html=render(posts[pid],{})
+                self.assertIn('2026-11-30 09:00',html)
+                self.assertIn('2026-12-08 17:00',html)
+                self.assertIn('방문접수만',html)
+                self.assertIn('2026년11월23일 확인 시점에는 접수예정',html)
+                self.assertNotIn('"@type": "JobPosting"',html)
+                self.assertNotIn('<h2>공식 직무기술서에서 확인한 담당업무</h2>',html)
+                clock.now.return_value = datetime(2026, 11, 30, 0, 0, tzinfo=timezone.utc)
+                opened = render(posts[pid],{})
+                self.assertIn('"@type": "JobPosting"',opened)
+                self.assertNotIn('<h2>공식 직무기술서에서 확인한 담당업무</h2>',opened)
+                clock.now.return_value = datetime(2026, 12, 8, 8, 0, tzinfo=timezone.utc)
+                closed = render(posts[pid],{})
+                self.assertNotIn('"@type": "JobPosting"',closed)
 
 
     def test_kins_30_feed_versus_32_original_is_explicit_and_never_structured_as_confirmed(self):
