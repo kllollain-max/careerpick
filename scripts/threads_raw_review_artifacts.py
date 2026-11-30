@@ -79,6 +79,39 @@ JEONJU_DETAIL_SHA = "38f37226f4ae810bce673c726136b6f9992179ed958762a6155f73b6e4d
 JEONJU_DEADLINE = datetime(2026, 12, 3, 10, tzinfo=KST)
 JEONJU_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3088260",)),)
 
+# Exact correction pages already read by the writer; capture original bytes for
+# digest-bearing review references, not an automatic no-correction finding.
+GYEONGGI_KEAD_CORRECTION = (("correction.html", None,
+    ("https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307343",)),)
+JEONJU_CORRECTION = (("correction.html", None,
+    ("https://www.bohun.or.kr/jjcare/na/ntt/selectNttList.do?bbsId=1259&mi=34249",)),)
+
+# Public original PDFs linked by the exact ALIO notices. Date-only source
+# snapshot cutoffs below are conservative capture cutoffs, NOT posting deadlines.
+KDI_NOTICE = "a307326"
+KDI_POST_SHA = "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0"
+KDI_DETAIL_SHA = "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867"
+KDI_DEADLINE = datetime(2026, 12, 8, 0, tzinfo=KST)
+KDI_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3089374",)),)
+
+PHYSIO_NOTICE = "a307310"
+PHYSIO_POST_SHA = "e3d9b9b3ab2dfb6391c5a6fa4806115f7c32214debabd589c47a6d5cb4537f11"
+PHYSIO_DETAIL_SHA = "8935482cb1b433dfc695254be8e7da8144223a21d782ef885f0361289da0ef59"
+PHYSIO_DEADLINE = datetime(2026, 12, 7, 0, tzinfo=KST)
+PHYSIO_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3089251",)),)
+
+def review_bytes_valid(data, magic, content_type, filename):
+    if not data or len(data) > MAX_BYTES:
+        return False
+    if magic is not None:
+        return data.startswith(magic)
+    # HTML is allowed only for explicit correction-page pins, never as a PDF
+    # or HWP substitute. The human reviewer must still read the captured page.
+    prefix = data[:1024].lstrip(b"\xef\xbb\xbf \t\r\n").lower()
+    return (filename == "correction.html"
+            and content_type.lower().split(";", 1)[0].strip() == "text/html"
+            and (prefix.startswith(b"<!doctype html") or prefix.startswith(b"<html")))
+
 
 
 def fetch_public(url):
@@ -117,7 +150,7 @@ def capture(bundle, out, fetch=fetch_public, now=None, *, notice=NOTICE,
         for url in urls:
             try:
                 data, final, content_type = fetch(url)
-                if len(data) > MAX_BYTES or not data.startswith(magic):
+                if not review_bytes_valid(data, magic, content_type, filename):
                     raise ValueError("ATTACHMENT_BYTES_OR_MAGIC_INVALID")
                 (out / filename).write_bytes(data)
                 item.update(status="raw_bytes_captured_for_review", url=url, final_url=final,
@@ -163,8 +196,10 @@ def main():
         (SUWON_NOTICE, SUWON_POST_SHA, SUWON_DETAIL_SHA, SUWON_DEADLINE, SUWON_DOCUMENTS),
         (KPS_NOTICE, KPS_POST_SHA, KPS_DETAIL_SHA, KPS_DEADLINE, KPS_DOCUMENTS),
         (GEUMGANG_NOTICE, GEUMGANG_POST_SHA, GEUMGANG_DETAIL_SHA, GEUMGANG_DEADLINE, GEUMGANG_DOCUMENTS),
-        (GYEONGGI_KEAD_NOTICE, GYEONGGI_KEAD_POST_SHA, GYEONGGI_KEAD_DETAIL_SHA, GYEONGGI_KEAD_DEADLINE, GYEONGGI_KEAD_DOCUMENTS),
-        (JEONJU_NOTICE, JEONJU_POST_SHA, JEONJU_DETAIL_SHA, JEONJU_DEADLINE, JEONJU_DOCUMENTS),
+        (GYEONGGI_KEAD_NOTICE, GYEONGGI_KEAD_POST_SHA, GYEONGGI_KEAD_DETAIL_SHA, GYEONGGI_KEAD_DEADLINE, GYEONGGI_KEAD_DOCUMENTS + GYEONGGI_KEAD_CORRECTION),
+        (JEONJU_NOTICE, JEONJU_POST_SHA, JEONJU_DETAIL_SHA, JEONJU_DEADLINE, JEONJU_DOCUMENTS + JEONJU_CORRECTION),
+        (KDI_NOTICE, KDI_POST_SHA, KDI_DETAIL_SHA, KDI_DEADLINE, KDI_DOCUMENTS),
+        (PHYSIO_NOTICE, PHYSIO_POST_SHA, PHYSIO_DETAIL_SHA, PHYSIO_DEADLINE, PHYSIO_DOCUMENTS),
     ):
         target = out / notice
         review = capture(bundle, target, notice=notice, post_sha=post_sha,
