@@ -311,6 +311,99 @@
         "실제 게시 계정/claim과 슬롯/매체 재검증 및 CAS 승인"
       ],
       "note": "기존 a307471 마감 시각 미확정에 대비한 예비 후보이며 슬롯 배정·승인·게시 아님. 기존 인계 원고 4편 및 이미지 원본 그대로 보존."
+    },
+    {
+      "notice_id": "a307326",
+      "status": "RAW_PDF_FACT_REVIEW_NOT_APPROVED",
+      "approved_for_queue": false,
+      "meta_posted": false,
+      "review_recorded_at": "2026-12-04T07:50:36+09:00",
+      "org": "KDI국제정책대학원",
+      "unit": "교육행정",
+      "count": 1,
+      "employment": "비정규 기간제 인턴",
+      "location": "세종",
+      "application_deadline": "2026-12-08T10:00:00+09:00",
+      "copy": "KDI국제정책대학원 교육행정 인턴, 나이 제한이 있나요?\n만 34세 이하이며 임용일부터 전일제 근무가 가능해야 해요. 병역·결격 등 공통요건도 확인하세요.\n세종에서 근무할 기간제 인턴 1명, 계약기간은 2027년 1월 4일~9월 30일 예정이에요.\n12월 8일 오전 10시까지 채용사이트 온라인 접수만 가능해요.\n자세한 사항은 프로필링크 확인",
+      "copy_chars": 191,
+      "slot": "unassigned_future_text_reserve",
+      "source_post_sha256": "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0",
+      "source_detail_sha256": "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867",
+      "source_snapshot_checked_at": "2026-12-04T02:19:23+09:00",
+      "source_run_id": 47160862759,
+      "raw_evidence": {
+        "run_id": 47211003865,
+        "artifact_id": 15777515564,
+        "artifact_sha256": "36eeb7edc79b19d2296ab6510d0be3dd42eef95c9b8f98e3ebd2721593e5e08e",
+        "artifact_digest_verified": true,
+        "path": "threads-official-raw-review/a307326/notice.pdf",
+        "url": "https://www.alio.go.kr/download/download.json?fileNo=3089374",
+        "checked_at": "2026-12-04T06:51:22.239198+09:00",
+        "document_sha256": "389277485d7954f9a35709c772c3507f5665b7923d9c0791d339d733ddaee1b9",
+        "size_bytes": 123539,
+        "pdf_magic_valid": true,
+        "sha256_verified": true,
+        "extracted_text_sha256": "fa96e7941ced9118af85a2991c8ebc69faea5a58ec32cd245c1eedba786b4c68",
+        "pages": 3,
+        "visual_pages_reviewed": [
+          1,
+          2
+        ],
+        "fact_pages": {
+          "unit_count_period": 1,
+          "age_fulltime": 1,
+          "employment_location_deadline_online": 2
+        }
+      },
+      "source_refs": [
+        "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+        "https://kdischool.recruiter.co.kr"
+      ],
+      "fact_check": "ALIO 진행중·1명·세종·만34세 이하/전일제와 원문 일치. 원문 2쪽에서 12/8 10:00 및 온라인만 접수 확인. 2027년 보수 변경 가능으로 급여 본문 미사용. 기관 채용사이트 홈은 접근했으나 읽을 수 있는 공지 없음, 정정·취소 최종확인 미완료.",
+      "review_mode": "single_official_fact_review_partial",
+      "astra_invoked": false,
+      "independent_model_review": false,
+      "production_validation": "not_run",
+      "official_receipt_revalidation": "not_run",
+      "remaining": [
+        "기관 정정·취소 및 공식 접수 페이지 확인",
+        "생산 verify_official_receipt/validate_entry/plan/merge/check_queue",
+        "최신 claim/계정과 미디어 검증"
+      ],
+      "duplicate_check": {
+        "queue": false,
+        "staging": false,
+        "submissions": false,
+        "posted": false,
+        "state_sha": "7f93811d8889303c2f2eb91a517071fe6a42466f",
+        "main_sha": "b2c4b376f84dd7c80728b05be8c6d595b0ed8e05"
+      }
     }
-  ]
+  ],
+  "latest_raw_review_20261204_0750": {
+    "recorded_at": "2026-12-04T07:50:36+09:00",
+    "preflight_run": 47211003865,
+    "artifact_id": 15777515564,
+    "artifact_sha256": "36eeb7edc79b19d2296ab6510d0be3dd42eef95c9b8f98e3ebd2721593e5e08e",
+    "digest_verified": true,
+    "raw_document_hashes_verified": 5,
+    "original_handoff_ids_in_raw_artifact": [],
+    "official_raw_review_candidates": [
+      "a307310",
+      "a307326",
+      "a307343",
+      "a307361"
+    ],
+    "a307361_hold": "ALIO 공고는 취업지원대상자 또는 장애인만 지원 가능이라 명시하지만 PDF 1쪽 공통 자격에는 이 제한 없음. 핵심 조건 충돌로 제외. 원본 SHA 3748b411e779c6cb39257596909d0e310d4a5a4008dbf3dd15869b21507f980c.",
+    "live_inventory_at": "2026-12-04T06:51:24.945318+09:00",
+    "live_inventory_posts": 0,
+    "live_inventory_complete": true,
+    "approved_supply_count": 0,
+    "queue_updated": false,
+    "latest_publisher_run": 47211726817,
+    "publisher_error": "Scheduled slot is not current",
+    "local_error": "URLError [Errno -3] Temporary failure in name resolution",
+    "approved_for_queue": false,
+    "meta_posted": false
+  }
 }
