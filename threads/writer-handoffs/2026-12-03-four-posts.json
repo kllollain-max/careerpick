@@ -71,5 +71,71 @@
         "https://www.bohun.or.kr/wjcare/na/ntt/selectNttInfo.do?bbsId=1314&bbsSysId=wjcare&mi=35524&nttSn=191742"
       ]
     }
-  ]
+  ],
+  "latest_editorial_review": {
+    "recorded_at": "2026-12-04T03:49:58+09:00",
+    "status": "PARTIAL_REVIEW_NOT_APPROVED",
+    "current_source_snapshot": {
+      "main_sha": "b2c4b376f84dd7c80728b05be8c6d595b0ed8e05",
+      "operations_run_id": 47160862759,
+      "operations_artifact_id": 15754340976,
+      "pages_artifact_id": 15754731223,
+      "last_success_at": "2026-12-04T02:19:23+09:00",
+      "snapshot_at": "2026-12-04T02:18:41+09:00",
+      "source": "ALIO",
+      "verified_current_ids": [
+        "a307410",
+        "a307553",
+        "a307284",
+        "a307471"
+      ],
+      "raw_git_blob_sha_match": true,
+      "files": {
+        "alio.json": "8962832a6c4f139771dc9cd321c67d1d204f2518",
+        "alio-detail.json": "810934009815853e556ba777056e0b056e5e2f07",
+        "operations-status.json": "1267639732d178f219fe8d10a269d08d88bcccd7"
+      }
+    },
+    "review_mode": "single_official_fact_review_partial",
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "official_raw_document_receipt": false,
+    "production_validation": "not_run",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "observed_queue_ready_count": 0,
+    "observed_next_media": "IMAGE",
+    "slots_proposed_only": [
+      {
+        "notice_id": "a307410",
+        "slot_kst": "2026-12-04T08:00:00+09:00",
+        "media": "IMAGE",
+        "finding": "공식 요약 및 나라일터 원문 페이지의 인원·기간·18시 마감·접수 방식 일치. 카드 가독성 확인, 기간제 표기 보완 및 생산 카드 검증 필요.",
+        "preview_sha256": "1e50c1d8207bc2e103b5793d53e00f358dcc63ae6f5605d6deaac3a93850c33d"
+      },
+      {
+        "notice_id": "a307553",
+        "slot_kst": "2026-12-04T12:00:00+09:00",
+        "media": "TEXT",
+        "finding": "공식 공고상 8명 중 5명 2027-01-04 임용, 3명 순차 임용. 합격증 인정은 자격증 제출 예외이며 공통 요건 별도.",
+        "proposed_copy_revision": "한국보훈복지의료공단 원주보훈요양원, 요양보호사 합격증으로 지원할 수 있나요?\n합격증도 인정하지만 최초 임용예정일 전 자격증 제출과 3교대 근무가 필요해요. 정년·병역 등 공통요건도 확인하세요.\n정규직 요양보호직 8명 중 5명은 2027년 1월 4일 임용, 3명은 순차 임용이에요.\n12월 14일 10시까지 우편·방문·이메일 접수예요.\n자세한 사항은 프로필링크 확인"
+      },
+      {
+        "notice_id": "a307284",
+        "slot_kst": "2026-12-04T16:00:00+09:00",
+        "media": "IMAGE",
+        "finding": "40명은 기계·전기전자 합계. 직무별 인원/단일 모집단위 확인 필요. 카드 가독성 확인, 고용형태 및 합계 명시 보완 필요.",
+        "preview_sha256": "754ae6e0536efd6b6e086bb85ea1ee29410e9d59c0331a5d112cded02f96f20b"
+      },
+      {
+        "notice_id": "a307471",
+        "slot_kst": "2026-12-04T20:00:00+09:00",
+        "media": "TEXT",
+        "finding": "2명 및 면허 취득 후 운전경력 1년 확인. 마감 날짜 12/7 확인, 정확한 마감 시각은 미확인. 원문 HWP 확인 필요."
+      }
+    ],
+    "card_visual_review_scope": "라이브러리 ZIP의 JPEG 2개 원본 SHA 일치, 원본과 실제 LANCZOS 360px PNG 열어 한글/숫자/날짜 가독성 확인. 최종 사실 바인딩/생산 검사 미완료.",
+    "blocking_error": "공식 원문 직접 urllib GET: URLError [Errno -3] Temporary failure in name resolution; git ls-remote: Could not resolve host: github.com. 공식 원문 SHA, 정정 최종검사 및 생산 validate_entry/verify_official_receipt/plan/merge/check_queue 미완료.",
+    "next_step": "공식 원문 실제 바이트 확보, 최신 정정·취소 확인, 카드 수정 및 생산 검증 후에만 CAS 승인. 모든 슬롯은 재확인 후 확정."
+  }
 }
