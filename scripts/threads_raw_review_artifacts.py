@@ -100,6 +100,37 @@ PHYSIO_DETAIL_SHA = "8935482cb1b433dfc695254be8e7da8144223a21d782ef885f0361289da
 PHYSIO_DEADLINE = datetime(2026, 12, 7, 0, tzinfo=KST)
 PHYSIO_DOCUMENTS = (("notice.pdf", b"%PDF-", (ALIO + "3089251",)),)
 
+# Exact original attachments linked from the four 2026-12-03 writer handoff
+# notices. The dates are conservative raw-capture cutoffs only, never a
+# representation of the application deadline or a grant of approval.
+HANDOFF_PINS = {
+    "a307284": (
+        "356bd189052743fced39f8447a054c604ecabaf4343f8118e442d1921a69b2ad",
+        "be20dead19a77b4f9b66c1b77bd8d3b1dde58d2dbaef57b31c399df3322f9082",
+        datetime(2026, 12, 8, 0, tzinfo=KST),
+        (("notice.pdf", b"%PDF-", (ALIO + "3089063",)),),
+    ),
+    "a307410": (
+        "c9a656d5b3303cd1126e5995c39b162432eef420be6c5e18cc858ef64a9f850d",
+        "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
+        datetime(2026, 12, 7, 0, tzinfo=KST),
+        (("notice.pdf", b"%PDF-", ("https://www.knps.or.kr/portal/file/cdown.do?fileId=ZVu6tyUFM0%2BE8Lq7%2FsuPsA%3D%3D&fileNo=0&tfId=TF006",)),),
+    ),
+    "a307553": (
+        "db053d13c893f99c8fac725d5de628db23d4f8701e20403c6528d45e36ae1d0f",
+        "e8074457e62f8de9460d8f7bc44adfda98edb4d02dd79735cdb75d0530de2788",
+        datetime(2026, 12, 14, 0, tzinfo=KST),
+        (("notice.pdf", b"%PDF-", (ALIO + "3090855",)),),
+    ),
+    "a307471": (
+        "e0115ca469b32ff591406dcbf126523254627c224b0a1c6872c480e7222f705a",
+        "0b8f78d0c66dad87721b415861f2e766eedfce0f495bfc85881183ed303c9bff",
+        datetime(2026, 12, 7, 0, tzinfo=KST),
+        (("notice.hwp", bytes.fromhex("d0cf11e0a1b11ae1"), (ALIO + "3090341",)),),
+    ),
+}
+
+
 def review_bytes_valid(data, magic, content_type, filename):
     if not data or len(data) > MAX_BYTES:
         return False
@@ -200,6 +231,7 @@ def main():
         (JEONJU_NOTICE, JEONJU_POST_SHA, JEONJU_DETAIL_SHA, JEONJU_DEADLINE, JEONJU_DOCUMENTS + JEONJU_CORRECTION),
         (KDI_NOTICE, KDI_POST_SHA, KDI_DETAIL_SHA, KDI_DEADLINE, KDI_DOCUMENTS),
         (PHYSIO_NOTICE, PHYSIO_POST_SHA, PHYSIO_DETAIL_SHA, PHYSIO_DEADLINE, PHYSIO_DOCUMENTS),
+        *((notice, *pin) for notice, pin in HANDOFF_PINS.items()),
     ):
         target = out / notice
         review = capture(bundle, target, notice=notice, post_sha=post_sha,

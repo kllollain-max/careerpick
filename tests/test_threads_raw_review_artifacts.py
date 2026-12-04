@@ -182,6 +182,28 @@ class RawReviewTests(unittest.TestCase):
                 self.assertFalse(result["meta_posted"])
                 self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("expired GET"), deadline, **args)["documents"], [])
 
+    def test_four_writer_handoff_pins_are_review_only(self):
+        self.assertEqual(set(m.HANDOFF_PINS), {"a307284", "a307410", "a307553", "a307471"})
+        for notice, (post, detail, cutoff, docs) in m.HANDOFF_PINS.items():
+            with self.subTest(notice=notice), tempfile.TemporaryDirectory() as d:
+                candidate = {"notice_id": notice, "status": "unreviewed",
+                             "source_post_sha256": post, "source_detail_sha256": detail}
+                bundle = {"status": "review_required", "approved_for_queue": False,
+                          "drafts": [], "official_source_alternatives": [candidate]}
+                kwargs = dict(notice=notice, post_sha=post, detail_sha=detail,
+                              deadline=cutoff, documents=docs)
+                def fetch(url):
+                    self.assertIn(url, docs[0][2])
+                    return docs[0][1] + b"fixture", url, "application/octet-stream"
+                result = m.capture(bundle, Path(d), fetch, datetime(2026, 12, 4, 12, tzinfo=m.KST), **kwargs)
+                self.assertEqual(result["documents"][0]["status"], "raw_bytes_captured_for_review")
+                self.assertFalse(result["approved_for_queue"])
+                self.assertFalse(result["meta_posted"])
+                self.assertEqual(result["semantic_review"], "required")
+                self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("expired GET"), cutoff, **kwargs)["documents"], [])
+                candidate["source_detail_sha256"] = "0" * 64
+                self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("changed GET"), self.now(), **kwargs)["documents"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

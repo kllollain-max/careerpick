@@ -46,6 +46,32 @@ class CandidateSelectionTests(unittest.TestCase):
         self.assertEqual(result["review_candidates"][0]["application_status"], "unconfirmed")
         self.assertEqual(result["selection_audit"]["sources"]["alio"]["review_required_count"], 1)
 
+    def test_exact_handoff_pin_can_collect_missing_period_for_review_only(self):
+        from unittest.mock import patch
+        from scripts import threads_raw_review_artifacts as raw
+        self.fixture.detail["scrnprcdrMthdExpln"] = "서류전형 후 면접을 실시합니다."
+        pin = (fingerprint(self.fixture.post), fingerprint(self.fixture.detail),
+               self.now + timedelta(days=1), ())
+        with patch.dict(raw.HANDOFF_PINS, {"a700": pin}, clear=True):
+            result = self.build()
+            self.assertEqual(result["candidates"], [])
+            self.assertEqual(result["review_candidates"][0]["notice_id"], "a700")
+            alternate = result["official_source_alternatives"][0]
+            self.assertEqual(alternate["notice_id"], "a700")
+            self.assertEqual(alternate["source_post_sha256"], pin[0])
+            self.assertEqual(alternate["source_detail_sha256"], pin[1])
+            self.assertEqual(alternate["selection_context"]["application_status"], "unconfirmed")
+            self.assertIsNone(alternate["selection_context"]["application_period"])
+            self.history["posted_ids"] = ["a700"]
+            self.assertEqual(self.build()["official_source_alternatives"], [])
+            self.history["posted_ids"] = []
+            self.assertEqual(self.build(queued_entries=[self.fixture.entry])["official_source_alternatives"], [])
+            self.fixture.detail["ongoingYn"] = "N"
+            self.assertEqual(self.build()["official_source_alternatives"], [])
+            self.fixture.detail["ongoingYn"] = "Y"
+            self.fixture.detail["scrnprcdrMthdExpln"] += " 변경"
+            self.assertEqual(self.build()["official_source_alternatives"], [])
+
     def test_actual_period_can_be_outside_old_publication_window(self):
         # The publication endpoint is outside the old 5--20 day selection range.
         self.fixture.post["due"] = "2027-03-31T23:59:00+09:00"

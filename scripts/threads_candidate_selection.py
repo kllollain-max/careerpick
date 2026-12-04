@@ -280,6 +280,7 @@ def build_selection(source, details, history, policy, now, limit=24, reviewed_en
                      "source_checked_at": cleaneye.get("updated") if isinstance(cleaneye, dict) else None},
     }
     rows, eligible, seen = [], [], set()
+    period_review_only = []
     unconfirmed = set(source.get("_operations", {}).get("unconfirmed_ids", []))
     for source_name, posts in pools.items():
         sources[source_name]["total_records"] = len(posts)
@@ -341,6 +342,7 @@ def build_selection(source, details, history, policy, now, limit=24, reviewed_en
                 if error and jid not in reviews:
                     if error in {"APPLICATION_PERIOD_REVIEW_REQUIRED", "APPLICATION_PERIOD_AMBIGUOUS"}:
                         row.update(decision="review_required", application_status="unconfirmed", reasons=[error])
+                        period_review_only.append((row, post, detail, context))
                     else:
                         row["reasons"] = [error]
                     continue
@@ -393,6 +395,29 @@ def build_selection(source, details, history, policy, now, limit=24, reviewed_en
             continue
         alternatives.append(review_item(row, post, detail, context))
         alternative_counts[source_name] += 1
+    # The explicitly requested writer handoff may need the original document
+    # precisely because the saved ALIO narrative lacks a complete period.
+    # Retain the normal ranking, candidate cap and every approval gate.
+    # Only exact, unexpired, source-verified, non-duplicate pins may enter
+    # the existing unslotted review-only channel; no application period is
+    # inferred from a published date.
+    from scripts.threads_raw_review_artifacts import HANDOFF_PINS
+    exported_ids = {item["notice_id"] for item in items + alternatives}
+    for row, post, detail, context in unique + period_review_only:
+        jid = row["notice_id"]
+        pin = HANDOFF_PINS.get(jid)
+        if (row["source"] != "alio" or pin is None or jid in exported_ids
+                or now >= pin[2] or alio_status != "verified_snapshot"):
+            continue
+        if row["decision"] == "review_required" and _identities(post) & identities:
+            continue
+        post_sha, detail_sha = fingerprint(post), fingerprint(detail)
+        if (post_sha, detail_sha) != pin[:2]:
+            continue
+        review_row = {**row, "source_post_sha256": post_sha,
+                      "source_detail_sha256": detail_sha}
+        alternatives.append(review_item(review_row, post, detail, context))
+        exported_ids.add(jid)
     for source_name, summary in sources.items():
         decisions = Counter(r["decision"] for r in rows if r["source"] == source_name)
         summary.update(eligible_count=decisions["eligible_for_official_review"], review_required_count=decisions["review_required"],
