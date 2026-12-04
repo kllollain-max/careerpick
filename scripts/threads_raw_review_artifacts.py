@@ -131,6 +131,17 @@ HANDOFF_PINS = {
 }
 
 
+# Exact park-operated recruitment list independently located for a307410.
+# Capture its raw bytes, not a claim that corrections are absent. The central
+# list may paginate; this local listing gives the reviewer a bounded scope.
+HANDOFF_BOARDS = {
+    "a307410": (
+        "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?menuNo=8000275&parkId=122200",
+        "[태백산] 2027년 태백산 국립공원지킴이(녹색순찰대) 모집 공고",
+    ),
+}
+
+
 def review_bytes_valid(data, magic, content_type, filename):
     if not data or len(data) > MAX_BYTES:
         return False
@@ -162,7 +173,7 @@ def fetch_public(url):
 
 def capture(bundle, out, fetch=fetch_public, now=None, *, notice=NOTICE,
             post_sha=POST_SHA, detail_sha=DETAIL_SHA, deadline=DEADLINE,
-            documents=DOCUMENTS):
+            documents=DOCUMENTS, expected_text_by_file=None):
     now = now or datetime.now(KST)
     manifest = {"notice_id": notice, "automatic_approval": False,
                 "approved_for_queue": False, "meta_posted": False,
@@ -183,6 +194,13 @@ def capture(bundle, out, fetch=fetch_public, now=None, *, notice=NOTICE,
                 data, final, content_type = fetch(url)
                 if not review_bytes_valid(data, magic, content_type, filename):
                     raise ValueError("ATTACHMENT_BYTES_OR_MAGIC_INVALID")
+                expected = (expected_text_by_file or {}).get(filename)
+                if expected:
+                    from scripts.threads_official_review_pack import VisibleText, normalized
+                    parser = VisibleText()
+                    parser.feed(data.decode("utf-8-sig"))
+                    if normalized(expected) not in normalized(" ".join(parser.text)):
+                        raise ValueError("EXPECTED_NOTICE_NOT_VISIBLE_IN_BOARD")
                 (out / filename).write_bytes(data)
                 item.update(status="raw_bytes_captured_for_review", url=url, final_url=final,
                             size_bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
@@ -234,8 +252,14 @@ def main():
         *((notice, *pin) for notice, pin in HANDOFF_PINS.items()),
     ):
         target = out / notice
+        board = HANDOFF_BOARDS.get(notice)
+        expected_text = None
+        if board:
+            documents = documents + (("correction.html", None, (board[0],)),)
+            expected_text = {"correction.html": board[1]}
         review = capture(bundle, target, notice=notice, post_sha=post_sha,
-                         detail_sha=detail_sha, deadline=deadline, documents=documents)
+                         detail_sha=detail_sha, deadline=deadline, documents=documents,
+                         expected_text_by_file=expected_text)
         if review["documents"]:
             target.mkdir(parents=True, exist_ok=True)
             (target / "manifest.json").write_text(json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
