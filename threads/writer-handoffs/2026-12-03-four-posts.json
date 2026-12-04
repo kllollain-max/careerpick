@@ -694,5 +694,70 @@
       "12/5 슬롯 기존 수집 신선도 초과: 실제 최신 operations 영수증 필요"
     ],
     "note": "공식 첨부의 신규 실제 원본 확보 및 부분 사실검수 증거만 추가. 이전 초안·JPEG·원장·큐 그대로 보존. 승인 및 게시 영수증 아님."
+  },
+  "post_merge_fresh_collection_20261204_1852": {
+    "recorded_at": "2026-12-04T18:52:17+09:00",
+    "status": "FRESH_COLLECTION_VERIFIED_NOT_APPROVED",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "main_sha": "209ed9a60475c316e74713c05280c34ab426e66c",
+    "state_sha_before": "0ba83ff56f9832e734518cecf1f0deb764d0c093",
+    "operation_run_id": 47308797637,
+    "operation_artifact_id": 15828305792,
+    "operation_zip_sha256": "e1d58b509406bc4e628ff938eb722afbf62888ad45dd23ab629a4ecc31457fda",
+    "pages_artifact_id": 15828235836,
+    "pages_zip_sha256": "40bc1ec4cc5e9f2805401fa4d96cf68832369e0f720cbcbd8bc11b51943af91c",
+    "collection_status": "changed",
+    "collection_snapshot_at": "2026-12-04T18:41:12+09:00",
+    "collection_verified_at": "2026-12-04T18:41:50+09:00",
+    "source_byte_hashes": {
+      "alio.json": "45593059b0e612f07620f6e2c195f5a9d833756ea24b8fe368869c76fbd26224",
+      "alio-detail.json": "957dd4fa4e326bfe0fcebdb10b84bc2e9fd29e3144ab7804f2e242f2dc539db0"
+    },
+    "source_byte_hashes_match_main_and_pages_and_build_report": true,
+    "receipt_scope": "run_operations.py sets report.source_hashes from originals before collection; changed report cannot be treated as unchanged receipt by inspect_bundle. Actual committed updated snapshot and operations-status.last_success_at agree with build-report and Pages bytes. Four notice fingerprints match pinned source exactly; no timestamps rewritten.",
+    "ids_verified_current": [
+      "a307284",
+      "a307471",
+      "a307410",
+      "a307553"
+    ],
+    "matching_notice_fingerprints": 8,
+    "unconfirmed_ids_in_handoff": [],
+    "queue_total": 74,
+    "staging_total": 43,
+    "submissions_total": 29,
+    "claims_total": 87,
+    "duplicate_handoff_ids": [],
+    "latest_preflight_run": 47293387711,
+    "approved_supply_count_from_preflight": 0,
+    "future_queue_count": 0,
+    "live_inventory_last_observed": "2026-12-04T16:58:12.208089+09:00",
+    "next_media_forecast": "IMAGE",
+    "planned_slots": [
+      "2026-12-04T20:00:00+09:00",
+      "2026-12-05T08:00:00+09:00",
+      "2026-12-05T12:00:00+09:00",
+      "2026-12-05T16:00:00+09:00"
+    ],
+    "raw_artifact_reverified_id": 15821260836,
+    "raw_document_hash_and_size_matches": 9,
+    "taebaek_correction_scope": [
+      "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+      "https://www.gojobs.go.kr/apmView.do?empmnsn=400495",
+      "https://www.korea.kr/archive/recruitInfoView.do?dataId=400623",
+      "public search exact title and correction/cancellation terms; institution detail inaccessible, not exhaustive"
+    ],
+    "taebaek_existing_1080_card_review": "Viewed original handoff JPEG: count, period, location and deadline readable and consistent; explicit employment label absent; not production card, no new 360 preview reviewed",
+    "production_validation": "git ls-remote DNS Could not resolve host github.com; public codeload archive inaccessible; validate_entry/verify_official_receipt/plan/merge not executed for these entries; no approval",
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "review_mode": "single_official_fact_review_partial",
+    "remaining": [
+      "final production card generation and 1080/360 checks",
+      "exact official receipt live GET, entry validation and CAS approval",
+      "latest post/claim verification before actual publication"
+    ],
+    "note": "Fresh ALIO collection removes previous 02:19 snapshot age issue for the next four slots, but does not itself approve copy or confirm posting. Cleaneye collection failed_preserved excess_records; not needed for ALIO handoff."
   }
 }
