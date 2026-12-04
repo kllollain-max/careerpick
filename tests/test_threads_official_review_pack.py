@@ -54,6 +54,36 @@ class EvidencePacketTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "OFFICIAL_FINAL_URL_NOT_ALLOWED"):
             read_official(self.url, opener=Opener(Response(url="https://evil.example/post")))
 
+    def test_unresolved_handoff_prioritized_with_exact_identity_and_no_approval(self):
+        from scripts.threads_official_review_pack import HANDOFF_REVIEW_SOURCES
+        drafts = [{"notice_id": str(i), "status": "unreviewed",
+                   "official_url_for_private_review": self.url + "/" + str(i)}
+                  for i in range(12)]
+        alternatives = []
+        for nid, (post, detail, _) in HANDOFF_REVIEW_SOURCES.items():
+            alternatives.append({"notice_id": nid, "status": "unreviewed",
+                                 "source_post_sha256": post,
+                                 "source_detail_sha256": detail,
+                                 "official_url_for_private_review": self.url + "/" + nid})
+        # One changed snapshot must not inherit the earlier review priority.
+        alternatives[-1]["source_detail_sha256"] = "0" * 64
+        bundle = {"status": "review_required", "approved_for_queue": False,
+                  "drafts": drafts, "official_source_alternatives": alternatives}
+        def fetch(url):
+            return {"url": url, "sha256": "a" * 64, "visible_text_excerpt": "source"}
+        result = build_packet(bundle, fetch=fetch)
+        self.assertEqual(result["checked"], 8)
+        self.assertEqual(result["attempted"], 8)
+        self.assertEqual([x["notice_id"] for x in result["records"]][-2:],
+                         ["a307284", "a307410"])
+        for row in result["records"][-2:]:
+            receipt = row["handoff_corroboration"]
+            self.assertEqual(receipt["status"], "bytes_fetched_for_review")
+            self.assertFalse(receipt["correction_absence_verified"])
+            self.assertEqual(row["publisher_validate_entry"], "not_run")
+        self.assertFalse(result["approved_for_queue"])
+        self.assertFalse(result["meta_posted"])
+
     def test_source_success_still_requires_all_manual_reviews(self):
         verified = {"url": self.url, "final_url": self.url,
                     "sha256": "a" * 64, "size_bytes": 123}

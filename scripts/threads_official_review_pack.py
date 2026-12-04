@@ -133,6 +133,37 @@ CANONICAL_REVIEW_BOARDS = {
 }
 
 
+# The 12/03 handoff has exact originals captured by the scheduled runner.
+# Prioritize matching unresolved candidates inside the existing eight-receipt
+# budget, not a separate task. These public corroborating pages are not an
+# employer-board correction clearance and cannot authorize publication.
+HANDOFF_REVIEW_SOURCES = {
+    "a307284": (
+        "356bd189052743fced39f8447a054c604ecabaf4343f8118e442d1921a69b2ad",
+        "be20dead19a77b4f9b66c1b77bd8d3b1dde58d2dbaef57b31c399df3322f9082",
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=186625",
+    ),
+    "a307410": (
+        "c9a656d5b3303cd1126e5995c39b162432eef420be6c5e18cc858ef64a9f850d",
+        "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
+        "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
+    ),
+    "a307471": (
+        "e0115ca469b32ff591406dcbf126523254627c224b0a1c6872c480e7222f705a",
+        "0b8f78d0c66dad87721b415861f2e766eedfce0f495bfc85881183ed303c9bff",
+        "https://job.alio.go.kr/recruitview.do?idx=307471",
+    ),
+}
+
+
+def matching_handoff_source(draft):
+    pin = HANDOFF_REVIEW_SOURCES.get(draft.get("notice_id"))
+    if pin and (draft.get("source_post_sha256"),
+                draft.get("source_detail_sha256")) == pin[:2]:
+        return pin[2]
+    return None
+
+
 def independently_located_notice(draft):
     reviewed = CANONICAL_REVIEW_URLS.get(draft.get("notice_id"))
     if (reviewed and
@@ -245,6 +276,7 @@ def build_packet(bundle, fetch=read_official, limit=8, max_attempts=24):
     # identified in the 2026-11-28 21:48 state audit. Exact source fingerprints
     # are required. This is evidence acquisition only, never approval or ranking.
     reserve_fingerprints = {
+        **{nid: pin[:2] for nid, pin in HANDOFF_REVIEW_SOURCES.items()},
         "a307341": ("c315c9528c5554af2aae756635cd1a4965c517b65327b33275ea89c5090b8ed1",
                     "c02eec954ea0bf8e0f717e93ac38b642bebd327418f197524e68216a2366b04e"),
         "a307565": ("02d55f5750529edc0a6fe6168a3a80a1faed33e74d0542a5fbb446d4cbd82266",
@@ -314,6 +346,23 @@ def build_packet(bundle, fetch=read_official, limit=8, max_attempts=24):
                         text_requires_independent_review=True,
                         notice_body_has_text=bool(excerpt),
                         draft_text_has_notice=bool(title))
+            corroboration = matching_handoff_source(draft)
+            if corroboration:
+                receipt = {"url": corroboration, "status": "not_verified",
+                           "correction_absence_verified": False}
+                try:
+                    if not official_url_allowed(corroboration):
+                        raise ValueError("CORROBORATION_URL_NOT_ALLOWED")
+                    additional = fetch(corroboration)
+                    if (not isinstance(additional, dict)
+                            or additional.get("url") != corroboration
+                            or not re.fullmatch(r"[0-9a-f]{64}", str(additional.get("sha256", "")))):
+                        raise ValueError("CORROBORATION_RECEIPT_INVALID")
+                    receipt.update(status="bytes_fetched_for_review",
+                                   source=additional, semantic_review="required")
+                except (ValueError, OSError, urllib.error.URLError) as exc:
+                    receipt["block_reason"] = str(exc)[:120]
+                item["handoff_corroboration"] = receipt
             # Capture the original byte digests for precisely pinned annexes.
             # A parsed page or PDF metadata alone cannot approve a manuscript.
             # This never writes to reviewed-staging or publisher queue.
