@@ -12,7 +12,7 @@ import subprocess
 import tempfile
 import urllib.error
 import urllib.request
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -75,6 +75,9 @@ class BoardRows(HTMLParser):
 
 def board_scope(data, expected):
     """Fail closed on any new/changed row before the reviewed original."""
+    require(isinstance(expected, list) and bool(expected) and all(
+        isinstance(row, list) and len(row) == 2 and all(isinstance(x, str) and x for x in row)
+        for row in expected), "CORRECTION_BOARD_EXPECTATION_INVALID")
     parser = BoardRows()
     parser.feed(data.decode("utf-8-sig"))
     rows = []
@@ -134,6 +137,23 @@ def profile_check(packet, fetch=pages_bytes):
             "verification_method": "live_deployed_snapshot_and_route", "live_rendered": False}
 
 
+def require_open_deadline(period, slot):
+    """Conservative early gate; the existing production validator still checks the full period."""
+    require(isinstance(period, dict) and type(period.get("date_only")) is bool,
+            "PACKET_PERIOD_PRECISION")
+    slot_at = datetime.fromisoformat(slot)
+    require(slot_at.utcoffset() == timedelta(hours=9), "PACKET_SLOT_TIMEZONE")
+    end = period.get("end")
+    require(isinstance(end, str), "PACKET_PERIOD_END")
+    if period["date_only"]:
+        # Unknown cutoff: never post on the deadline date.
+        require(slot_at.date() < date.fromisoformat(end), "PACKET_APPLICATION_CLOSED")
+    else:
+        cutoff = datetime.fromisoformat(end)
+        require(cutoff.utcoffset() is not None, "PACKET_PERIOD_TIMEZONE")
+        require(slot_at < cutoff, "PACKET_APPLICATION_CLOSED")
+
+
 def compile_entry(packet, slot, policy, source, details, history, cards,
                   fetch=fetch_public, extract=pdf_text, profile=profile_check):
     nid = packet["notice_id"]
@@ -142,8 +162,7 @@ def compile_entry(packet, slot, policy, source, details, history, cards,
             "PACKET_REVIEW_REQUIRED")
     require(datetime.fromisoformat(packet["reviewed_at"]) <= datetime.now(KST),
             "PACKET_REVIEW_TIME")
-    require(datetime.fromisoformat(slot) < datetime.fromisoformat(packet["period"]["end"]),
-            "PACKET_APPLICATION_CLOSED")
+    require_open_deadline(packet["period"], slot)
     matches = [p for p in source["posts"] if p.get("id") == nid]
     require(len(matches) == 1 and fingerprint(matches[0]) == packet["source_post_sha256"]
             and fingerprint(details[nid]) == packet["source_detail_sha256"],
@@ -287,7 +306,7 @@ def main():
                 continue
             try:
                 entry = compile_entry(packet, slot, policy, source, details, history, cards)
-            except (OSError, ValueError, KeyError, RuntimeError, subprocess.SubprocessError) as exc:
+            except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError) as exc:
                 report["refused"].append({"notice_id": nid, "slot": slot, "reason": str(exc)[:160]})
                 continue
             bundle["entries"].append(entry)
