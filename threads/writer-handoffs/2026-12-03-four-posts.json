@@ -405,5 +405,89 @@
     "local_error": "URLError [Errno -3] Temporary failure in name resolution",
     "approved_for_queue": false,
     "meta_posted": false
+  },
+  "latest_scheduler_evidence_20261204_1052": {
+    "recorded_at": "2026-12-04T10:52:38+09:00",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "scope": "new evidence only; no queue or manuscript changes",
+    "main_sha": "b2c4b376f84dd7c80728b05be8c6d595b0ed8e05",
+    "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+    "staging_blob": "328655e9274c7e86221e461bd38db2ed755db27b",
+    "submissions_blob": "a6ed71bd03aa1ad79c350a8313adb4a83feb2e55",
+    "queue_total": 74,
+    "staging_total": 43,
+    "submissions_total": 29,
+    "claims_count": 87,
+    "scheduled_future_queue_entries": 0,
+    "ready_future": 0,
+    "missing_slots": [
+      "2026-12-04T12:00:00+09:00",
+      "2026-12-04T16:00:00+09:00",
+      "2026-12-04T20:00:00+09:00",
+      "2026-12-05T08:00:00+09:00"
+    ],
+    "eligible_unapproved_candidates": [
+      "a307410",
+      "a307553",
+      "a307284",
+      "a307471",
+      "a307733",
+      "a307326"
+    ],
+    "candidate_slot_assignment": "not confirmed; last recorded success TEXT_POST, next expected IMAGE, alternate only on actual success",
+    "latest_live_inventory_at": "2026-12-04T06:51:24.945318+09:00",
+    "live_inventory_new_get": false,
+    "publisher": {
+      "run_id": 47211726817,
+      "job_id": 144630601021,
+      "cron_from_actual_log": "0 23 * * *",
+      "run_created_at": "2026-12-03T21:54:47Z",
+      "reserve_error_at": "2026-12-03T21:55:05.6452440Z",
+      "error": "Scheduled slot is not current",
+      "publish_step": "skipped",
+      "credential_step": "success",
+      "finding": "08:00 KST cron executed at 06:54 KST, approximately 65 minutes before same-day target. Trigger origin or previous-day delay not established. Do not bypass slot guard."
+    },
+    "source_verification": {
+      "run_id": 47160862759,
+      "latest_alio_success": "2026-12-04T02:19:23+09:00",
+      "latest_snapshot": "2026-12-04T02:18:41+09:00",
+      "actual_publisher_log_result": {
+        "source_verification": {},
+        "source_files_written": 0,
+        "meta_posted": false
+      },
+      "scope": "unchanged-collection receipt helper only accepts status=unchanged and changed=false; fresh changed snapshot must use native source age, not fabricate receipt. Empty map alone does not establish SOURCE_STALE.",
+      "tomorrow_08_requires_fresh_collection": true
+    },
+    "official_checks": {
+      "alio_current": [
+        "a307410",
+        "a307553",
+        "a307284",
+        "a307471",
+        "a307326"
+      ],
+      "a307553": {
+        "correction_listing": "https://www.bohun.or.kr/wjcare/na/ntt/selectNttList.do?bbsId=1314&mi=35524",
+        "scope": "first page latest records 312 through 303; 2026-11-27 target notice 310; subsequent 11/27 separate over-retirement recruitment and 12/03 laundry recruitment, no correction/cancellation title for target in checked range",
+        "raw_pdf_retrieval": "not obtained; employer attachment click returned notice HTML"
+      },
+      "a307326": {
+        "local_pdf_sha256": "389277485d7954f9a35709c772c3507f5665b7923d9c0791d339d733ddaee1b9",
+        "size_bytes": 123539,
+        "source": "existing local prior run attachment; not a fresh HTTP receipt",
+        "official_pdf_url": "https://www.alio.go.kr/download/download.json?fileNo=3089374",
+        "official_detail": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
+        "facts_rechecked": "p1 education administration 1, age <=34, full-time from appointment, p2 fixed-term intern and Sejong, Dec 8 10:00 online only; contract planned Jan 4-Sep 30 subject to change",
+        "recruiter_correction_check": "https://kdischool.recruiter.co.kr/career/home no readable lines; incomplete"
+      }
+    },
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "production_validation": "not_run",
+    "local_network_error": "git ls-remote Could not resolve host github.com; official PDF GET URLError gaierror(-3, Temporary failure in name resolution)",
+    "next_action": "use normal scheduled runner official-original retrieval and production validation, then existing CAS; no new draft or manual dispatch"
   }
 }
