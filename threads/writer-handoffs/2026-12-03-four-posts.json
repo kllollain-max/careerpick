@@ -840,5 +840,131 @@
     ],
     "blocking_error": "git ls-remote: Could not resolve host: github.com. 원격 커넥터로 최신 코드의 두 파일을 읽어 동일 Git blob SHA 확인 후 로컬 생산 카드 검증만 실행 성공. 전체 저장소 생산 검증 미실행.",
     "note": "04:55 기존 초안 렌더 결과와 JPEG/PNG SHA가 모두 일치하는 동일 카드 재현. 최종 큐 승인/게시가 아니며 이미지 자산을 main에 등록한 것도 아님. 기존 인계 원본 및 모든 큐·원장을 보존."
+  },
+  "post_merge_2018_receipt_and_scheduler_20261204_2049": {
+    "recorded_at": "2026-12-04T20:48:30+09:00",
+    "status": "REFRESHED_RAW_AND_EDITORIAL_REVIEW_NOT_APPROVED",
+    "main_sha": "209ed9a60475c316e74713c05280c34ab426e66c",
+    "state_sha_before": "5bb43a6f4dc5951a7211c7595ccd567cb554263e",
+    "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+    "staging_blob": "328655e9274c7e86221e461bd38db2ed755db27b",
+    "submissions_blob": "a6ed71bd03aa1ad79c350a8313adb4a83feb2e55",
+    "duplicate_handoff_ids": [],
+    "preflight_run": 47323854330,
+    "artifact_id": 15835007145,
+    "artifact_sha256": "790dcef2798c3a318216f7ea5620c41fb898f1be2a52fc2f96ae53ef5aae6d5b",
+    "artifact_digest_verified": true,
+    "raw_document_hash_and_size_matches": 7,
+    "raw_handoff_documents": [
+      {
+        "notice_id": "a307284",
+        "sha256": "0d8fa94510e1baf1692463a8463048bf16d0d3dda4c08be68bf78cb2c74538ea",
+        "size_bytes": 569974,
+        "checked_at": "2026-12-04T20:18:00.387089+09:00",
+        "unchanged_vs_1658": true
+      },
+      {
+        "notice_id": "a307410",
+        "sha256": "dd8378b146487fb1ee8f29dc1fbf3d5ffda79d8a5afa495699103494480716a1",
+        "size_bytes": 305240,
+        "checked_at": "2026-12-04T20:18:02.694299+09:00",
+        "unchanged_vs_1658": true
+      },
+      {
+        "notice_id": "a307471",
+        "sha256": "95ee3e1d5c7d7156043b40ec650efc763f0d237b5f16595c7f721a75b4c10686",
+        "size_bytes": 77824,
+        "checked_at": "2026-12-04T20:18:08.163167+09:00",
+        "unchanged_vs_1658": true
+      },
+      {
+        "notice_id": "a307553",
+        "sha256": "7031fc363e38e1194ab32b69de8bfc034db0b558d1f425a84f25f43ceccceafd",
+        "size_bytes": 275208,
+        "checked_at": "2026-12-04T20:18:06.372452+09:00",
+        "unchanged_vs_1658": true
+      }
+    ],
+    "live_inventory_at": "2026-12-04T20:18:08.227200+09:00",
+    "live_posts_last_48h": 0,
+    "live_pagination_complete": true,
+    "approved_supply_count": 0,
+    "source_candidate_count": 27,
+    "next_media": "IMAGE",
+    "future_slot_claims": [],
+    "scheduler_observation": {
+      "run_id": 47324526571,
+      "job_id": 145012149873,
+      "reservation_at": "2026-12-04T20:22:04+09:00",
+      "actual_event_cron": "0 23 * * *",
+      "expected_local_slot_hour": 8,
+      "error": "Scheduled slot is not current",
+      "meta_publish_step": "skipped",
+      "interpretation": "20:22에 실행됐지만 실제 cron은 08시 회차. 20시 정규 cron 실행 증거 아님. 지연/이벤트 원인 추가 확인 필요, 현재시각으로 다른 슬롯 대체 금지."
+    },
+    "proposed_slots_only": [
+      {
+        "slot": "2026-12-05T08:00:00+09:00",
+        "notice_id": "a307410",
+        "media": "IMAGE"
+      },
+      {
+        "slot": "2026-12-05T12:00:00+09:00",
+        "notice_id": "a307553",
+        "media": "TEXT"
+      },
+      {
+        "slot": "2026-12-05T16:00:00+09:00",
+        "notice_id": "a307284",
+        "media": "IMAGE"
+      },
+      {
+        "slot": "2026-12-05T20:00:00+09:00",
+        "notice_id": "a307471",
+        "media": "TEXT",
+        "collection_refresh_required": true
+      }
+    ],
+    "source_collection_verified_at": "2026-12-04T18:41:50+09:00",
+    "source_collection_expires_at": "2026-12-05T18:41:50+09:00",
+    "card_package_sha256": "7c2125040be9f979a99cce9ae69246871b72b17838a92cab17beb68d817d0255",
+    "card_package_rechecked": true,
+    "taebaek_review": {
+      "notice_id": "a307410",
+      "copy": "국립공원공단 태백산 국립공원지킴이 (녹색순찰대), 마감일에 우편 발송해도 될까요?\n아니요. 12월 7일 18:00까지 도착해야 해요. 온라인·방문 접수도 가능해요.\n강원 태백·경북 봉화에서 근무할 기간제 6명, 2027년 1~12월 근무예요.\n만 18세 이상이며 소득·자산 및 반복·중복 참여 제한 등 자격을 확인하세요.\n자세한 사항은 프로필링크 확인",
+      "copy_chars": 196,
+      "review_mode": "same_model_two_pass_fallback_partial",
+      "actual_model": "GPT-6.2",
+      "astra_invoked": false,
+      "independent_model_review": false,
+      "first_pass_findings": [
+        "원본 PDF 1쪽 모집행 6명, 18세 이상 및 소득·자산/반복·중복 참여 제한 확인",
+        "PDF 2~3쪽 기간제 2027.1.1~12.31, 12.7 18:00 도착 기준; 나라일터 태백·봉화 일치",
+        "기존 185자 본문의 만18세 이상 누락 보완"
+      ],
+      "edits": [
+        "만 18세 이상 명시, 기타 제한의 존재 유지"
+      ],
+      "second_pass_result": "공식 PDF 1·3쪽 실제 렌더 및 추출문, 공식 나라일터 상세, 기존 360 카드 대조. 5줄·CTA 1회·196자, 모집행/마감/기간/본문 카드 문구 일치. 정정/실제 생산 검증 미완료로 전체 통과 아님.",
+      "extracted_sha256": "ad45d4f5c8c5f0e4cfc5c3d657097f9f8b3e2023a63272044f983e82f26d2bb3",
+      "evidence_refs": [
+        "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+        "https://www.gojobs.go.kr/apmView.do?empmnsn=400495",
+        "https://www.korea.kr/archive/recruitInfoView.do?dataId=400623"
+      ],
+      "correction_check_scope": "잡알리오 및 나라일터 진행 공고와 공개 정정/취소 검색에서 해당 정정 미발견. 기관 상세 접근 불가, 전체 정정 검증 완료 아님."
+    },
+    "blocking_error": "git ls-remote: Could not resolve host: github.com. 전체 생산 검사 및 공식 영수증 live GET 미실행. 로컬 검수 카드 바이트를 GitHub 커넥터에 직접 전달할 수 있는 경로 미확보; main 자산 미등록.",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "remaining": [
+      "실제 생산 validate_entry/official receipt/plan/merge/check_queue",
+      "카드 원격 등록과 공개 GET",
+      "기관 정정·취소 확인 및 최신 원장·claim",
+      "12/5 20시 collection 갱신"
+    ],
+    "note": "원본 갱신 및 새로운 정규 실행 결과 증거, 기존 본문 보완만. 승인·예약·게시 아님."
   }
 }
