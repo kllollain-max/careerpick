@@ -489,5 +489,80 @@
     "production_validation": "not_run",
     "local_network_error": "git ls-remote Could not resolve host github.com; official PDF GET URLError gaierror(-3, Temporary failure in name resolution)",
     "next_action": "use normal scheduled runner official-original retrieval and production validation, then existing CAS; no new draft or manual dispatch"
+  },
+  "preflight_evidence_20261204_1245": {
+    "status": "NEW_PREFLIGHT_EVIDENCE_NOT_APPROVED",
+    "run_id": 47260354458,
+    "run_attempt": 1,
+    "preflight_at": "2026-12-04T12:35:56.928625+09:00",
+    "meta_inventory_at": "2026-12-04T12:36:13.423361+09:00",
+    "live_inventory_48h_count": 0,
+    "live_inventory_complete": true,
+    "publication_job": "skipped",
+    "main_sha": "b2c4b376f84dd7c80728b05be8c6d595b0ed8e05",
+    "state_sha_before": "ced8e63d5a11a54d19d3eb3af8364da2717b9c12",
+    "queue_sha": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+    "staging_sha": "328655e9274c7e86221e461bd38db2ed755db27b",
+    "submissions_sha": "a6ed71bd03aa1ad79c350a8313adb4a83feb2e55",
+    "posted_sha": "51bdac3c247144c3328af06c0e03e2050bf7c8ca",
+    "queue_total": 74,
+    "staging_total": 43,
+    "claims_count": 87,
+    "claims_20261204_20261205": 0,
+    "approved_supply_count": 0,
+    "next_media": "IMAGE",
+    "missing_slots": [
+      "2026-12-04T16:00:00+09:00",
+      "2026-12-04T20:00:00+09:00",
+      "2026-12-05T08:00:00+09:00",
+      "2026-12-05T12:00:00+09:00"
+    ],
+    "artifact": {
+      "id": 15805044791,
+      "sha256": "a433b1998b1725e24e7753af39cea0155370fa4199af95ded85b29bfe357d690",
+      "digest_verified": true,
+      "manifest_document_count": 5,
+      "all_document_sizes_and_sha256_match": true
+    },
+    "kdi_reserve_refresh": {
+      "notice_id": "a307326",
+      "checked_at": "2026-12-04T12:36:11.629198+09:00",
+      "artifact_path": "threads-official-raw-review/a307326/notice.pdf",
+      "sha256": "389277485d7954f9a35709c772c3507f5665b7923d9c0791d339d733ddaee1b9",
+      "size_bytes": 123539,
+      "unchanged_vs_prior": true,
+      "official_receipt_production_revalidation": "not_run"
+    },
+    "candidate_selection_diagnosis": {
+      "drafts": 24,
+      "official_source_alternatives": 7,
+      "requested_handoff_ids_absent": [
+        "a307284",
+        "a307471",
+        "a307410",
+        "a307553"
+      ],
+      "raw_capture_source": "scripts/threads_raw_review_artifacts.py",
+      "raw_capture_source_blob": "cafaa2e6605b1bfa5c796b59b3af5cf910c57c29",
+      "finding": "현행 원본 수집기는 고정 공고 ID 및 두 수집 SHA가 일치하는 미승인 후보만 다운로드한다. 요청한 인계 4건은 고정 수집 대상과 최신 31개 검토 후보 모두에 없어서 정규 사전점검으로 원본을 확보하지 못했다. 이는 해당 공고가 마감되었다는 뜻은 아니다.",
+      "proposed_next_step": "기존 우선순위와 검증을 보존하면서 인계 ID를 현재 유효 소스에서 별도 검토 후보로 포함하고 정확한 공식 원문 URL/수집 SHA를 고정하여 읽기 전용 수집에 전달하는 좁은 변경을 테스트. 실제 생산 검증 및 원문 재조회 실패 시 승인 금지.",
+      "code_changed": false
+    },
+    "duplicate_checks": {
+      "queue_staging_submissions_posted_matches": [],
+      "ids": [
+        "a307284",
+        "a307471",
+        "a307410",
+        "a307553",
+        "a307733",
+        "a307326",
+        "a307310"
+      ]
+    },
+    "remaining": "로컬 git ls-remote 및 공식 ALIO urllib GET에서 DNS 오류 재확인. 공식 원본 재검증과 전체 생산 검사 미완료. Astra 호출 없음. 새 원고 생성·카드 제작·큐 승인·게시 없음.",
+    "astra_invoked": false,
+    "approved_for_queue": false,
+    "meta_posted": false
   }
 }
