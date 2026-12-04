@@ -205,5 +205,37 @@ class RawReviewTests(unittest.TestCase):
                 self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("changed GET"), self.now(), **kwargs)["documents"], [])
 
 
+    def test_taebaek_board_requires_visible_exact_notice_and_remains_unapproved(self):
+        nid = "a307410"
+        post, detail, cutoff, docs = m.HANDOFF_PINS[nid]
+        url, title = m.HANDOFF_BOARDS[nid]
+        bundle = {"status": "review_required", "approved_for_queue": False,
+                  "drafts": [{"notice_id": nid, "status": "unreviewed",
+                              "source_post_sha256": post,
+                              "source_detail_sha256": detail}]}
+        args = dict(notice=nid, post_sha=post, detail_sha=detail, deadline=cutoff,
+                    documents=(("correction.html", None, (url,)),),
+                    expected_text_by_file={"correction.html": title})
+        now = datetime(2026, 12, 5, 5, tzinfo=m.KST)
+        for body, valid in [(title, True), ("오류페이지", False),
+                            ("<script>" + title + "</script>", False)]:
+            with self.subTest(valid=valid), tempfile.TemporaryDirectory() as d:
+                html = ("<!doctype html><html><body>" + body + "</body></html>").encode()
+                def fetch(target):
+                    self.assertEqual(target, url)
+                    return html, target, "text/html;charset=utf-8"
+                result = m.capture(bundle, Path(d), fetch, now, **args)
+                self.assertEqual(result["documents"][0]["status"],
+                                 "raw_bytes_captured_for_review" if valid else "unverified")
+                self.assertEqual((Path(d) / "correction.html").exists(), valid)
+                self.assertFalse(result["approved_for_queue"])
+                self.assertFalse(result["meta_posted"])
+                self.assertEqual(result["semantic_review"], "required")
+        bundle["drafts"][0]["source_detail_sha256"] = "0" * 64
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(m.capture(bundle, Path(d), lambda u: self.fail("changed GET"),
+                                       now, **args)["documents"], [])
+
+
 if __name__ == "__main__":
     unittest.main()
