@@ -759,5 +759,86 @@
       "latest post/claim verification before actual publication"
     ],
     "note": "Fresh ALIO collection removes previous 02:19 snapshot age issue for the next four slots, but does not itself approve copy or confirm posting. Cleaneye collection failed_preserved excess_records; not needed for ALIO handoff."
+  },
+  "post_merge_production_card_review_20261204_1945": {
+    "recorded_at": "2026-12-04T19:45:27.840347+09:00",
+    "status": "LOCAL_PRODUCTION_CARD_VERIFIED_NOT_APPROVED",
+    "main_sha": "209ed9a60475c316e74713c05280c34ab426e66c",
+    "state_sha_before": "3e3588afd07f3d59c8a4d963902efa90267d4b16",
+    "renderer_git_blob": "b083d340b9b95bbf9598dcbe77f19925746b2e25",
+    "card_validator_git_blob": "5daab5beb2390d1b557fdabe58f5de52ab052977",
+    "both_local_source_git_hashes_match": true,
+    "raw_artifact_id": 15821260836,
+    "raw_artifact_sha256": "6951369a8f4b811e65e28bd050c92deda493b0a74f1ee56680f21069fe5fef27",
+    "production_card_pixel_verification": "passed",
+    "cards": [
+      {
+        "job": {
+          "id": "a307410",
+          "org": "국립공원공단 태백산국립공원사무소",
+          "title": "국립공원지킴이 (녹색순찰대)",
+          "employment": "기간제",
+          "count": 6,
+          "location": "강원 태백·경북 봉화",
+          "due": "2026-12-07",
+          "deadline_label": "2026-12-07 18:00",
+          "restriction": "소득·자산 및 반복·중복 참여 제한"
+        },
+        "sha256": "3fa6c22ea827accfe36f5a444f3c20d12447a7e382e701917af64898402c4825",
+        "preview_sha256": "7c3af7e427b32943195a1dd8be6ca4d23c4b5bb11ebb445c4db08fa93eb5bfa6",
+        "facts_sha256": "4c8886b7cc91a454be203fd1d2b5e6825efefd5ac5f4023a5b15894784710498",
+        "jpeg_bytes": 156488,
+        "visual_review": "1080 JPEG 및 동일 바이트에서 LANCZOS로 만든 360 PNG 실제 열람, 기간제·6명·12/7 18:00 및 제한 문구 가독성 확인, 잘림 없음",
+        "jpeg_file_id": "file_00000000eed081f5beb0c15d2884b84a",
+        "preview_file_id": "file_00000000bce481fda066de824f8a9cca"
+      },
+      {
+        "job": {
+          "id": "a307284",
+          "org": "한국수력원자력(주)",
+          "title": "전기전자",
+          "employment": "정규직",
+          "count": 24,
+          "location": "전국",
+          "due": "2026-12-08",
+          "deadline_label": "2026-12-08 15:00",
+          "restriction": "관련학과 2학년·학교장 추천 필수"
+        },
+        "sha256": "c435fad1f730ee1b50d96568b4210527623e8b1d8f00f5b271afbe334b3a4673",
+        "preview_sha256": "f943ce4c015d7fa4da290ded4fba7b72c35b585da735157030ccf2fe6596d9fb",
+        "facts_sha256": "e9132ec304e6b3a6a0b4250ed8f6259322f254064ca2afddf0b854b11dba0b1e",
+        "jpeg_bytes": 116934,
+        "visual_review": "1080 JPEG 및 360 PNG 실제 열람, 전기전자 24명(전체40명 아님), 정규직·12/8 15:00·학교장 추천 문구 확인, 잘림 없음",
+        "jpeg_file_id": "file_0000000089d4823081096cdcdf93425d",
+        "preview_file_id": "file_00000000d5f48230a890353f59165eaa"
+      }
+    ],
+    "card_package_sha256": "7c2125040be9f979a99cce9ae69246871b72b17838a92cab17beb68d817d0255",
+    "card_package_file_name": "careerpick-20261204-reviewed-cards.zip",
+    "remote_assets_uploaded": false,
+    "latest_collection_run": 47308797637,
+    "latest_preflight_run": 47293387711,
+    "queue_total": 74,
+    "staging_total": 43,
+    "submissions_total": 29,
+    "claim_count": 87,
+    "queue_future_entries": 0,
+    "matching_handoff_ids_in_queue_staging_submissions": 0,
+    "future_slot_claims": [],
+    "last_verified_post_id": "17913784299569184",
+    "last_verified_media": "TEXT_POST",
+    "live_inventory_at": "2026-12-04T16:58:12.208089+09:00",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "remaining": [
+      "최종 image_job의 사실·원문 바인딩 및 정정 확인",
+      "검토한 이미지 바이트 main 등록 및 공개 GET 일치 확인",
+      "공식 영수증 live GET과 validate_entry/plan/merge/check_queue",
+      "최신 계정/claim 재조회 및 CAS 승인"
+    ],
+    "blocking_error": "git ls-remote: Could not resolve host: github.com. 원격 커넥터로 최신 코드의 두 파일을 읽어 동일 Git blob SHA 확인 후 로컬 생산 카드 검증만 실행 성공. 전체 저장소 생산 검증 미실행.",
+    "note": "04:55 기존 초안 렌더 결과와 JPEG/PNG SHA가 모두 일치하는 동일 카드 재현. 최종 큐 승인/게시가 아니며 이미지 자산을 main에 등록한 것도 아님. 기존 인계 원본 및 모든 큐·원장을 보존."
   }
 }
