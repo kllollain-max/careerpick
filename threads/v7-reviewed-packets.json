@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "packets": [
+    {
+      "notice_id": "a307553",
+      "review_kind": "exact_original_fact_review",
+      "reviewed_by": "editorial_review",
+      "reviewed_at": "2026-12-04T22:44:00+09:00",
+      "source_post_sha256": "db053d13c893f99c8fac725d5de628db23d4f8701e20403c6528d45e36ae1d0f",
+      "source_detail_sha256": "e8074457e62f8de9460d8f7bc44adfda98edb4d02dd79735cdb75d0530de2788",
+      "original_url": "https://www.alio.go.kr/download/download.json?fileNo=3090855",
+      "original_sha256": "7031fc363e38e1194ab32b69de8bfc034db0b558d1f425a84f25f43ceccceafd",
+      "notice_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307553",
+      "correction_url": "https://www.bohun.or.kr/wjcare/na/ntt/selectNttList.do?bbsId=1314&mi=35524",
+      "board_rows": [
+        [
+          "312",
+          "2026년 제2차 업무지원직(세탁) 공개채용"
+        ],
+        [
+          "311",
+          "2026년 정년초과 요양보호직 공개채용 공고"
+        ],
+        [
+          "310",
+          "2026년 제8차 요양보호직 공개채용 공고"
+        ]
+      ],
+      "live_notice_tokens": [
+        "[원주보훈요양원] 2026년 제8차 요양보호직 공개채용",
+        "진행중",
+        "정규직",
+        "요양보호직",
+        "3교대 근무 가능한 자",
+        "최초 임용예정일 이전 자격증 제출 필수"
+      ],
+      "job": {
+        "id": "a307553",
+        "org": "한국보훈복지의료공단",
+        "title": "요양보호직",
+        "count": 8,
+        "employment": "정규직",
+        "location": "원주시",
+        "due": "2026-12-14",
+        "deadline_label": "2026-12-14 10:00"
+      },
+      "unit_excerpt": "요양보호직 8명 ∙ 남자의 경우 병역을 필하였거나 면제된 자",
+      "facts": {
+        "title": "요양보호직 8명",
+        "count": "요양보호직 8명",
+        "employment": "정규직(수습기간 3개월 적용, 근무성적평정 결과에 따라 수습해제)",
+        "location": "근무장소: 원주보훈요양원(강원 원주시 혁신로 249)"
+      },
+      "period": {
+        "start": "2026-11-27",
+        "start_date_only": true,
+        "end": "2026-12-14T10:00:00+09:00",
+        "date_only": false,
+        "official_precision_verified": true,
+        "current_open_verified": true,
+        "evidence": "가. 접수기간 : 2026. 11. 27.(금) ~ 12. 14.(월) 10:00"
+      },
+      "opening": "한국보훈복지의료공단 원주보훈요양원 요양보호직 8명 채용해요.",
+      "body_lines": [
+        "원주시 근무, 정규직(수습 3개월)이며 3교대 근무가 필요해요.",
+        "요양보호사 자격증 또는 합격증 소지자 대상이며 합격증은 최초 임용예정일 전 자격증 제출이 필수예요.",
+        "정년(60세) 초과 불가 등 공통요건을 확인하고 12월 14일 10:00까지 접수하세요."
+      ],
+      "alternate_hooks": [
+        "요양보호사 합격증 소지자도 원주보훈요양원 공고를 확인해 보세요.",
+        "12월 14일 10:00 마감하는 원주보훈요양원 채용이에요."
+      ],
+      "restrictions": [
+        {
+          "text": "3교대 근무가 필요해요.",
+          "excerpt": "요양보호사 자격증 소지자로 3교대 근무 가능한 자",
+          "classification": "required",
+          "logic": "single"
+        },
+        {
+          "text": "요양보호사 자격증 또는 합격증 소지자 대상이며 합격증은 최초 임용예정일 전 자격증 제출이 필수예요.",
+          "excerpt": "요양보호사 합격증 소지자 지원 가능 (최초 임용예정일 이전 자격증 제출 필수)",
+          "classification": "required",
+          "logic": "any_of",
+          "paths": [
+            {
+              "summary": "자격증",
+              "excerpt": "요양보호사 자격증 소지자로 3교대 근무 가능한 자",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3090855"
+            },
+            {
+              "summary": "합격증",
+              "excerpt": "요양보호사 합격증 소지자 지원 가능",
+              "source_ref": "https://www.alio.go.kr/download/download.json?fileNo=3090855"
+            }
+          ]
+        },
+        {
+          "text": "정년(60세) 초과 불가",
+          "excerpt": "정년(60세)을 초과하지 않는 자",
+          "classification": "required",
+          "logic": "single"
+        }
+      ],
+      "useful_point": {
+        "text": "합격증은 최초 임용예정일 전 자격증 제출이 필수예요.",
+        "excerpt": "(최초 임용예정일 이전 자격증 제출 필수)"
+      },
+      "target_reader": "요양보호사 자격증 또는 합격증 보유자",
+      "selection_reason": "공식 원본에서 단일 요양보호직 8명과 합격증 제출 예외 및 정년, 3교대, 정확한 마감을 확인.",
+      "omitted_optional_facts": [
+        "남성 병역, 결격사유, 겸직금지, 전형일정 및 우대 가점은 원문 별도 확인."
+      ]
+    }
+  ]
+}

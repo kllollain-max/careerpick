@@ -83,6 +83,17 @@ jobs:
                   json.dumps(bundle, ensure_ascii=False, indent=2) + chr(10), encoding='utf-8')
               print('Reviewed submissions fetched for full official-source and publisher validation.')
           PY
+      - name: Compile digest-pinned reviewed packets on runner (no approval)
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          THREADS_ACCESS_TOKEN: ''
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          python -m scripts.threads_v7_replenish
       - name: Detect exact independently reviewed employer PDF requirement
         id: exact_original_pdf
         shell: bash
@@ -208,6 +219,7 @@ jobs:
           path: |
             threads-queue-preflight.json
             threads-reviewed-ingest-report.json
+            threads-v7-replenish-report.json
             threads-writer-handoff.json
             threads-unreviewed-drafts.json
             threads-official-evidence.json
