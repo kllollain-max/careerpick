@@ -564,5 +564,69 @@
     "astra_invoked": false,
     "approved_for_queue": false,
     "meta_posted": false
+  },
+  "post_merge_pin_review_20261204_1548": {
+    "recorded_at": "2026-12-04T15:48:18+09:00",
+    "scope": "Read-only source pin precheck after PR186; not a production approval or new official collection receipt.",
+    "main_sha": "e5e805d864895b3d350b6af98761c9649bbdd685",
+    "state_sha_before": "84ed21ca8604ded1015339b00a9e38d719f77e96",
+    "source_listing_blob": "8962832a6c4f139771dc9cd321c67d1d204f2518",
+    "source_detail_blob": "810934009815853e556ba777056e0b056e5e2f07",
+    "operations_blob": "1267639732d178f219fe8d10a269d08d88bcccd7",
+    "snapshot_at": "2026-12-04T02:18:41+09:00",
+    "last_success_at": "2026-12-04T02:19:23+09:00",
+    "source_snapshot_matches": true,
+    "source_pin_check": {
+      "method": "Canonical UTF-8 sorted compact JSON SHA256, excluding decimalDay only for ALIO detail; separate implementation self-tested against SHA256 abc. Not production validator.",
+      "a307284": [
+        "356bd189052743fced39f8447a054c604ecabaf4343f8118e442d1921a69b2ad",
+        "be20dead19a77b4f9b66c1b77bd8d3b1dde58d2dbaef57b31c399df3322f9082"
+      ],
+      "a307410": [
+        "c9a656d5b3303cd1126e5995c39b162432eef420be6c5e18cc858ef64a9f850d",
+        "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e"
+      ],
+      "a307553": [
+        "db053d13c893f99c8fac725d5de628db23d4f8701e20403c6528d45e36ae1d0f",
+        "e8074457e62f8de9460d8f7bc44adfda98edb4d02dd79735cdb75d0530de2788"
+      ],
+      "a307471": [
+        "e0115ca469b32ff591406dcbf126523254627c224b0a1c6872c480e7222f705a",
+        "0b8f78d0c66dad87721b415861f2e766eedfce0f495bfc85881183ed303c9bff"
+      ],
+      "matched": 8,
+      "ongoing_all": true,
+      "unconfirmed_count": 0,
+      "due_has_time_all": false
+    },
+    "policy_hashes_match": 4,
+    "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+    "staging_blob": "328655e9274c7e86221e461bd38db2ed755db27b",
+    "submissions_blob": "a6ed71bd03aa1ad79c350a8313adb4a83feb2e55",
+    "posted_blob": "51bdac3c247144c3328af06c0e03e2050bf7c8ca",
+    "duplicate_candidate_count": 0,
+    "claims_count": 87,
+    "claims_today_tomorrow": 0,
+    "latest_preflight_run": 47260354458,
+    "latest_live_inventory_at": "2026-12-04T12:36:13.423361+09:00",
+    "live_inventory_posts": 0,
+    "live_get_new": false,
+    "next_media_last_verified": "IMAGE",
+    "future_ready": 0,
+    "missing_slots": [
+      "2026-12-04T16:00:00+09:00",
+      "2026-12-04T20:00:00+09:00",
+      "2026-12-05T08:00:00+09:00",
+      "2026-12-05T12:00:00+09:00"
+    ],
+    "new_main_preflight_observed": false,
+    "official_pages_currently_open": 4,
+    "raw_attachment_get": "Web retrieval failed for four pinned attachment URLs; local git DNS resolution failed. No new raw attachment SHA or official receipt.",
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "production_validation": "not_run",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "next_action": "Read first natural preflight at merged main, verify raw artifact and fresh source, then actual production validation and CAS. No manual dispatch or clock changes."
   }
 }
