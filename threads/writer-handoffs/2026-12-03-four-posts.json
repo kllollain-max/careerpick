@@ -628,5 +628,71 @@
     "approved_for_queue": false,
     "meta_posted": false,
     "next_action": "Read first natural preflight at merged main, verify raw artifact and fresh source, then actual production validation and CAS. No manual dispatch or clock changes."
+  },
+  "post_merge_raw_semantic_review_20261204_1752": {
+    "recorded_at": "2026-12-04T17:52:00+09:00",
+    "status": "RAW_ORIGINALS_VERIFIED_PARTIAL_SEMANTIC_REVIEW_NOT_APPROVED",
+    "main_sha": "e5e805d864895b3d350b6af98761c9649bbdd685",
+    "preflight_run": 47293387711,
+    "artifact_id": 15821260836,
+    "artifact_sha256": "6951369a8f4b811e65e28bd050c92deda493b0a74f1ee56680f21069fe5fef27",
+    "archive_size_bytes": 1678232,
+    "document_hash_and_size_matches": 9,
+    "raw_notice_count": 8,
+    "approved_supply_count": 0,
+    "queue_blob": "4bd20e7e8179ba560ba8711eafaf93056f076735",
+    "staging_blob": "328655e9274c7e86221e461bd38db2ed755db27b",
+    "claim_count": 87,
+    "live_inventory_at": "2026-12-04T16:58:12.208089+09:00",
+    "live_posts_last_48h": 0,
+    "next_media": "IMAGE",
+    "approved_for_queue": false,
+    "meta_posted": false,
+    "astra_invoked": false,
+    "independent_model_review": false,
+    "review_mode": "single_official_fact_review_partial",
+    "production_validation": "new entries not run; scheduled preflight approved supply 0; git ls-remote DNS could not resolve github.com",
+    "correction_scope": "잡알리오 4개 상세 진행중, 원주 기관 상세 및 공개 정정/취소 검색; 태백 기관 페이지 직접 접근 실패, 전체 기관 정정 게시판 확인 미완료",
+    "entries": [
+      {
+        "notice_id": "a307410",
+        "raw_sha256": "dd8378b146487fb1ee8f29dc1fbf3d5ffda79d8a5afa495699103494480716a1",
+        "size_bytes": 305240,
+        "raw_checked_at": "2026-12-04T16:58:08.434945+09:00",
+        "extracted_sha256": "ad45d4f5c8c5f0e4cfc5c3d657097f9f8b3e2023a63272044f983e82f26d2bb3",
+        "finding": "PDF 첫 페이지 실제 렌더 및 텍스트 대조: 녹색순찰대 6명, 만18세 이상, 소득·자산/직접일자리 참여 제한, 2027.1.1~12.31 기간제, 12.7 18시 도착분. 정부 정책브리핑 나라일터 제공 상세에 태백·봉화 명시. 기존 수정 초안 유지. 12/4 20시 IMAGE 우선 검토 제안, 생산 카드 및 최종 검증 미완료."
+      },
+      {
+        "notice_id": "a307284",
+        "raw_sha256": "0d8fa94510e1baf1692463a8463048bf16d0d3dda4c08be68bf78cb2c74538ea",
+        "size_bytes": 569974,
+        "raw_checked_at": "2026-12-04T16:58:06.064468+09:00",
+        "extracted_sha256": "70ffa26b4cbb384b6e2074a3cab3100a875b859bd8c49cc057da4ce0d1c57bf1",
+        "finding": "PDF 첫 페이지 실제 렌더와 텍스트 대조: 기계16·전기전자24·합계40, 수습3개월, 전국 사업소, 관련학과2학년 및 학교장 추천과 성적/입상 조건, 12.8 15시 온라인 마감. 기존 단일 전기전자24명 수정안 유지."
+      },
+      {
+        "notice_id": "a307553",
+        "raw_sha256": "7031fc363e38e1194ab32b69de8bfc034db0b558d1f425a84f25f43ceccceafd",
+        "size_bytes": 275208,
+        "raw_checked_at": "2026-12-04T16:58:10.880629+09:00",
+        "extracted_sha256": "65b709a1dc4bb6741f42a14062b5898797b6a9d7bfb088cff14270092aeadd48",
+        "finding": "PDF 첫 페이지 실제 렌더와 텍스트 대조: 정규직8명 수습3개월, 합격증 인정/최초 임용예정일 전 자격증 제출, 3교대, 원주, 12.14 10시 도착, 5명 즉시·3명 순차 임용. 기존 수정안 유지."
+      },
+      {
+        "notice_id": "a307471",
+        "raw_sha256": "95ee3e1d5c7d7156043b40ec650efc763f0d237b5f16595c7f721a75b4c10686",
+        "size_bytes": 77824,
+        "raw_checked_at": "2026-12-04T16:58:12.150870+09:00",
+        "extracted_sha256": "9f18ce926d574ffe56e123aae1b75bf5dab083f76d673083ab9e35b978241206",
+        "finding": "HWP OLE BodyText Section0 압축 해제 및 PARA_TEXT 레코드 직접 추출: 양양 2명, 2026.12.21~2027.4.30, 1종 대형면허 취득 후 운전경력 1년 이상, 채용일 근무 가능, 12월7일 18:00 정확한 마감(전형일정 및 지원서접수 두 곳 일치), 이메일·우편·방문 접수. 제출 후 전화로 접수 확인 권고.",
+        "proposed_copy_revision": "한국도로공사 양양지사 제설 기간제 운전원 2명, 대형면허 취득 전 경력도 인정될까요?\n1종 대형면허 취득 후 운전경력 1년 이상이 필요해요. 12월 21일 예정 채용일부터 근무 가능해야 해요.\n강원 양양 근무, 12월 7일 18:00까지 이메일·우편·방문 접수예요. 제출 후 전화로 접수 여부를 확인하세요.\n자세한 사항은 프로필링크 확인"
+      }
+    ],
+    "remaining": [
+      "최종 정정 확인 및 실제 생산 validator/receipt/plan/merge",
+      "다음 이미지 회차 생산 카드 사실 바인딩/시각 검수",
+      "12/5 슬롯 기존 수집 신선도 초과: 실제 최신 operations 영수증 필요"
+    ],
+    "note": "공식 첨부의 신규 실제 원본 확보 및 부분 사실검수 증거만 추가. 이전 초안·JPEG·원장·큐 그대로 보존. 승인 및 게시 영수증 아님."
   }
 }
