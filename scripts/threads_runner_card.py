@@ -156,7 +156,15 @@ def hydrate_runner_card(job, review, root, token=None, read_state=None):
     _state_access(token)
     if read_state is None:
         from scripts.threads_queue_bridge import read as read_state
-    bundle, _ = read_state(state_path, token)
+    # A missing/unreachable individual card must refuse that candidate, not
+    # abort the entire ingest/forecast/CAS plan. Existing callers isolate
+    # ValueError; no bytes are restored and no approval is inferred here.
+    try:
+        bundle, _ = read_state(state_path, token)
+    except urllib.error.HTTPError as exc:
+        raise ValueError(f"RUNNER_CARD_BUNDLE_HTTP_{exc.code}") from exc
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+        raise ValueError("RUNNER_CARD_BUNDLE_UNAVAILABLE") from exc
     require(isinstance(bundle, dict) and bundle.get("schema_version") == 1
             and bundle.get("method") == METHOD and bundle.get("image_job") == job
             and bundle.get("facts_sha256") == proof["facts_sha256"]

@@ -78,6 +78,29 @@ class RunnerCardTests(unittest.TestCase):
             hydrate_runner_card(self.job, review, self.root, "token", self.read)
         self.assertEqual(image.read_bytes(), b"do not overwrite")
 
+    def test_missing_or_unreachable_bundle_refuses_only_that_card(self):
+        proof, review = self.prepare()
+        for key in ("asset_path", "preview_asset_path"):
+            (self.root / proof[key]).unlink()
+        errors = [
+            (urllib.error.HTTPError("card", 404, "missing", {}, None),
+             "RUNNER_CARD_BUNDLE_HTTP_404"),
+            (urllib.error.URLError("unreachable"), "RUNNER_CARD_BUNDLE_UNAVAILABLE"),
+            (TimeoutError("timeout"), "RUNNER_CARD_BUNDLE_UNAVAILABLE"),
+        ]
+        for error, reason in errors:
+            with self.subTest(reason=reason):
+                def unavailable(path, token):
+                    raise error
+                with self.assertRaisesRegex(ValueError, reason):
+                    hydrate_runner_card(self.job, review, self.root, "token", unavailable)
+                self.assertFalse((self.root / proof["asset_path"]).exists())
+                self.assertFalse((self.root / proof["preview_asset_path"]).exists())
+        # A later successful exact read remains eligible for full validation.
+        self.assertTrue(hydrate_runner_card(self.job, review, self.root, "token", self.read))
+        self.assertEqual(verify_reviewed_card(self.job, review, self.root, self.now())["sha256"],
+                         proof["sha256"])
+
     def test_forged_layout_and_wrong_job_are_rejected(self):
         proof, review = self.prepare()
         changed = copy.deepcopy(review)
