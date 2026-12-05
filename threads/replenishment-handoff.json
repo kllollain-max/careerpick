@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-06T03:59:31.291718+09:00",
-  "run_id": "47556779517",
-  "source_commit": "a379d5a2df0707d2cbbcff31ed2877166a2be2fa",
+  "captured_at": "2026-12-06T08:20:10.919609+09:00",
+  "run_id": "47581709403",
+  "source_commit": "2e85993c83b3d0f4b3e6bc2b107dddd5b22f72fc",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-12-06T03:58:18.906483+09:00",
+    "time": "2026-12-06T08:18:59.383778+09:00",
     "future_slots": [
-      "2026-12-06T08:00:00+09:00",
       "2026-12-06T12:00:00+09:00",
       "2026-12-06T16:00:00+09:00",
       "2026-12-06T20:00:00+09:00",
       "2026-12-07T08:00:00+09:00",
       "2026-12-07T12:00:00+09:00",
       "2026-12-07T16:00:00+09:00",
-      "2026-12-07T20:00:00+09:00"
+      "2026-12-07T20:00:00+09:00",
+      "2026-12-08T08:00:00+09:00"
     ],
     "next_media": "IMAGE",
     "promoted": [],
@@ -207,16 +207,16 @@
     "queue_sha": "3a4e18a7d390d803ccc500bfd75cefd852190bd9",
     "staged_sha": "49484ac62a4e303ec99dcc77309c8217718e4ec1",
     "promoted_count": 0,
-    "approved_supply_count": 1,
+    "approved_supply_count": 0,
     "inventory_target": 8,
-    "inventory_shortfall": 7,
+    "inventory_shortfall": 8,
     "replenishment_required": true,
     "invalid_ready_entries": [],
-    "pending_active_slots": [],
-    "media_forecast_conditional_on_active_slot": false,
-    "approved_future_slots": [
+    "pending_active_slots": [
       "2026-12-06T08:00:00+09:00"
     ],
+    "media_forecast_conditional_on_active_slot": true,
+    "approved_future_slots": [],
     "missing_slots": [
       "2026-12-06T12:00:00+09:00",
       "2026-12-06T16:00:00+09:00",
@@ -224,9 +224,10 @@
       "2026-12-07T08:00:00+09:00",
       "2026-12-07T12:00:00+09:00",
       "2026-12-07T16:00:00+09:00",
-      "2026-12-07T20:00:00+09:00"
+      "2026-12-07T20:00:00+09:00",
+      "2026-12-08T08:00:00+09:00"
     ],
-    "next_slot_missing": false,
+    "next_slot_missing": true,
     "source_candidate_count": 32,
     "writer_handoff": {
       "status": "review_required",
@@ -237,7 +238,8 @@
         "2026-12-07T08:00:00+09:00",
         "2026-12-07T12:00:00+09:00",
         "2026-12-07T16:00:00+09:00",
-        "2026-12-07T20:00:00+09:00"
+        "2026-12-07T20:00:00+09:00",
+        "2026-12-08T08:00:00+09:00"
       ],
       "candidate_notice_ids": [
         "a307853",
@@ -308,7 +310,7 @@
           "review_status": "official_review_required",
           "application_evidence": "서류접수 기간 : 2026. 12. 04.(금) ~ 2026. 12. 21.(월) 13시까지",
           "application_source_ref": "alio-detail.json#307853/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307577",
@@ -344,7 +346,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
           "application_source_ref": "alio-detail.json#307577/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307580",
@@ -380,7 +382,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
           "application_source_ref": "alio-detail.json#307580/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307361",
@@ -416,7 +418,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026. 11.24. ~ 2026. 12.9. 16:00(접수마감일 16:00 접수에 한함)",
           "application_source_ref": "alio-detail.json#307361/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307508",
@@ -452,7 +454,7 @@
           "review_status": "official_review_required",
           "application_evidence": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
           "application_source_ref": "alio-detail.json#307508/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307828",
@@ -488,7 +490,7 @@
           "review_status": "official_review_required",
           "application_evidence": "입사지원서 접수: 2026. 12. 4.(금) ~ 2026. 12. 8.(화) 18:00",
           "application_source_ref": "alio-detail.json#307828/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307101",
@@ -524,7 +526,7 @@
           "review_status": "official_review_required",
           "application_evidence": "지원서접수기간 : 2026. 11. 30. 16:00 ~2026. 12. 15. 11:00",
           "application_source_ref": "alio-detail.json#307101/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307519",
@@ -560,7 +562,7 @@
           "review_status": "official_review_required",
           "application_evidence": "지원서접수기간 : 2026.11.30(월) 15:00 ~2026.12.15(화) 12:00",
           "application_source_ref": "alio-detail.json#307519/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307703",
@@ -596,7 +598,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026.12.2.(수)~2026.12.16.(수) 예정",
           "application_source_ref": "alio-detail.json#307703/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307707",
@@ -632,7 +634,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026.12.2.(수)~2026.12.16.(수) 예정",
           "application_source_ref": "alio-detail.json#307707/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307613",
@@ -668,7 +670,7 @@
           "review_status": "official_review_required",
           "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
           "application_source_ref": "alio-detail.json#307613/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307615",
@@ -704,7 +706,7 @@
           "review_status": "official_review_required",
           "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
           "application_source_ref": "alio-detail.json#307615/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307617",
@@ -740,7 +742,7 @@
           "review_status": "official_review_required",
           "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
           "application_source_ref": "alio-detail.json#307617/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307326",
@@ -776,7 +778,7 @@
           "review_status": "official_review_required",
           "application_evidence": "원서접수: 2026.11.23.(월) ~ 2026.12.08.(화)",
           "application_source_ref": "alio-detail.json#307326/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307338",
@@ -812,7 +814,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026. 11. 23.(월) ~ 2026. 12. 9.(수) / 장애인 고용공단 경북지사, 054-450-3012, yy2829@kead.or.kr",
           "application_source_ref": "alio-detail.json#307338/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307593",
@@ -848,7 +850,7 @@
           "review_status": "official_review_required",
           "application_evidence": "지원서 접수: 2026.11.30.(월) ~ 2026.12.10.(목) 10:00까지",
           "application_source_ref": "alio-detail.json#307593/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307848",
@@ -884,7 +886,7 @@
           "review_status": "official_review_required",
           "application_evidence": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
           "application_source_ref": "alio-detail.json#307848/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307849",
@@ -920,7 +922,7 @@
           "review_status": "official_review_required",
           "application_evidence": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
           "application_source_ref": "alio-detail.json#307849/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307614",
@@ -956,7 +958,7 @@
           "review_status": "official_review_required",
           "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
           "application_source_ref": "alio-detail.json#307614/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307575",
@@ -992,7 +994,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
           "application_source_ref": "alio-detail.json#307575/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307576",
@@ -1028,7 +1030,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
           "application_source_ref": "alio-detail.json#307576/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307578",
@@ -1064,7 +1066,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
           "application_source_ref": "alio-detail.json#307578/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307679",
@@ -1100,7 +1102,7 @@
           "review_status": "official_review_required",
           "application_evidence": "원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00",
           "application_source_ref": "alio-detail.json#307679/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307681",
@@ -1136,7 +1138,7 @@
           "review_status": "official_review_required",
           "application_evidence": "원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00",
           "application_source_ref": "alio-detail.json#307681/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307310",
@@ -1172,7 +1174,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
           "application_source_ref": "alio-detail.json#307310/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307311",
@@ -1208,7 +1210,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
           "application_source_ref": "alio-detail.json#307311/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307312",
@@ -1244,7 +1246,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
           "application_source_ref": "alio-detail.json#307312/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307313",
@@ -1280,7 +1282,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
           "application_source_ref": "alio-detail.json#307313/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307718",
@@ -1316,7 +1318,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026. 12. 2.(수) ~ 2026. 12. 10.(목) 17:00까지",
           "application_source_ref": "alio-detail.json#307718/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307725",
@@ -1352,7 +1354,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026. 12. 2.(수) ~ 2026. 12. 9.(수) 12:00",
           "application_source_ref": "alio-detail.json#307725/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307727",
@@ -1388,7 +1390,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간: 2026. 12. 2.(수) ~ 2026. 12. 9.(수) 12:00",
           "application_source_ref": "alio-detail.json#307727/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         },
         {
           "notice_id": "a307738",
@@ -1424,7 +1426,7 @@
           "review_status": "official_review_required",
           "application_evidence": "접수기간 : 2026. 12. 2.(수) ~ 2026. 12. 16.(수) 10:00",
           "application_source_ref": "alio-detail.json#307738/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+          "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
         }
       ],
       "official_source_alternatives": [
@@ -1642,7 +1644,8 @@
       "2026-12-07T08:00:00+09:00",
       "2026-12-07T12:00:00+09:00",
       "2026-12-07T16:00:00+09:00",
-      "2026-12-07T20:00:00+09:00"
+      "2026-12-07T20:00:00+09:00",
+      "2026-12-08T08:00:00+09:00"
     ],
     "candidate_notice_ids": [
       "a307853",
@@ -1713,7 +1716,7 @@
         "review_status": "official_review_required",
         "application_evidence": "서류접수 기간 : 2026. 12. 04.(금) ~ 2026. 12. 21.(월) 13시까지",
         "application_source_ref": "alio-detail.json#307853/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307577",
@@ -1749,7 +1752,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307577/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307580",
@@ -1785,7 +1788,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307580/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307361",
@@ -1821,7 +1824,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026. 11.24. ~ 2026. 12.9. 16:00(접수마감일 16:00 접수에 한함)",
         "application_source_ref": "alio-detail.json#307361/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307508",
@@ -1857,7 +1860,7 @@
         "review_status": "official_review_required",
         "application_evidence": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
         "application_source_ref": "alio-detail.json#307508/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307828",
@@ -1893,7 +1896,7 @@
         "review_status": "official_review_required",
         "application_evidence": "입사지원서 접수: 2026. 12. 4.(금) ~ 2026. 12. 8.(화) 18:00",
         "application_source_ref": "alio-detail.json#307828/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307101",
@@ -1929,7 +1932,7 @@
         "review_status": "official_review_required",
         "application_evidence": "지원서접수기간 : 2026. 11. 30. 16:00 ~2026. 12. 15. 11:00",
         "application_source_ref": "alio-detail.json#307101/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307519",
@@ -1965,7 +1968,7 @@
         "review_status": "official_review_required",
         "application_evidence": "지원서접수기간 : 2026.11.30(월) 15:00 ~2026.12.15(화) 12:00",
         "application_source_ref": "alio-detail.json#307519/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307703",
@@ -2001,7 +2004,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026.12.2.(수)~2026.12.16.(수) 예정",
         "application_source_ref": "alio-detail.json#307703/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307707",
@@ -2037,7 +2040,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026.12.2.(수)~2026.12.16.(수) 예정",
         "application_source_ref": "alio-detail.json#307707/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307613",
@@ -2073,7 +2076,7 @@
         "review_status": "official_review_required",
         "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307613/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307615",
@@ -2109,7 +2112,7 @@
         "review_status": "official_review_required",
         "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307615/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307617",
@@ -2145,7 +2148,7 @@
         "review_status": "official_review_required",
         "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307617/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307326",
@@ -2181,7 +2184,7 @@
         "review_status": "official_review_required",
         "application_evidence": "원서접수: 2026.11.23.(월) ~ 2026.12.08.(화)",
         "application_source_ref": "alio-detail.json#307326/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307338",
@@ -2217,7 +2220,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026. 11. 23.(월) ~ 2026. 12. 9.(수) / 장애인 고용공단 경북지사, 054-450-3012, yy2829@kead.or.kr",
         "application_source_ref": "alio-detail.json#307338/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307593",
@@ -2253,7 +2256,7 @@
         "review_status": "official_review_required",
         "application_evidence": "지원서 접수: 2026.11.30.(월) ~ 2026.12.10.(목) 10:00까지",
         "application_source_ref": "alio-detail.json#307593/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307848",
@@ -2289,7 +2292,7 @@
         "review_status": "official_review_required",
         "application_evidence": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
         "application_source_ref": "alio-detail.json#307848/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307849",
@@ -2325,7 +2328,7 @@
         "review_status": "official_review_required",
         "application_evidence": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
         "application_source_ref": "alio-detail.json#307849/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307614",
@@ -2361,7 +2364,7 @@
         "review_status": "official_review_required",
         "application_evidence": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307614/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307575",
@@ -2397,7 +2400,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307575/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307576",
@@ -2433,7 +2436,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307576/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307578",
@@ -2469,7 +2472,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307578/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307679",
@@ -2505,7 +2508,7 @@
         "review_status": "official_review_required",
         "application_evidence": "원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00",
         "application_source_ref": "alio-detail.json#307679/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307681",
@@ -2541,7 +2544,7 @@
         "review_status": "official_review_required",
         "application_evidence": "원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00",
         "application_source_ref": "alio-detail.json#307681/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307310",
@@ -2577,7 +2580,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
         "application_source_ref": "alio-detail.json#307310/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307311",
@@ -2613,7 +2616,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
         "application_source_ref": "alio-detail.json#307311/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307312",
@@ -2649,7 +2652,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
         "application_source_ref": "alio-detail.json#307312/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307313",
@@ -2685,7 +2688,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
         "application_source_ref": "alio-detail.json#307313/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307718",
@@ -2721,7 +2724,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026. 12. 2.(수) ~ 2026. 12. 10.(목) 17:00까지",
         "application_source_ref": "alio-detail.json#307718/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307725",
@@ -2757,7 +2760,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026. 12. 2.(수) ~ 2026. 12. 9.(수) 12:00",
         "application_source_ref": "alio-detail.json#307725/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307727",
@@ -2793,7 +2796,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간: 2026. 12. 2.(수) ~ 2026. 12. 9.(수) 12:00",
         "application_source_ref": "alio-detail.json#307727/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       },
       {
         "notice_id": "a307738",
@@ -2829,7 +2832,7 @@
         "review_status": "official_review_required",
         "application_evidence": "접수기간 : 2026. 12. 2.(수) ~ 2026. 12. 16.(수) 10:00",
         "application_source_ref": "alio-detail.json#307738/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00"
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00"
       }
     ],
     "official_source_alternatives": [
@@ -2881,7 +2884,7 @@
         "source_detail_sha256": "a4b9e01da4c8821b3279a4ce6b6806739e77f8db333c1b6c5fb277724af8c658",
         "application_evidence_for_review": "서류접수 기간 : 2026. 12. 04.(금) ~ 2026. 12. 21.(월) 13시까지",
         "application_source_ref": "alio-detail.json#307853/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -2924,7 +2927,7 @@
         "source_detail_sha256": "755bbd9537547fa3bb9a7565a11fdf732b313ef8b6aaed9c9af27c1ba7a63363",
         "application_evidence_for_review": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307577/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -2967,7 +2970,7 @@
         "source_detail_sha256": "b0215cfbb67321265ba4c86400c88011218c072fa48f279382eae2f561cb208f",
         "application_evidence_for_review": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307580/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3010,7 +3013,7 @@
         "source_detail_sha256": "959c10afd2062bafb102d1de9cf8294bc8b6bdf18b2873b30315e4f822fb6f26",
         "application_evidence_for_review": "접수기간: 2026. 11.24. ~ 2026. 12.9. 16:00(접수마감일 16:00 접수에 한함)",
         "application_source_ref": "alio-detail.json#307361/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3053,7 +3056,7 @@
         "source_detail_sha256": "f8a76b4e997619e97ba9cc6fcd29832e1ecdc88c265bfa4a3acab35f1db616bf",
         "application_evidence_for_review": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
         "application_source_ref": "alio-detail.json#307508/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3096,7 +3099,7 @@
         "source_detail_sha256": "8176ff23402aab91121b7ca2b8e54162d48c4b34c666f63cc0da523983b79c44",
         "application_evidence_for_review": "입사지원서 접수: 2026. 12. 4.(금) ~ 2026. 12. 8.(화) 18:00",
         "application_source_ref": "alio-detail.json#307828/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3139,7 +3142,7 @@
         "source_detail_sha256": "b2e61e4caa7a31d6a28249a3cd842b87cc6e5e2b6a8d5c3f83f14deac4290688",
         "application_evidence_for_review": "지원서접수기간 : 2026. 11. 30. 16:00 ~2026. 12. 15. 11:00",
         "application_source_ref": "alio-detail.json#307101/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3182,7 +3185,7 @@
         "source_detail_sha256": "63351b0c20b9a85cb02481cf7603ef8edff609710bdaf28d83cbaf1bd49e4f79",
         "application_evidence_for_review": "지원서접수기간 : 2026.11.30(월) 15:00 ~2026.12.15(화) 12:00",
         "application_source_ref": "alio-detail.json#307519/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3225,7 +3228,7 @@
         "source_detail_sha256": "643cbb2790ecfb889b2d1a18a1e8da7e74fad6d810cdc56305bf5cdb92f9c68d",
         "application_evidence_for_review": "접수기간 : 2026.12.2.(수)~2026.12.16.(수) 예정",
         "application_source_ref": "alio-detail.json#307703/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3268,7 +3271,7 @@
         "source_detail_sha256": "45bead3d9f8655e4057b0230930b033f5fdcb4a8b8d019b4ea388de67346c07b",
         "application_evidence_for_review": "접수기간 : 2026.12.2.(수)~2026.12.16.(수) 예정",
         "application_source_ref": "alio-detail.json#307707/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3311,7 +3314,7 @@
         "source_detail_sha256": "554f3b856267836ccc8308aa298fe3cb5039f35c348208dd60d01ff79792cdaa",
         "application_evidence_for_review": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307613/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3354,7 +3357,7 @@
         "source_detail_sha256": "79750490d98bf4ba296639fda64d6128432a400ec4455da77bee2ba2db11dd54",
         "application_evidence_for_review": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307615/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3397,7 +3400,7 @@
         "source_detail_sha256": "e93dccb76d8eadd244c7da0b1ee97bb10bed834ddd90c349d616a4cf49e4e522",
         "application_evidence_for_review": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307617/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3440,7 +3443,7 @@
         "source_detail_sha256": "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867",
         "application_evidence_for_review": "원서접수: 2026.11.23.(월) ~ 2026.12.08.(화)",
         "application_source_ref": "alio-detail.json#307326/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3483,7 +3486,7 @@
         "source_detail_sha256": "cd1b1948ded195a6e95eaaa53e8d7a312517f0a7f8472368093cfd59ba2ac31f",
         "application_evidence_for_review": "접수기간 : 2026. 11. 23.(월) ~ 2026. 12. 9.(수) / 장애인 고용공단 경북지사, 054-450-3012, yy2829@kead.or.kr",
         "application_source_ref": "alio-detail.json#307338/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3526,7 +3529,7 @@
         "source_detail_sha256": "97d68e8e9d0a279fe2e56e3f1ecf9a0e468904f164f3faca0aedf3e9742b2227",
         "application_evidence_for_review": "지원서 접수: 2026.11.30.(월) ~ 2026.12.10.(목) 10:00까지",
         "application_source_ref": "alio-detail.json#307593/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3569,7 +3572,7 @@
         "source_detail_sha256": "5fee790b8193607683df1df5e311f4064e0b5f5f15f1f72cbb7236d50a576dc4",
         "application_evidence_for_review": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
         "application_source_ref": "alio-detail.json#307848/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3612,7 +3615,7 @@
         "source_detail_sha256": "4bcd55e8789138d25e99f69b068c7bca9d243b0b3e83422d575fa0755abed9d7",
         "application_evidence_for_review": "지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지",
         "application_source_ref": "alio-detail.json#307849/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3655,7 +3658,7 @@
         "source_detail_sha256": "82626377716f865469c9b1d956e7cf20e830312847f23e1e233fadbaf472e2f8",
         "application_evidence_for_review": "서류접수: 2026.11.30. ~ 2026.12.15. 18시",
         "application_source_ref": "alio-detail.json#307614/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3698,7 +3701,7 @@
         "source_detail_sha256": "7a5a41440bae6e6c7aa1346f55310ec5b771d387eab8ca5230953e15c09bc28f",
         "application_evidence_for_review": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307575/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3741,7 +3744,7 @@
         "source_detail_sha256": "26bac9dc7654ee4ea5b0b31d95f718692f4f64f9e3c65f8a898c9fe731f6b4d0",
         "application_evidence_for_review": "접수기간: 2026.11.30.~2026.12.16.",
         "application_source_ref": "alio-detail.json#307576/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-05T05:52:23+09:00",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
         "recruiting_unit_for_review": {
           "title": null,
           "count": null,
@@ -3774,33 +3777,138 @@
         "requires_official_source_review": true,
         "approved_for_queue": false,
         "meta_posted": false
-      }
-    ],
-    "official_source_alternatives": [
+      },
       {
         "notice_id": "a307578",
-        "status": "unreviewed",
+        "suggested_slot": "2026-12-08T08:00:00+09:00",
+        "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 서울적십자병원 휴직대체 간호사(보험심사실) 신규채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307578",
         "source_post_sha256": "1764ea601bb47dd0354726fd60f486c9dff8698d00b8c3e50cbfde636de7f56b",
         "source_detail_sha256": "dca4d628254086576808a91059f3470972c4d7c7f3cef5454e747801222dc276",
-        "suggested_slot": null
+        "application_evidence_for_review": "접수기간: 2026.11.30.~2026.12.16.",
+        "application_source_ref": "alio-detail.json#307578/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
+        "recruiting_unit_for_review": {
+          "title": null,
+          "count": null,
+          "scope": "unit_count_unconfirmed",
+          "verification_status": "not_verified"
+        },
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "○ 간호사 면허증 제출한 자\r\n ○ 보험심사관리사 1급 자격증 제출한 자\r\n ○ 최소학력(간호학) 졸업증명서 및 성적증명서 제출한 자\r\n ○ 임상(병동) 경력 3년 이상 경력증명서 제출한 자",
+          "hireTypeNmLst": "비정규직",
+          "prefCn": "○ 우대사항\r\n- 국가유공자 등 예우 및 지원에 관한 법률 제29조 및 독립유공자예우에 관한 법률 제16조에 해당하는 자\r\n- 5.18민주유공자예우 및 단체설립에 관한 법률 제20조 및 특수임무유공자 예우 및 단체설립에 관한 법률 제 19조의\r\n규정에 의한 취업지원대상자\r\n- 보훈보상대상자 지원에 관한 법률 제33조 및 고엽제후유의증 등 환자지원 및 단체설립에관한 법률 제7조에 해당하는 자\r\n- 장애인고용촉진 및 직업재활법 제2조 제1호 규정에 의한 장애인\r\n- 북한이탈주민 보호 및 정착지원에 관한 법률에 따른 북한이탈주민",
+          "recrutNope": "1",
+          "recrutSe": "R2030",
+          "scrnprcdrMthdExpln": "○ 접수기간: 2026.11.30.~2026.12.16.\r\n○ 서류심사 합격자 발표: 2026.12.21.\r\n○ 면접전형: 2026.12.23.\r\n○ 최종합격자 발표: 2026.12.30.\r\n※ 각종 제출 서류에 ‘사진, 생년월일, 성별, 학교명’이 들어가는 부분은 삭제 후 제출\r\n※ 전형별 발표방법: 우리병원 홈페이지 (https://www.rch.or.kr/web/rchseoul/bbs/employment) 공고\r\n※ 서류심사: 모집인원의 7배수 이내 합격\r\n※ 면접전형: 면접위원이 채점한 평점의 평균이 15점 이상인 자 중 고득점자 순위(25점 만점)",
+          "workRgnNmLst": "서울"
+        },
+        "required_review": {
+          "official_notice_and_attachments": "not_verified",
+          "recruiting_unit_and_headcount": "not_verified",
+          "employment_type": "not_verified",
+          "eligibility_and_restrictions": "not_verified",
+          "application_window": "not_verified",
+          "profile_target": "not_verified",
+          "v5_copy_and_image": "not_verified",
+          "publisher_validate_entry": "not_run"
+        },
+        "status": "unreviewed",
+        "requires_official_source_review": true,
+        "approved_for_queue": false,
+        "meta_posted": false
       },
       {
         "notice_id": "a307679",
-        "status": "unreviewed",
+        "suggested_slot": "2026-12-08T08:00:00+09:00",
+        "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 대전세종충남혈액원 비정규직 육아휴직 대체 임상병리사 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-17 09:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307679",
         "source_post_sha256": "b91a0d7955d490bb670ab622e606392e4ce206b81eea2e0024b82389e963a479",
         "source_detail_sha256": "7ca69a645efc59c6121d62330edeaff47768d9728866d389104c43e6ac873928",
-        "suggested_slot": null
+        "application_evidence_for_review": "원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00",
+        "application_source_ref": "alio-detail.json#307679/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
+        "recruiting_unit_for_review": {
+          "title": null,
+          "count": null,
+          "scope": "unit_count_unconfirmed",
+          "verification_status": "not_verified"
+        },
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "○ 임상병리사 면허소지자(임상병리사 면허증명서(채용공고일 이후 발급분)) 제출 가능자\r\n○ 임용예정일부터 근무 가능한 자\r\n○ 병역법 제76조에 따른 병역 의무 불이행자에 해당하지 않는 자\r\n○ 「대한적십자사운영규정」 제20조(결격사유)에 해당되지 않는 자",
+          "hireTypeNmLst": "비정규직",
+          "prefCn": "○ 취업지원대상자: 전형별 우대\r\n※ 응시자 수가 채용인원과 같거나 그보다 적을 경우에 한함\r\n· 국가유공자 등 예우 및 지원에 관한 법률 제31조제1항제1호 및 독립유공자예우에 관한 법률 제16조제3항제1호, 5·18 민주유공자예우 및 단체설립에 관한 법률 제22조제1항제1호 및 특수임무유공자 예우 및 단체설립에 관한 법률 제24조제1항제1호, 보훈보상대상자 지원에 관한 법률 제35조제1항제1호 및 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 제7조의9제2항제1호의 규정에 의거 취업지원대상자 증명서를 제출한 자\r\n· 국가유공자 등 예우 및 지원에관한 법률 제3조제1항제2호 및 독립유공자예우에 관한 법률 제16조제3항제2호, 5·18 민주유공자예우 및 단체설립에 관한 법률 제22호제1항제2호 및 특수임무유공자 예우 및 단체설립에 관한 법률 제24조제1항제2호, 보훈보상대상자 지원에 관한 법률 제35조제1항제2호 및 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 제7조의9제2항제2호의 규정에 의거 취업지원대상자 증명서를 제출한 자\r\n\r\n○ 장애인: 전형별 만점의 10%를 응시자의 점수에 가산\r\n· 장애인고용촉진 및 직업재활법 제2조1호 규정에 의한 장애인\r\n\r\n○ 북한이탈주민: 전형별 만점의 5%를 응시자의 점수에 가산\r\n· 북한이탈주민의 보호 및 정착지원에 관한 법률에 따른 북한이탈주민\r\n\r\n○ 자기개발사항 해당자(세부 가점 공고문 참조)\r\n· 어학, 정보, 적십자사업, 업무경력, 사회봉사활동, 표창",
+          "recrutNope": "1",
+          "recrutSe": "R2010",
+          "scrnprcdrMthdExpln": "<전형절차>\r\n1. 1차 서류 전형(7배수/서류심사 고득점자순)\r\n2. 2차 면접 전형(1배수/면접심사 고득점자순)\r\n\r\n<응시방법>\r\n1. 접수기간: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00(마감시간 준수)\r\n2. 접수방법: 온라인접수(https://www.redcross.or.kr/redrecruit / 방문접수 불가)\r\n※ 응시원서, 자기소개서, 개인정보 수집 및 이용 동의서 등 빠짐없이 작성 및 제출\r\n\r\n<전형일정>\r\n1. 원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00\r\n2. 서류심사 합격자 발표: 2026. 12. 18.(금) / 혈액관리본부 홈페이지 공고\r\n3. 면접심사: 2026. 12. 22.(화) / 장소: 대전세종충남혈액원\r\n4. 최종합격자 발표: 2026. 12. 28.(월) /  혈액관리본부 홈페이지 공고\r\n5. 임용예정일: 2027. 01. 01.(금)",
+          "workRgnNmLst": "대전"
+        },
+        "required_review": {
+          "official_notice_and_attachments": "not_verified",
+          "recruiting_unit_and_headcount": "not_verified",
+          "employment_type": "not_verified",
+          "eligibility_and_restrictions": "not_verified",
+          "application_window": "not_verified",
+          "profile_target": "not_verified",
+          "v5_copy_and_image": "not_verified",
+          "publisher_validate_entry": "not_run"
+        },
+        "status": "unreviewed",
+        "requires_official_source_review": true,
+        "approved_for_queue": false,
+        "meta_posted": false
       },
       {
         "notice_id": "a307681",
-        "status": "unreviewed",
+        "suggested_slot": "2026-12-08T08:00:00+09:00",
+        "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 대전세종충남혈액원 비정규직 초단시간 간호사 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-17 09:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307681",
         "source_post_sha256": "0e9e7f7ead4cd4bbbb57c38bc937af61301101d9a783e1a388c0aeeefecec493",
         "source_detail_sha256": "08ecb6cbcb6b4e5e28e4dc872b0e47f612ba3df5e4aab76dd23f12d197dd0c22",
-        "suggested_slot": null
-      },
+        "application_evidence_for_review": "원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00",
+        "application_source_ref": "alio-detail.json#307681/scrnprcdrMthdExpln",
+        "source_snapshot_checked_at": "2026-12-06T05:31:17+09:00",
+        "recruiting_unit_for_review": {
+          "title": null,
+          "count": null,
+          "scope": "unit_count_unconfirmed",
+          "verification_status": "not_verified"
+        },
+        "selection_review_reasons": [
+          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
+        ],
+        "official_detail_fields_for_review": {
+          "aplyQlfcCn": "○ 간호사 면허소지자(간호사 면허증명서(채용공고일 이후 발급분)) 제출 가능자\r\n○ 임용예정일부터 근무 가능한 자\r\n○ 병역법 제76조에 따른 병역 의무 불이행자에 해당하지 않는 자\r\n○ 「대한적십자사운영규정」 제20조(결격사유)에 해당되지 않는 자",
+          "hireTypeNmLst": "비정규직",
+          "prefCn": "○ 취업지원대상자: 전형별 우대\r\n※ 응시자 수가 채용인원과 같거나 그보다 적을 경우에 한함\r\n· 국가유공자 등 예우 및 지원에 관한 법률 제31조제1항제1호 및 독립유공자예우에 관한 법률 제16조제3항제1호, 5·18 민주유공자예우 및 단체설립에 관한 법률 제22조제1항제1호 및 특수임무유공자 예우 및 단체설립에 관한 법률 제24조제1항제1호, 보훈보상대상자 지원에 관한 법률 제35조제1항제1호 및 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 제7조의9제2항제1호의 규정에 의거 취업지원대상자 증명서를 제출한 자\r\n· 국가유공자 등 예우 및 지원에관한 법률 제3조제1항제2호 및 독립유공자예우에 관한 법률 제16조제3항제2호, 5·18 민주유공자예우 및 단체설립에 관한 법률 제22호제1항제2호 및 특수임무유공자 예우 및 단체설립에 관한 법률 제24조제1항제2호, 보훈보상대상자 지원에 관한 법률 제35조제1항제2호 및 고엽제후유의증 등 환자지원 및 단체설립에 관한 법률 제7조의9제2항제2호의 규정에 의거 취업지원대상자 증명서를 제출한 자\r\n\r\n○ 장애인: 전형별 만점의 10%를 응시자의 점수에 가산\r\n· 장애인고용촉진 및 직업재활법 제2조1호 규정에 의한 장애인\r\n\r\n○ 북한이탈주민: 전형별 만점의 5%를 응시자의 점수에 가산\r\n· 북한이탈주민의 보호 및 정착지원에 관한 법률에 따른 북한이탈주민\r\n\r\n○ 자기개발사항 해당자(세부 가점 공고문 참조)\r\n· 어학, 정보, 적십자사업, 업무경력, 사회봉사활동, 표창",
+          "recrutNope": "1",
+          "recrutSe": "R2010",
+          "scrnprcdrMthdExpln": "<전형절차>\r\n1. 1차 서류 전형(7배수/서류심사 고득점자순)\r\n2. 2차 면접 전형(1배수/면접심사 고득점자순)\r\n\r\n<응시방법>\r\n1. 접수기간: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00(마감시간 준수)\r\n2. 접수방법: 온라인접수(https://www.redcross.or.kr/redrecruit / 방문접수 불가)\r\n※ 응시원서, 자기소개서, 개인정보 수집 및 이용 동의서 등 빠짐없이 작성 및 제출\r\n\r\n<전형일정>\r\n1. 원서접수: 2026. 12. 01.(화) ~ 2026. 12. 17.(목) 09:00\r\n2. 서류심사 합격자 발표: 2026. 12. 18.(금) / 혈액관리본부 홈페이지 공고\r\n3. 면접심사: 2026. 12. 22.(화) / 장소: 대전세종충남혈액원\r\n4. 최종합격자 발표: 2026. 12. 28.(월) /  혈액관리본부 홈페이지 공고\r\n5. 임용예정일: 2027. 01. 01.(금)",
+          "workRgnNmLst": "대전"
+        },
+        "required_review": {
+          "official_notice_and_attachments": "not_verified",
+          "recruiting_unit_and_headcount": "not_verified",
+          "employment_type": "not_verified",
+          "eligibility_and_restrictions": "not_verified",
+          "application_window": "not_verified",
+          "profile_target": "not_verified",
+          "v5_copy_and_image": "not_verified",
+          "publisher_validate_entry": "not_run"
+        },
+        "status": "unreviewed",
+        "requires_official_source_review": true,
+        "approved_for_queue": false,
+        "meta_posted": false
+      }
+    ],
+    "official_source_alternatives": [
       {
         "notice_id": "a307310",
         "status": "unreviewed",
@@ -3898,7 +4006,8 @@
         "2026-12-07T08:00:00+09:00",
         "2026-12-07T12:00:00+09:00",
         "2026-12-07T16:00:00+09:00",
-        "2026-12-07T20:00:00+09:00"
+        "2026-12-07T20:00:00+09:00",
+        "2026-12-08T08:00:00+09:00"
       ],
       "draft_slots": [
         "2026-12-06T12:00:00+09:00",
@@ -3907,7 +4016,8 @@
         "2026-12-07T08:00:00+09:00",
         "2026-12-07T12:00:00+09:00",
         "2026-12-07T16:00:00+09:00",
-        "2026-12-07T20:00:00+09:00"
+        "2026-12-07T20:00:00+09:00",
+        "2026-12-08T08:00:00+09:00"
       ],
       "no_draft_slots": [],
       "approved_slots": [],
@@ -3934,7 +4044,7 @@
           "sha256": "ddc5764714af6ffc25261624a3965085f527dc8e98338f5c8c836a1a5ff9f459",
           "size_bytes": 12371,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:24.357424+09:00",
+          "checked_at": "2026-12-06T08:19:04.340864+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3957,7 +4067,7 @@
           "sha256": "dd77de12d58bd86cf4033a2fe7946aca8b783d979712d15dd32821e1971f6989",
           "size_bytes": 11909,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:24.258659+09:00",
+          "checked_at": "2026-12-06T08:19:03.850623+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3970,7 +4080,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307577",
           "source_sha256": "dd77de12d58bd86cf4033a2fe7946aca8b783d979712d15dd32821e1971f6989",
-          "checked_at": "2026-12-06T03:58:24.258659+09:00",
+          "checked_at": "2026-12-06T08:19:03.850623+09:00",
           "notice_id": "a307577",
           "organization": "대한적십자사",
           "notice_title": "서울적십자병원 정규직 간호조무사 신규채용 공고",
@@ -4004,7 +4114,7 @@
           "sha256": "4888937a2ad06ff660de52ac09aa831d642dbac188d7a9af82fcd0b0eef3c2ed",
           "size_bytes": 12167,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:24.400899+09:00",
+          "checked_at": "2026-12-06T08:19:03.956755+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4017,7 +4127,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307580",
           "source_sha256": "4888937a2ad06ff660de52ac09aa831d642dbac188d7a9af82fcd0b0eef3c2ed",
-          "checked_at": "2026-12-06T03:58:24.400899+09:00",
+          "checked_at": "2026-12-06T08:19:03.956755+09:00",
           "notice_id": "a307580",
           "organization": "대한적십자사",
           "notice_title": "서울적십자병원 정규직 간호사(보험심사실) 신규채용 공고",
@@ -4051,7 +4161,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:24.099268+09:00",
+          "checked_at": "2026-12-06T08:19:04.520085+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4064,7 +4174,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
           "source_sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
-          "checked_at": "2026-12-06T03:58:24.099268+09:00",
+          "checked_at": "2026-12-06T08:19:04.520085+09:00",
           "notice_id": "a307361",
           "organization": "한국농어촌공사",
           "notice_title": "한국농어촌공사 금강사업단 공무직(청소원) 일반공개경쟁 채용 공고",
@@ -4098,7 +4208,7 @@
           "sha256": "5f77aa29dce46cfb4375855cad09e2920622b9cbadfb78947062235d26b53ebf",
           "size_bytes": 13240,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:26.452224+09:00",
+          "checked_at": "2026-12-06T08:19:06.920438+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4121,7 +4231,7 @@
           "sha256": "5da4d96aeef3336d0b2364dff7cab09a9adf176c85cdb09b71ede3a671b279fb",
           "size_bytes": 10090,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:26.156877+09:00",
+          "checked_at": "2026-12-06T08:19:06.519552+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4144,7 +4254,7 @@
           "sha256": "2a5d9df1a6ea023d01e110044ad3598e2f5d96813a5fefff567a772da28763e7",
           "size_bytes": 18863,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:26.425799+09:00",
+          "checked_at": "2026-12-06T08:19:06.936824+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4173,7 +4283,7 @@
           "sha256": "de955a6be8fcdceb0248241deb49fb3a90b9beddafe51fc159ee8d01358cc4ba",
           "size_bytes": 11090,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T03:58:26.338599+09:00",
+          "checked_at": "2026-12-06T08:19:06.261996+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4192,7 +4302,7 @@
             "sha256": "67fd6765ef3de35ea2ae6015e6ee877e0ba23a8b69a75d2447eb0227bcc05062",
             "size_bytes": 24692,
             "content_type": "text/html;charset=utf-8",
-            "checked_at": "2026-12-06T03:58:27.977610+09:00",
+            "checked_at": "2026-12-06T08:19:08.056999+09:00",
             "pdf_magic_valid": false,
             "text_available": true,
             "official_page_title": "공공기관 채용정보시스템",
@@ -4211,11 +4321,6 @@
   },
   "publication_audit": {
     "slots": [
-      {
-        "scheduled_at": "2026-12-04T08:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
       {
         "scheduled_at": "2026-12-04T12:00:00+09:00",
         "post_ids": [],
@@ -4252,16 +4357,11 @@
         "status": "missing_receipt"
       }
     ],
-    "expected_slots": 8,
+    "expected_slots": 7,
     "recorded_publications": 0,
     "receipt_success_rate": 0.0,
     "live_meta_verification_performed": false,
     "needs_attention": [
-      {
-        "scheduled_at": "2026-12-04T08:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
       {
         "scheduled_at": "2026-12-04T12:00:00+09:00",
         "post_ids": [],
@@ -4301,8 +4401,8 @@
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-12-06T03:59:30.561822+09:00",
-    "window_start": "2026-12-03T18:59:30.561822+00:00",
+    "checked_at": "2026-12-06T08:20:10.029692+09:00",
+    "window_start": "2026-12-03T23:20:10.029692+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
