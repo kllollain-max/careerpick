@@ -93,6 +93,43 @@ def board_scope(data, expected):
     return "\n".join(" ".join(row) for row in rows)
 
 
+class ParkRecruitLinks(HTMLParser):
+    """Extract exact ordered recruitment links from a park-scoped KNPS page."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows, self.current, self.parts = [], None, []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            href = dict(attrs).get("href") or ""
+            if "/portal/recruit/recruitDtl.do" in href:
+                self.current, self.parts = href, []
+
+    def handle_data(self, data):
+        if self.current is not None:
+            self.parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.current is not None:
+            self.rows.append([self.current, normalize(" ".join(self.parts))])
+            self.current, self.parts = None, []
+
+
+def park_board_scope(data, expected):
+    """Fail closed on any changed, missing, reordered or additional park link."""
+    import re
+    require(isinstance(expected, list) and len(expected) == 5 and all(
+        isinstance(row, list) and len(row) == 2 and isinstance(row[0], str)
+        and re.fullmatch(r"/front/portal/recruit/recruitDtl[.]do[?]menuNo=7070064&emplyId=EMPM[0-9]+", row[0])
+        and isinstance(row[1], str) and row[1].startswith("[태백산]")
+        for row in expected), "PARK_BOARD_EXPECTATION_INVALID")
+    require(len({row[0] for row in expected}) == len(expected), "PARK_BOARD_DUPLICATE")
+    parser = ParkRecruitLinks()
+    parser.feed(data.decode("utf-8-sig"))
+    require(parser.rows == expected, "CORRECTION_PARK_BOARD_CHANGED_OR_UNREADABLE")
+    return "\n".join(" ".join(row) for row in parser.rows)
+
+
 def pdf_text(data):
     require(data.startswith(b"%PDF-"), "ORIGINAL_NOT_PDF")
     with tempfile.TemporaryDirectory() as tmp:
@@ -181,7 +218,15 @@ def compile_entry(packet, slot, policy, source, details, history, cards,
     require(all(normalize(x) in current_text for x in packet["live_notice_tokens"]),
             "LIVE_NOTICE_CHANGED_OR_CLOSED")
     board, board_kind, board_at = exact_official(packet["correction_url"], fetch)
-    scope = board_scope(board, packet["board_rows"])
+    if packet.get("board_kind") == "knps_taebaek_park_links":
+        require(packet["correction_url"] ==
+                "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?menuNo=8000275&parkId=122200",
+                "PARK_BOARD_URL")
+        require(packet["notice_id"] == "a307410", "PARK_BOARD_NOTICE")
+        scope = park_board_scope(board, packet["board_rows"])
+    else:
+        require(packet.get("board_kind") is None, "UNKNOWN_BOARD_KIND")
+        scope = board_scope(board, packet["board_rows"])
     target = profile(packet)
     now = datetime.now(KST)
     require(datetime.fromisoformat(slot) > now, "SLOT_ALREADY_STARTED")

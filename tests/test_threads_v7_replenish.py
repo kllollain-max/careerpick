@@ -1,5 +1,5 @@
 import unittest
-from scripts.threads_v7_replenish import board_scope, normalize, sha, require_open_deadline
+from scripts.threads_v7_replenish import board_scope, normalize, sha, require_open_deadline, park_board_scope
 
 
 class RunnerPacketTests(unittest.TestCase):
@@ -20,6 +20,27 @@ class RunnerPacketTests(unittest.TestCase):
     def test_empty_board_expectation_fails_closed(self):
         with self.assertRaisesRegex(ValueError, "CORRECTION_BOARD_EXPECTATION_INVALID"):
             board_scope(b"<table></table>", [])
+
+    def test_park_board_exact_scope_and_changed_links(self):
+        expected = [
+            ["/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM" + str(i),
+             "[태백산] 공고 " + str(i)] for i in range(5, 0, -1)]
+        def markup(rows):
+            return ("<ul>" + "".join(
+                '<li><a href="' + href.replace("&", "&amp;") + '">' + title + '</a></li>'
+                for href, title in rows) + "</ul>").encode("utf-8")
+        self.assertIn(expected[0][1], park_board_scope(markup(expected), expected))
+        for rows in ([], expected[1:], list(reversed(expected)),
+                     [[expected[0][0], "[태백산] 정정 공고"]] + expected[1:],
+                     [expected[0]] + expected,
+                     [["/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM6",
+                       "[태백산] 추가 공고"]] + expected):
+            with self.subTest(rows=rows), self.assertRaisesRegex(ValueError, "CORRECTION_PARK_BOARD"):
+                park_board_scope(markup(rows), expected)
+
+    def test_park_board_rejects_bad_expected_scope(self):
+        with self.assertRaisesRegex(ValueError, "PARK_BOARD_EXPECTATION_INVALID"):
+            park_board_scope(b"<html/>", [["untrusted", "other"]])
 
     def test_date_only_period_requires_prior_day(self):
         period = {"date_only": True, "end": "2026-12-07"}
