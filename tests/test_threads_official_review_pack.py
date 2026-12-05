@@ -536,5 +536,78 @@ class EvidencePacketTests(unittest.TestCase):
         self.assertNotIn(nid, [r["notice_id"] for r in changed["records"]])
 
 
+class StructuredAlioFactsTests(unittest.TestCase):
+    def setUp(self):
+        self.url = "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=123"
+        self.draft = {
+            "notice_id": "a123", "source_post_sha256": "a" * 64,
+            "source_detail_sha256": "b" * 64,
+            "application_evidence_for_review": "접수기간: 2026.11.30.~2026.12.16.",
+            "official_detail_fields_for_review": {
+                "recrutNope": "3", "hireTypeNmLst": "정규직",
+                "aplyQlfcCn": "○ 간호조무사 자격증 소지자",
+            },
+        }
+        self.source = {
+            "url": self.url, "final_url": self.url, "sha256": "c" * 64,
+            "checked_at": "2026-12-05T08:56:00+09:00",
+            "visible_text_excerpt": (
+                "잡알리오 채용정보 상세 보기 공유하기 서울적십자병원 정규직 간호조무사 신규채용 공고 "
+                "2026.11.30 / 진행중 공공기관 채용정보 기관명 대한적십자사 표준직무(NCS) 보건.의료 "
+                "고용형태 정규직 학력정보 학력무관 채용인원 3 우대조건 장애인 "
+                "응시자격 ○ 간호조무사 자격증 소지자 전형절차/방법 "
+                "접수기간: 2026.11.30.~2026.12.16. 전형단계별 채용정보 "
+                "정규직 간호조무사 1차 : 선발인원 명 / 응시인원 명 "
+                "2차 : 선발인원 명 / 응시인원 명 공고문 공고.hwp"
+            ),
+        }
+
+    def extract(self):
+        from scripts.threads_official_review_pack import structured_alio_facts
+        return structured_alio_facts(self.draft, self.source)
+
+    def test_single_unit_literal_facts_remain_unapproved(self):
+        facts = self.extract()
+        self.assertEqual((facts["unit"], facts["count"], facts["employment"]),
+                         ("정규직 간호조무사", 3, "정규직"))
+        self.assertFalse(facts["approved_for_queue"])
+        self.assertFalse(facts["correction_absence_verified"])
+        self.assertFalse(facts["original_attachment_verified"])
+        self.assertEqual(facts["publisher_validate_entry"], "not_run")
+
+    def test_multiple_units_do_not_inherit_total_headcount(self):
+        self.source["visible_text_excerpt"] = self.source["visible_text_excerpt"].replace(
+            "공고문 공고.hwp", "다른 직무 1차 : 선발인원 명 공고문 공고.hwp")
+        self.assertIsNone(self.extract())
+
+    def test_snapshot_count_or_period_or_qualification_conflict_rejected(self):
+        for old, new in (
+            ("채용인원 3", "채용인원 30"),
+            ("2026.12.16.", "2026.12.15."),
+            ("간호조무사 자격증 소지자", "간호조무사 경력자"),
+            ("진행중", "마감"),
+        ):
+            with self.subTest(old=old):
+                original = self.source["visible_text_excerpt"]
+                self.source["visible_text_excerpt"] = original.replace(old, new)
+                self.assertIsNone(self.extract())
+                self.source["visible_text_excerpt"] = original
+
+    def test_wrong_notice_and_truncated_stages_rejected(self):
+        self.source["final_url"] = self.url.replace("123", "124")
+        self.assertIsNone(self.extract())
+        self.source["final_url"] = self.url
+        self.source["visible_text_excerpt"] = self.source["visible_text_excerpt"].split("공고문")[0]
+        self.assertIsNone(self.extract())
+
+    def test_packet_integrates_facts_but_does_not_approve(self):
+        draft = dict(self.draft, status="unreviewed", official_url_for_private_review=self.url)
+        packet = build_packet({"status": "review_required", "approved_for_queue": False,
+                               "drafts": [draft]}, fetch=lambda url: self.source)
+        self.assertEqual(packet["records"][0]["structured_fact_evidence"]["count"], 3)
+        self.assertFalse(packet["approved_for_queue"])
+        self.assertFalse(packet["meta_posted"])
+
+
 if __name__ == "__main__":
     unittest.main()

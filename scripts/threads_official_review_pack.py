@@ -244,8 +244,84 @@ def read_official(url, opener=None):
             visible = normalized(" ".join(parser.text))
             info.update(text_available=True,
                         official_page_title=normalized(" ".join(parser.title))[:300],
-                        visible_text_excerpt=visible[:3000])
+                        visible_text_excerpt=visible[:12000 if (urlsplit(final).hostname == 'job.alio.go.kr' and
+                            urlsplit(final).path == '/mobile2021/recruit/recruitView.do') else 3000])
     return info
+
+
+def structured_alio_facts(draft, source):
+    """Derive private fact evidence only for a literal, single-unit ALIO notice.
+
+    A positive result is not a review receipt: employer corrections, original
+    attachment consistency, media and production admission remain mandatory.
+    """
+    nid = draft.get("notice_id", "")
+    if not isinstance(nid, str) or not re.fullmatch(r"a[0-9]+", nid):
+        return None
+    url = "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=" + nid[1:]
+    if source.get("url") != url or source.get("final_url") != url:
+        return None
+    fields = draft.get("official_detail_fields_for_review")
+    if not isinstance(fields, dict):
+        return None
+    if any(not re.fullmatch(r"[0-9a-f]{64}", str(draft.get(k, "")))
+           for k in ("source_post_sha256", "source_detail_sha256")):
+        return None
+    count = str(fields.get("recrutNope", ""))
+    employment = normalized(fields.get("hireTypeNmLst"))
+    period = normalized(draft.get("application_evidence_for_review"))
+    qualifications = normalized(fields.get("aplyQlfcCn"))
+    if not re.fullmatch(r"[1-9][0-9]{0,3}", count):
+        return None
+    if employment not in ("정규직", "무기계약직", "비정규직", "기간제"):
+        return None
+    if not period or not qualifications:
+        return None
+    text = normalized(source.get("visible_text_excerpt"))
+    heading = re.search(r"채용정보 상세 보기 공유하기 (.+?) 20[0-9]{2}\.[0-9]{2}\.[0-9]{2} / 진행중 공공기관 채용정보 기관명 (.+?) 표준직무", text)
+    if not heading:
+        return None
+    title, org = heading.groups()
+    if len(title) > 100 or len(org) > 60:
+        return None
+    # Require exact field boundaries; a number mentioned in eligibility is
+    # never sufficient evidence for a recruiting-unit headcount.
+    if not re.search(r"고용형태 " + re.escape(employment) + r" 학력정보", text):
+        return None
+    if not re.search(r"채용인원 " + re.escape(count) + r" 우대조건", text):
+        return None
+    if period not in text or qualifications not in text:
+        return None
+    stages = re.search(r"전형단계별 채용정보 (.+?) 공고문 ", text)
+    if not stages:
+        return None
+    first = list(re.finditer(r"1차\s*:\s*선발인원", stages[1]))
+    if len(first) != 1:
+        return None
+    unit = stages[1][:first[0].start()].strip()
+    if not unit or len(unit) > 60 or unit not in title:
+        return None
+    # Reject conditional or blended employment and ambiguous title/count
+    # combinations rather than extrapolating a total across multiple units.
+    if any(c in unit for c in ("/", "·", ",", " 및 ")):
+        return None
+    # Do not present a public copy as publishable, even with matching fields.
+    return {
+        "status": "structured_fields_matched_pending_original_and_correction",
+        "source_url": url, "source_sha256": source["sha256"],
+        "checked_at": source.get("checked_at"),
+        "notice_id": nid, "organization": org, "notice_title": title,
+        "unit": unit, "count": int(count), "employment": employment,
+        "period_excerpt": period, "qualification_excerpt": qualifications,
+        "unit_excerpt": unit + " " + first[0].group(),
+        "count_excerpt": "채용인원 " + count,
+        "employment_excerpt": "고용형태 " + employment,
+        "source_post_sha256": draft["source_post_sha256"],
+        "source_detail_sha256": draft["source_detail_sha256"],
+        "original_attachment_verified": False, "correction_absence_verified": False,
+        "publisher_validate_entry": "not_run", "approved_for_queue": False,
+        "meta_posted": False,
+    }
 
 
 def build_packet(bundle, fetch=read_official, limit=8, max_attempts=24):
@@ -346,6 +422,9 @@ def build_packet(bundle, fetch=read_official, limit=8, max_attempts=24):
                         text_requires_independent_review=True,
                         notice_body_has_text=bool(excerpt),
                         draft_text_has_notice=bool(title))
+            facts = structured_alio_facts(draft, source)
+            if facts is not None:
+                item["structured_fact_evidence"] = facts
             corroboration = matching_handoff_source(draft)
             if corroboration:
                 receipt = {"url": corroboration, "status": "not_verified",
