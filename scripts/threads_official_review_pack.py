@@ -148,6 +148,12 @@ HANDOFF_REVIEW_SOURCES = {
         "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
         "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
     ),
+    # NRC independently lists this exact KDI internship as ongoing. Review-only.
+    "a307326": (
+        "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0",
+        "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867",
+        "https://www.nrc.re.kr/board.es?act=view&bid=0012&list_no=300904&mid=a12105100000&nPage=1&otp_id=",
+    ),
     "a307471": (
         "e0115ca469b32ff591406dcbf126523254627c224b0a1c6872c480e7222f705a",
         "0b8f78d0c66dad87721b415861f2e766eedfce0f495bfc85881183ed303c9bff",
