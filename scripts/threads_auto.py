@@ -206,6 +206,8 @@ def prepare_master(history, now, run_id):
         # The writer commits the exact visually inspected JPEG and 360px PNG.
         # Check their immutable binding before a reservation is created; Pillow
         # is installed later by the existing image-tools step.
+        from scripts.threads_runner_card import hydrate_runner_card
+        hydrate_runner_card(image_job, selected['writer_review'], ROOT)
         reviewed_card = verify_reviewed_card(image_job, selected['writer_review'], ROOT, now,
                                              verify_pixels=False)
     identifier = re.sub(r'[^A-Za-z0-9_-]', '_', selected['job_id'])[:70]

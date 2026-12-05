@@ -76,6 +76,15 @@ def verify_reviewed_card(job, review, root, now, verify_pixels=True):
     proof = meta.get("card_visual_review") if isinstance(meta, dict) else None
     if not isinstance(proof, dict) or proof.get("status") != "passed":
         _fail("VISUAL_REVIEW_REQUIRED")
+    from scripts.threads_runner_card import METHOD, check_proof
+    method = proof.get("review_method")
+    if method is not None and method != METHOD:
+        _fail("UNKNOWN_REVIEW_METHOD")
+    if method == METHOD:
+        try:
+            check_proof(job, proof)
+        except (ValueError, TypeError, KeyError):
+            _fail("RUNNER_PROOF_INVALID")
     if type(proof.get("reviewed_width")) is not int or proof["reviewed_width"] != 360:
         _fail("REVIEW_WIDTH")
     reviewed = _moment(proof.get("reviewed_at"), "REVIEW_TIME")
@@ -136,6 +145,14 @@ def verify_reviewed_card(job, review, root, now, verify_pixels=True):
                         _fail("PREVIEW_NOT_FINAL_IMAGE")
         except (OSError, SyntaxError):
             _fail("PREVIEW_INVALID")
+        if method == METHOD:
+            from scripts.threads_runner_card import inspect_card
+            try:
+                audit = inspect_card(job, image_path, preview_path)
+            except (ValueError, OSError, RuntimeError):
+                _fail("RUNNER_LAYOUT_INVALID")
+            if audit != proof["machine_layout"]:
+                _fail("RUNNER_LAYOUT_CHANGED")
     return {
         **quality,
         "layout_version": COMPACT_LAYOUT_VERSION,
@@ -144,5 +161,7 @@ def verify_reviewed_card(job, review, root, now, verify_pixels=True):
         "preview_asset_path": proof["preview_asset_path"],
         "preview_sha256": preview_sha256,
         "reviewed_width": 360, "reviewed_at": reviewed.isoformat(),
-        "visual_review": "attestation_and_exact_assets_verified",
+        "visual_review": ("deterministic_layout_and_exact_assets_verified" if method == METHOD and verify_pixels
+                          else "deterministic_asset_binding_only" if method == METHOD
+                          else "attestation_and_exact_assets_verified"),
     }
