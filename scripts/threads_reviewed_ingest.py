@@ -114,6 +114,10 @@ def official_url_allowed(url):
                     "uuid=b96140dd-9408-4fd8-b5ac-361b21f40e53.pdf",
                 } and not parts.fragment)
             return False
+        # Exact NRC supervising-institution notice, independently located for KDI a307326.
+        # A corroborating notice is not evidence of correction absence or approval.
+        if host == "www.nrc.re.kr":
+            return url == "https://www.nrc.re.kr/board.es?act=view&bid=0012&list_no=300904&mid=a12105100000&nPage=1&otp_id="
         # A conservative institutional-source allowlist, not a domain trust
         # assertion. Other domains need independently reviewed support first.
         return any(host == suffix or host.endswith("." + suffix)
