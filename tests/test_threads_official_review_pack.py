@@ -60,7 +60,8 @@ class EvidencePacketTests(unittest.TestCase):
                    "official_url_for_private_review": self.url + "/" + str(i)}
                   for i in range(12)]
         alternatives = []
-        for nid, (post, detail, _) in HANDOFF_REVIEW_SOURCES.items():
+        for nid in ("a307284", "a307410", "a307471"):
+            post, detail, _ = HANDOFF_REVIEW_SOURCES[nid]
             alternatives.append({"notice_id": nid, "status": "unreviewed",
                                  "source_post_sha256": post,
                                  "source_detail_sha256": detail,
@@ -81,6 +82,29 @@ class EvidencePacketTests(unittest.TestCase):
             self.assertEqual(receipt["status"], "bytes_fetched_for_review")
             self.assertFalse(receipt["correction_absence_verified"])
             self.assertEqual(row["publisher_validate_entry"], "not_run")
+        self.assertFalse(result["approved_for_queue"])
+        self.assertFalse(result["meta_posted"])
+
+    def test_kdi_nrc_exact_corroboration_never_certifies_corrections(self):
+        from scripts.threads_official_review_pack import matching_handoff_source
+        from scripts.threads_reviewed_ingest import official_url_allowed
+        url = "https://www.nrc.re.kr/board.es?act=view&bid=0012&list_no=300904&mid=a12105100000&nPage=1&otp_id="
+        draft = {"notice_id": "a307326", "status": "unreviewed",
+                 "source_post_sha256": "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0",
+                 "source_detail_sha256": "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867",
+                 "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326"}
+        self.assertEqual(matching_handoff_source(draft), url)
+        self.assertTrue(official_url_allowed(url))
+        self.assertFalse(official_url_allowed(url.replace("300904", "300905")))
+        self.assertIsNone(matching_handoff_source({**draft, "source_detail_sha256": "0" * 64}))
+        def fetch(target):
+            return {"url": target, "final_url": target, "sha256": "a" * 64,
+                    "visible_text_excerpt": "review evidence only"}
+        result = build_packet({"status": "review_required", "approved_for_queue": False,
+                               "drafts": [draft]}, fetch=fetch)
+        receipt = result["records"][0]["handoff_corroboration"]
+        self.assertEqual(receipt["url"], url)
+        self.assertFalse(receipt["correction_absence_verified"])
         self.assertFalse(result["approved_for_queue"])
         self.assertFalse(result["meta_posted"])
 
