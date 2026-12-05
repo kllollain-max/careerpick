@@ -103,3 +103,17 @@ class RunnerCardTests(unittest.TestCase):
         proof["preview_sha256"] = hashlib.sha256(preview.read_bytes()).hexdigest()
         with self.assertRaisesRegex(QueueValidationError, "RUNNER_LAYOUT_INVALID"):
             verify_reviewed_card(self.job, review, self.root, self.now())
+
+    def test_publisher_installs_card_dependencies_before_staged_cas_and_reservation(self):
+        workflow = (Path(__file__).resolve().parents[1] /
+                    ".github/workflows/threads_auto.yml").read_text(encoding="utf-8")
+        publisher = workflow.split("\n  publish:\n", 1)[1]
+        setup = publisher.index("Prepare deterministic card dependencies before staged supply validation")
+        bridge = publisher.index("Recover already reviewed staged supply within the existing slot grace")
+        reserve = publisher.index("Reserve one job")
+        self.assertLess(setup, bridge)
+        self.assertLess(bridge, reserve)
+        dependencies = publisher[setup:bridge]
+        self.assertIn("Pillow>=10,<13", dependencies)
+        self.assertIn("fonts-nanum", dependencies)
+        self.assertNotIn("continue-on-error: true", dependencies)
