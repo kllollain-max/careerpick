@@ -108,6 +108,43 @@ class EvidencePacketTests(unittest.TestCase):
         self.assertFalse(result["approved_for_queue"])
         self.assertFalse(result["meta_posted"])
 
+    def test_seoul_red_cross_exact_notice_and_board_are_review_only(self):
+        from scripts.threads_official_review_pack import HANDOFF_REVIEW_SOURCES, CANONICAL_REVIEW_BOARDS
+        from scripts.threads_reviewed_ingest import official_url_allowed
+        board_url = "https://www.rch.or.kr/web/rchseoul/bbs/employment"
+        for nid, suffix in (("a307577", "5665"), ("a307580", "5667")):
+            with self.subTest(notice=nid):
+                post, detail, notice_url = HANDOFF_REVIEW_SOURCES[nid]
+                self.assertEqual(notice_url, board_url + "/" + suffix)
+                self.assertTrue(official_url_allowed(notice_url))
+                self.assertTrue(official_url_allowed(board_url))
+                primary = "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=" + nid[1:]
+                draft = {"notice_id": nid, "status": "unreviewed",
+                         "source_post_sha256": post, "source_detail_sha256": detail,
+                         "official_url_for_private_review": primary}
+                called = []
+                def fetch(url):
+                    called.append(url)
+                    return {"url": url, "final_url": url, "sha256": "a" * 64,
+                            "visible_text_excerpt": CANONICAL_REVIEW_BOARDS[nid]["expected_notice"]}
+                bundle = {"status": "review_required", "approved_for_queue": False,
+                          "drafts": [draft]}
+                packet = build_packet(bundle, fetch=fetch)
+                self.assertEqual(called, [primary, notice_url, board_url])
+                row = packet["records"][0]
+                self.assertFalse(row["handoff_corroboration"]["correction_absence_verified"])
+                receipt = row["employer_recruitment_board_receipt"]
+                self.assertTrue(receipt["target_notice_visible"])
+                self.assertFalse(receipt["correction_absence_verified"])
+                self.assertFalse(packet["approved_for_queue"])
+                self.assertFalse(packet["meta_posted"])
+                called.clear()
+                draft["source_detail_sha256"] = "0" * 64
+                stale = build_packet(bundle, fetch=fetch)
+                self.assertEqual(called, [primary])
+                self.assertNotIn("employer_recruitment_board_receipt", stale["records"][0])
+                self.assertNotIn("handoff_corroboration", stale["records"][0])
+
     def test_source_success_still_requires_all_manual_reviews(self):
         verified = {"url": self.url, "final_url": self.url,
                     "sha256": "a" * 64, "size_bytes": 123}
