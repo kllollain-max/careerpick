@@ -85,13 +85,18 @@ jobs:
           PY
       - name: Compile digest-pinned reviewed packets on runner (no approval)
         continue-on-error: true
-        timeout-minutes: 3
+        timeout-minutes: 5
         env:
           THREADS_ACCESS_TOKEN: ''
         run: |
           if ! command -v pdftotext >/dev/null; then
             sudo apt-get update -qq
             sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          python -m pip install 'Pillow>=10,<13'
+          if [ ! -f /usr/share/fonts/truetype/nanum/NanumGothicBold.ttf ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends fonts-nanum
           fi
           python -m scripts.threads_v7_replenish
       - name: Detect exact independently reviewed employer PDF requirement

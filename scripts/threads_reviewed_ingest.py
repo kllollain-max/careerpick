@@ -301,8 +301,11 @@ def plan(queue, staged, submitted, history, policy, source, details, now,
             receipt = verify_official_receipt(entry, fetch_digest=fetch_digest)
             media = media_for_slot(history, queue["entries"] + accepted_prior,
                                    slot, now, policy, source, details)
-            verify_entry(entry, now, history, policy, source, details,
+            selected = verify_entry(entry, now, history, policy, source, details,
                          expected_media=media)
+            from scripts.threads_runner_card import verify_runner_card_if_present
+            if isinstance(selected, dict):
+                verify_runner_card_if_present(selected.get("image_job"), selected.get("writer_review"), ROOT, now)
         except (ValueError, KeyError, TypeError, RuntimeError) as exc:
             refused.append({"notice_id": nid, "slot": slot, "reason": str(exc)[:140]})
             continue
