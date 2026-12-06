@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-06T08:20:10.919609+09:00",
-  "run_id": "47581709403",
+  "captured_at": "2026-12-06T12:31:34.074564+09:00",
+  "run_id": "47603546517",
   "source_commit": "2e85993c83b3d0f4b3e6bc2b107dddd5b22f72fc",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-12-06T08:18:59.383778+09:00",
+    "time": "2026-12-06T12:30:24.343564+09:00",
     "future_slots": [
-      "2026-12-06T12:00:00+09:00",
       "2026-12-06T16:00:00+09:00",
       "2026-12-06T20:00:00+09:00",
       "2026-12-07T08:00:00+09:00",
       "2026-12-07T12:00:00+09:00",
       "2026-12-07T16:00:00+09:00",
       "2026-12-07T20:00:00+09:00",
-      "2026-12-08T08:00:00+09:00"
+      "2026-12-08T08:00:00+09:00",
+      "2026-12-08T12:00:00+09:00"
     ],
     "next_media": "IMAGE",
     "promoted": [],
@@ -212,34 +212,32 @@
     "inventory_shortfall": 8,
     "replenishment_required": true,
     "invalid_ready_entries": [],
-    "pending_active_slots": [
-      "2026-12-06T08:00:00+09:00"
-    ],
-    "media_forecast_conditional_on_active_slot": true,
+    "pending_active_slots": [],
+    "media_forecast_conditional_on_active_slot": false,
     "approved_future_slots": [],
     "missing_slots": [
-      "2026-12-06T12:00:00+09:00",
       "2026-12-06T16:00:00+09:00",
       "2026-12-06T20:00:00+09:00",
       "2026-12-07T08:00:00+09:00",
       "2026-12-07T12:00:00+09:00",
       "2026-12-07T16:00:00+09:00",
       "2026-12-07T20:00:00+09:00",
-      "2026-12-08T08:00:00+09:00"
+      "2026-12-08T08:00:00+09:00",
+      "2026-12-08T12:00:00+09:00"
     ],
     "next_slot_missing": true,
     "source_candidate_count": 32,
     "writer_handoff": {
       "status": "review_required",
       "missing_slots": [
-        "2026-12-06T12:00:00+09:00",
         "2026-12-06T16:00:00+09:00",
         "2026-12-06T20:00:00+09:00",
         "2026-12-07T08:00:00+09:00",
         "2026-12-07T12:00:00+09:00",
         "2026-12-07T16:00:00+09:00",
         "2026-12-07T20:00:00+09:00",
-        "2026-12-08T08:00:00+09:00"
+        "2026-12-08T08:00:00+09:00",
+        "2026-12-08T12:00:00+09:00"
       ],
       "candidate_notice_ids": [
         "a307853",
@@ -1431,6 +1429,16 @@
       ],
       "official_source_alternatives": [
         {
+          "notice_id": "a307410",
+          "status": "unreviewed",
+          "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+          "source_post_sha256": "c9a656d5b3303cd1126e5995c39b162432eef420be6c5e18cc858ef64a9f850d",
+          "source_detail_sha256": "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
+          "suggested_slot": null,
+          "approved_for_queue": false,
+          "meta_posted": false
+        },
+        {
           "notice_id": "a307471",
           "status": "unreviewed",
           "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307471",
@@ -1638,14 +1646,14 @@
   "writer_handoff": {
     "status": "review_required",
     "missing_slots": [
-      "2026-12-06T12:00:00+09:00",
       "2026-12-06T16:00:00+09:00",
       "2026-12-06T20:00:00+09:00",
       "2026-12-07T08:00:00+09:00",
       "2026-12-07T12:00:00+09:00",
       "2026-12-07T16:00:00+09:00",
       "2026-12-07T20:00:00+09:00",
-      "2026-12-08T08:00:00+09:00"
+      "2026-12-08T08:00:00+09:00",
+      "2026-12-08T12:00:00+09:00"
     ],
     "candidate_notice_ids": [
       "a307853",
@@ -2837,6 +2845,16 @@
     ],
     "official_source_alternatives": [
       {
+        "notice_id": "a307410",
+        "status": "unreviewed",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+        "source_post_sha256": "c9a656d5b3303cd1126e5995c39b162432eef420be6c5e18cc858ef64a9f850d",
+        "source_detail_sha256": "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
+        "suggested_slot": null,
+        "approved_for_queue": false,
+        "meta_posted": false
+      },
+      {
         "notice_id": "a307471",
         "status": "unreviewed",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307471",
@@ -2877,7 +2895,7 @@
     "drafts": [
       {
         "notice_id": "a307853",
-        "suggested_slot": "2026-12-06T12:00:00+09:00",
+        "suggested_slot": "2026-12-06T16:00:00+09:00",
         "draft_text": "국악방송 채용 공고를 확인해 보세요.\n\n모집 공고: 국악방송 직원 채용 공고\n고용형태: 정규직\n접수 마감: 2026-12-21 13:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307853",
         "source_post_sha256": "9690458e6c1a4604b5f033f2f29c871d8a90fc5e964fa4e4f7cc2205d1d34bcd",
@@ -2920,7 +2938,7 @@
       },
       {
         "notice_id": "a307577",
-        "suggested_slot": "2026-12-06T12:00:00+09:00",
+        "suggested_slot": "2026-12-06T16:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 서울적십자병원 정규직 간호조무사 신규채용 공고\n고용형태: 정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307577",
         "source_post_sha256": "5e478b2258d13c3aae5a5d40c7a9a6ba777646d72143c4a8819e6dbf905a31f5",
@@ -2963,7 +2981,7 @@
       },
       {
         "notice_id": "a307580",
-        "suggested_slot": "2026-12-06T12:00:00+09:00",
+        "suggested_slot": "2026-12-06T16:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 서울적십자병원 정규직 간호사(보험심사실) 신규채용 공고\n고용형태: 정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307580",
         "source_post_sha256": "cb2828d690ede263dc263e863dcef86f1c4d34592de692200f54ea9edc87aa99",
@@ -3006,7 +3024,7 @@
       },
       {
         "notice_id": "a307361",
-        "suggested_slot": "2026-12-06T16:00:00+09:00",
+        "suggested_slot": "2026-12-06T20:00:00+09:00",
         "draft_text": "한국농어촌공사 채용 공고를 확인해 보세요.\n\n모집 공고: 한국농어촌공사 금강사업단 공무직(청소원) 일반공개경쟁 채용 공고\n고용형태: 무기계약직\n접수 마감: 2026-12-09 16:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
         "source_post_sha256": "69d2b121e8d77095f2d2758072ab9c2dc7e4bbf32b47bffea4e56060c89e75fe",
@@ -3049,7 +3067,7 @@
       },
       {
         "notice_id": "a307508",
-        "suggested_slot": "2026-12-06T16:00:00+09:00",
+        "suggested_slot": "2026-12-06T20:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [광주보훈병원] 정규직-무기계약직 업무지원직(급식_취사원) - 보훈특별채용 공고\n고용형태: 무기계약직\n접수 마감: 2026-12-14 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307508",
         "source_post_sha256": "40b229e1c208b4753163ba377d7ae247ea47857170f6ed51a26ecbce6d4e1f39",
@@ -3092,7 +3110,7 @@
       },
       {
         "notice_id": "a307828",
-        "suggested_slot": "2026-12-06T16:00:00+09:00",
+        "suggested_slot": "2026-12-06T20:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주) 고리2사업처 '26년도 단기노무원 통합 4차 채용공고\n고용형태: 비정규직\n접수 마감: 2026-12-08 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307828",
         "source_post_sha256": "7650191f1787141cd31369d1b1f4c92aaf2e36acdbc34812a61d5d4fd33c7bb4",
@@ -3135,7 +3153,7 @@
       },
       {
         "notice_id": "a307101",
-        "suggested_slot": "2026-12-06T20:00:00+09:00",
+        "suggested_slot": "2026-12-07T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)부산경남전력지사 기장지점 단기노무원(설비안전 관리보조) 모집\n고용형태: 비정규직\n접수 마감: 2026-12-15 11:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307101",
         "source_post_sha256": "6fd86bbc83795b75d72886e41ffcbb818cb9e4e39f700c6892c229c1e0a75d1e",
@@ -3178,7 +3196,7 @@
       },
       {
         "notice_id": "a307519",
-        "suggested_slot": "2026-12-06T20:00:00+09:00",
+        "suggested_slot": "2026-12-07T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)부산경남전력지사 창원지점 단기노무원(설비안전 관리보조) 모집\n고용형태: 비정규직\n접수 마감: 2026-12-15 12:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307519",
         "source_post_sha256": "0dfca0b5149bb20a59582d296cdd24e3ada2f0887a41a957c43d5cc56ae69296",
@@ -3221,7 +3239,7 @@
       },
       {
         "notice_id": "a307703",
-        "suggested_slot": "2026-12-06T20:00:00+09:00",
+        "suggested_slot": "2026-12-07T08:00:00+09:00",
         "draft_text": "한국도로공사서비스(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한국도로공사서비스(주) 2026년 교통방송센터 기간제근로자 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307703",
         "source_post_sha256": "44c12b46cccb39147289d339c5945fa077be2da4ed29e785954c9ce71c8e6d66",
@@ -3264,7 +3282,7 @@
       },
       {
         "notice_id": "a307707",
-        "suggested_slot": "2026-12-07T08:00:00+09:00",
+        "suggested_slot": "2026-12-07T12:00:00+09:00",
         "draft_text": "한국도로공사서비스(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한국도로공사서비스(주) 2026년 기간제근로자 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307707",
         "source_post_sha256": "58714c75ad37327f4706151faf3a96195999745f4d7546da27c2026129ee510e",
@@ -3307,7 +3325,7 @@
       },
       {
         "notice_id": "a307613",
-        "suggested_slot": "2026-12-07T08:00:00+09:00",
+        "suggested_slot": "2026-12-07T12:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: [전북혈액원] (2차) 비정규직 고령직 야간전담 시설경비원 채용공고(고령직 / 보훈제한경쟁)\n고용형태: 비정규직\n접수 마감: 2026-12-15 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307613",
         "source_post_sha256": "610e382711002015b7664dc6f13d61f5214b9bf50815f710fc8c6d9498599a01",
@@ -3350,7 +3368,7 @@
       },
       {
         "notice_id": "a307615",
-        "suggested_slot": "2026-12-07T08:00:00+09:00",
+        "suggested_slot": "2026-12-07T12:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: [전북혈액원] 비정규직 한시적 근로자(사무보조원) 채용공고\n고용형태: 비정규직\n접수 마감: 2026-12-15 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307615",
         "source_post_sha256": "61af835362a9982441dd145c731a945ca26b997e3ceed1e419f74d6a2d314328",
@@ -3393,7 +3411,7 @@
       },
       {
         "notice_id": "a307617",
-        "suggested_slot": "2026-12-07T12:00:00+09:00",
+        "suggested_slot": "2026-12-07T16:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: [전북혈액원] 비정규직 초단시간 근로자(에스코트) 채용공고(헌혈의집 익산/군산/효자센터)\n고용형태: 비정규직\n접수 마감: 2026-12-15 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307617",
         "source_post_sha256": "68405862d46aea0ce05b7592c3681492952e9e6d9d4d6a49424dc7b62a00452c",
@@ -3436,7 +3454,7 @@
       },
       {
         "notice_id": "a307326",
-        "suggested_slot": "2026-12-07T12:00:00+09:00",
+        "suggested_slot": "2026-12-07T16:00:00+09:00",
         "draft_text": "KDI국제정책대학원 채용 공고를 확인해 보세요.\n\n모집 공고: [KDI국제정책대학원] 2026년 제12차 인턴 직원 채용 공고(교육행정)\n고용형태: 비정규직\n접수 마감: 2026-12-08 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326",
         "source_post_sha256": "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0",
@@ -3479,7 +3497,7 @@
       },
       {
         "notice_id": "a307338",
-        "suggested_slot": "2026-12-07T12:00:00+09:00",
+        "suggested_slot": "2026-12-07T16:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 상주적십자병원 비정규직 장애인 고용원(보조원) 모집 공고\n고용형태: 비정규직\n접수 마감: 2026-12-09 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307338",
         "source_post_sha256": "87ade70db57036ad60e28a8694c8bcbab166db0d2a49c358dd953ffb642d0403",
@@ -3522,7 +3540,7 @@
       },
       {
         "notice_id": "a307593",
-        "suggested_slot": "2026-12-07T16:00:00+09:00",
+        "suggested_slot": "2026-12-07T20:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [광주보훈병원] 응급실 전담의, 전문의(외과) 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-10 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307593",
         "source_post_sha256": "8745d5adb0f4a11ae723a23a9118ba4ac075ae3abb4e8ea7a30f818d8695efb1",
@@ -3565,7 +3583,7 @@
       },
       {
         "notice_id": "a307848",
-        "suggested_slot": "2026-12-07T16:00:00+09:00",
+        "suggested_slot": "2026-12-07T20:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [광주보훈병원] 계약직 보건직(방사선사), 기능직(간호조무사) 직원 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-14 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307848",
         "source_post_sha256": "b78ea9be1c9397d0edc36bdb3d77903b07020c998990e0dbf0826ae2bf1381c7",
@@ -3608,7 +3626,7 @@
       },
       {
         "notice_id": "a307849",
-        "suggested_slot": "2026-12-07T16:00:00+09:00",
+        "suggested_slot": "2026-12-07T20:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [광주보훈병원] 계약직 업무지원직(고객지원_간병지원) 직원 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-14 10:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307849",
         "source_post_sha256": "125e1ff2e4c303e4f9cd0f31e24606d0bcaf1a49f01438972af56ea6bc6ddc6e",
@@ -3651,7 +3669,7 @@
       },
       {
         "notice_id": "a307614",
-        "suggested_slot": "2026-12-07T20:00:00+09:00",
+        "suggested_slot": "2026-12-08T08:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: [전북혈액원] 비정규직 초단시간 근로자(임상병리사) 채용공고(4차)\n고용형태: 비정규직\n접수 마감: 2026-12-15 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307614",
         "source_post_sha256": "b37bd1f08a6b312510344d0d5b0d09834996fdd1773ac5b7751faf55f6800fd4",
@@ -3694,7 +3712,7 @@
       },
       {
         "notice_id": "a307575",
-        "suggested_slot": "2026-12-07T20:00:00+09:00",
+        "suggested_slot": "2026-12-08T08:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 서울적십자병원 휴직대체 약사 신규채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307575",
         "source_post_sha256": "5f194b07d163d509f7844dada5792eb83efd3ba9a367811097f209eb6ab0bce4",
@@ -3737,7 +3755,7 @@
       },
       {
         "notice_id": "a307576",
-        "suggested_slot": "2026-12-07T20:00:00+09:00",
+        "suggested_slot": "2026-12-08T08:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 서울적십자병원 계약직 기능직(장애인제한경쟁) 신규채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307576",
         "source_post_sha256": "a44a15051e0a867575b4b0c29b5f3916f520a7cc7310885b6520ebe83e9c0cc1",
@@ -3780,7 +3798,7 @@
       },
       {
         "notice_id": "a307578",
-        "suggested_slot": "2026-12-08T08:00:00+09:00",
+        "suggested_slot": "2026-12-08T12:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 서울적십자병원 휴직대체 간호사(보험심사실) 신규채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-16 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307578",
         "source_post_sha256": "1764ea601bb47dd0354726fd60f486c9dff8698d00b8c3e50cbfde636de7f56b",
@@ -3823,7 +3841,7 @@
       },
       {
         "notice_id": "a307679",
-        "suggested_slot": "2026-12-08T08:00:00+09:00",
+        "suggested_slot": "2026-12-08T12:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 대전세종충남혈액원 비정규직 육아휴직 대체 임상병리사 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-17 09:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307679",
         "source_post_sha256": "b91a0d7955d490bb670ab622e606392e4ce206b81eea2e0024b82389e963a479",
@@ -3866,7 +3884,7 @@
       },
       {
         "notice_id": "a307681",
-        "suggested_slot": "2026-12-08T08:00:00+09:00",
+        "suggested_slot": "2026-12-08T12:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 대전세종충남혈액원 비정규직 초단시간 간호사 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-17 09:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307681",
         "source_post_sha256": "0e9e7f7ead4cd4bbbb57c38bc937af61301101d9a783e1a388c0aeeefecec493",
@@ -3974,6 +3992,14 @@
         "suggested_slot": null
       },
       {
+        "notice_id": "a307410",
+        "status": "unreviewed",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+        "source_post_sha256": "c9a656d5b3303cd1126e5995c39b162432eef420be6c5e18cc858ef64a9f850d",
+        "source_detail_sha256": "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
+        "suggested_slot": null
+      },
+      {
         "notice_id": "a307471",
         "status": "unreviewed",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307471",
@@ -4000,24 +4026,24 @@
     ],
     "slot_coverage": {
       "requested_slots": [
-        "2026-12-06T12:00:00+09:00",
         "2026-12-06T16:00:00+09:00",
         "2026-12-06T20:00:00+09:00",
         "2026-12-07T08:00:00+09:00",
         "2026-12-07T12:00:00+09:00",
         "2026-12-07T16:00:00+09:00",
         "2026-12-07T20:00:00+09:00",
-        "2026-12-08T08:00:00+09:00"
+        "2026-12-08T08:00:00+09:00",
+        "2026-12-08T12:00:00+09:00"
       ],
       "draft_slots": [
-        "2026-12-06T12:00:00+09:00",
         "2026-12-06T16:00:00+09:00",
         "2026-12-06T20:00:00+09:00",
         "2026-12-07T08:00:00+09:00",
         "2026-12-07T12:00:00+09:00",
         "2026-12-07T16:00:00+09:00",
         "2026-12-07T20:00:00+09:00",
-        "2026-12-08T08:00:00+09:00"
+        "2026-12-08T08:00:00+09:00",
+        "2026-12-08T12:00:00+09:00"
       ],
       "no_draft_slots": [],
       "approved_slots": [],
@@ -4033,7 +4059,7 @@
     "records": [
       {
         "notice_id": "a307853",
-        "suggested_slot": "2026-12-06T12:00:00+09:00",
+        "suggested_slot": "2026-12-06T16:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307853",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -4044,7 +4070,7 @@
           "sha256": "ddc5764714af6ffc25261624a3965085f527dc8e98338f5c8c836a1a5ff9f459",
           "size_bytes": 12371,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:04.340864+09:00",
+          "checked_at": "2026-12-06T12:30:28.489252+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4056,7 +4082,7 @@
       },
       {
         "notice_id": "a307577",
-        "suggested_slot": "2026-12-06T12:00:00+09:00",
+        "suggested_slot": "2026-12-06T16:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307577",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -4067,7 +4093,7 @@
           "sha256": "dd77de12d58bd86cf4033a2fe7946aca8b783d979712d15dd32821e1971f6989",
           "size_bytes": 11909,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:03.850623+09:00",
+          "checked_at": "2026-12-06T12:30:28.646987+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4080,7 +4106,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307577",
           "source_sha256": "dd77de12d58bd86cf4033a2fe7946aca8b783d979712d15dd32821e1971f6989",
-          "checked_at": "2026-12-06T08:19:03.850623+09:00",
+          "checked_at": "2026-12-06T12:30:28.646987+09:00",
           "notice_id": "a307577",
           "organization": "대한적십자사",
           "notice_title": "서울적십자병원 정규직 간호조무사 신규채용 공고",
@@ -4103,7 +4129,7 @@
       },
       {
         "notice_id": "a307580",
-        "suggested_slot": "2026-12-06T12:00:00+09:00",
+        "suggested_slot": "2026-12-06T16:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307580",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -4114,7 +4140,7 @@
           "sha256": "4888937a2ad06ff660de52ac09aa831d642dbac188d7a9af82fcd0b0eef3c2ed",
           "size_bytes": 12167,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:03.956755+09:00",
+          "checked_at": "2026-12-06T12:30:28.694962+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4127,7 +4153,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307580",
           "source_sha256": "4888937a2ad06ff660de52ac09aa831d642dbac188d7a9af82fcd0b0eef3c2ed",
-          "checked_at": "2026-12-06T08:19:03.956755+09:00",
+          "checked_at": "2026-12-06T12:30:28.694962+09:00",
           "notice_id": "a307580",
           "organization": "대한적십자사",
           "notice_title": "서울적십자병원 정규직 간호사(보험심사실) 신규채용 공고",
@@ -4150,7 +4176,7 @@
       },
       {
         "notice_id": "a307361",
-        "suggested_slot": "2026-12-06T16:00:00+09:00",
+        "suggested_slot": "2026-12-06T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -4161,7 +4187,7 @@
           "sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
           "size_bytes": 12873,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:04.520085+09:00",
+          "checked_at": "2026-12-06T12:30:28.620631+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4174,7 +4200,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307361",
           "source_sha256": "91764478da7d99369ea6c63fb946cd6d866659511abda4a5f64a3aebb39c8d6d",
-          "checked_at": "2026-12-06T08:19:04.520085+09:00",
+          "checked_at": "2026-12-06T12:30:28.620631+09:00",
           "notice_id": "a307361",
           "organization": "한국농어촌공사",
           "notice_title": "한국농어촌공사 금강사업단 공무직(청소원) 일반공개경쟁 채용 공고",
@@ -4197,7 +4223,7 @@
       },
       {
         "notice_id": "a307508",
-        "suggested_slot": "2026-12-06T16:00:00+09:00",
+        "suggested_slot": "2026-12-06T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307508",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -4208,34 +4234,11 @@
           "sha256": "5f77aa29dce46cfb4375855cad09e2920622b9cbadfb78947062235d26b53ebf",
           "size_bytes": 13240,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:06.920438+09:00",
+          "checked_at": "2026-12-06T12:30:30.324463+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
           "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 [광주보훈병원] 정규직-무기계약직 업무지원직(급식_취사원) - 보훈특별채용 공고 2026.11.26 / 진행중 공공기관 채용정보 기관명 한국보훈복지의료공단 표준직무(NCS) 보건.의료 고용형태 무기계약직 학력정보 학력무관 채용구분 신입+경력 근무지 전남광주 근무분야 기타(업무지원직) 채용인원 1 우대조건 취업지원대상자, 장애인 공고기간 26.11.26 ~ 26.12.14 응시자격 * 업무지원직(급식_취사원) - (1) (필수) 광주지방보훈청으로부터 추천을 받은 자 * 광주지방보훈청 미추천자 지원 시 채용 대상 제외로 부적격 처리 (필수) 교대근무(주말 및 휴일근무) 가능자 (우대) 취사 업무 경험자 (필수) 공단 인사규정 제18조(결격사유 및 임용취소)에 해당되지 않는 자 (필수) 공단 업무지원직 인사관리 시행세칙 제13조(정년)에 따른 정년(60세)을 초과하지 않는 자 결격사유 ① 다음 각 호의 어느 하나에 해당하는 사람은 직원에 임용될 수 없다 1. 피성년후견인 2. 파산선고를 받은 자로서 복권되지 아니한 사람 3. 금고 이상의 형을 받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날부터 5년이 지나지 아니한 사람 4. 금고 이상의 형의 집행유예를 선고받고 그 유예기간이 끝난 날부터 2년이 지나지 아니한 사람 5. 금고 이상의 형의 선고유예를 받은 경우에 그 선고유예 기간 중에 있는 사람 6. 법원의 판결 또는 다른 법률에 의하여 자격이 상실 또는 정지된 사람 6의2. 직무와 관련하여「형법」제355조 및 제356조에 규정된 죄를 범한 자로서 300만원 이상의 벌금형을 선고받고 그 형이 확정된 후 2년이 지나지 아니한 자 6의3. 다음 각 목의 어느 하나에 해당하는 죄를 범한 사람으로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 사람 가. 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 나. 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제74조제1항제2호 및 제3호에 규정된 죄 다. 「스토킹범죄의 처벌 등에 관한 법률」 제2조제2호에 따른 스토킹범죄 6의4. 미성년자에 대한 다음 각 목의 어느 하나에 해당하는 죄를 저질러 파면·해임되거나 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 사람(집행유예를 선고받은 후 그 집행유예기간이 경과한 사람을 포함한다) 가.「성폭력범죄의 처벌 등에 관한 특례법」제2조에 따른 성폭력범죄 나.「아동·청소년의 성보호에 관한 법률」제2조제2호에 따른 아동·청소년대상 성범죄 7. 징계에 의하여 파면의 처분을 받은 때로부터 5년을 경과하지 아니한 사람 8. 징계에 의하여 해임의 처분을 받은 때로부터 3년을 경과하지 아니한 사람 9. 병역법에 의한 병역기피자 10. 신체검사 결과 감염성 질환 또는 육체적·정신적 장애로 인하여 정상적인 업무수행이 곤란하다고 인정된 사람 11.「부패방지 및 국민권익위원회 설치와 운영에 관한 법률」제82조(비위면직자 등의 취업제한)에 해당하는 사람 12. 공단 또는 다른 공공기관에서 부정한 방법으로 채용된 사실이 적발되어 채용이 취소된 이후 5년을 경과하지 않은 사람 13. 「노인복지법」 제39조의17(노인관련기관의 취업제한 등), 「장애인복지법」 제59조의3(장애인관련기관에의 취업제한 등), 「아동ㆍ청소년의 성보호에 관한 법률」 제56조(아동ㆍ청소년 관련기관등에의 취업제한 등) 또는 「아동복지법」 제29조의3(아동관련기관의 취업제한 등)에 해당하는 사람 ② 임원 및 직원이 다음 각 호중 어느 하나에 해당되는 경우에는 적발 즉시 채용을 취소한다. 1. 채용과정에서 청탁 등 채용비위가 발생한 경우 2. 임직원의(퇴직자 포함) 가족과 친척을 부당하게 채용한 경우 전형절차/방법 1. 지원서 제출처 및 접수기간 - 지원서 접수: 2026.12.04.(금) ~ 2026.12.14.(월) 10:00까지 - 지원방법: 채용지원사이트를 통한 온라인 접수 2. 서류심사 : 자격요건 충족자 선발 3. 면접시험 - 블라인드 면접방식 ※ 면접시험 과락 기준 : 면접시험 원점수 평균 점수가 총점의 60% 미만을 득한 경우 4. 최종합격자 결정 * 면접시험(100점 만점 기준) 60점 이상자 중 고득점 순(가점포함) * 적격자가 없을 경우 채용하지 않을 수 있음 ※ 전형일정 등 보다 자세한 사항은 첨부파일의 채용공고문을 참조 우대내용 - 「국가유공자 등 예우 및 지원에 관한 법률」 등에 따른 취업지원대상자 - 「장애인 고용촉진 및 직업재활법」 제2조 및 시행령 제3조에 따른 장애인 ※ 자세한 사항은 첨부파일의 채용공고문을 참조 전형단계별 채용정보 업무지원직(급식_취사원) (1) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 정규직-무기계약직 업무지원직(급식_취사원) - 보훈특별채용 공고문.pdf 입사지원서 입사지원서.pdf 직무기술서 직무기술서(업무지원직 - 급식).hwp 기타 첨부파일 미첨부 사유 원문 URL https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=191704 클립보드에 주소가 복사 되었습니다."
-        },
-        "text_requires_independent_review": true,
-        "notice_body_has_text": true,
-        "draft_text_has_notice": true
-      },
-      {
-        "notice_id": "a307828",
-        "suggested_slot": "2026-12-06T16:00:00+09:00",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307828",
-        "evidence_status": "bytes_fetched_for_review",
-        "semantic_review": "required",
-        "publisher_validate_entry": "not_run",
-        "source": {
-          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307828",
-          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307828",
-          "sha256": "5da4d96aeef3336d0b2364dff7cab09a9adf176c85cdb09b71ede3a671b279fb",
-          "size_bytes": 10090,
-          "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:06.519552+09:00",
-          "pdf_magic_valid": false,
-          "text_available": true,
-          "official_page_title": "잡알리오",
-          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 한전KPS(주) 고리2사업처 '26년도 단기노무원 통합 4차 채용공고 2026.12.04 / 진행중 공공기관 채용정보 기관명 한전KPS(주) 표준직무(NCS) 환경.에너지.안전 고용형태 비정규직 학력정보 학력무관 채용구분 신입+경력 근무지 부산 근무분야 계약직 채용인원 10 우대조건 1. 보훈대상자: 각 전형단계별 가점부여: 만점의 5%~10%, 2. 장애인: 각 전형단계별 가점부여: 만점의 10% 공고기간 26.12.04 ~ 26.12.08 응시자격 1) 채용예정일 즉시 근무 가능한 자 2) 채용결격사유에 해당되지 아니한 자 결격사유 1) 신체검사결과 부적격으로 판정된 자 2) 채용구비서류에 허위사실이 발견된 자 3) 기타 채용기준상 부적격으로 판정된 자 4) 한수원 출입관리지침에 의거 출입제한사유에 해당하는 자 5) 신원조회 결과 출입 제한사유에 해당하는 자 (채용 후 신원조회 결과 출입제한사유 발생 시 채용 취소 할 수 있음) 6) 당사 인사규정 제9조(채용결격사유)에 해당하는 자(붙임5 참조) 전형절차/방법 1. 서류접수->서류전형->신체검사 & 최종합격자 발표 2. 입사지원서 접수: 2026. 12. 4.(금) ~ 2026. 12. 8.(화) 18:00 - 담당자 이메일 접수: biz01000358@kps.co.kr - 우편접수: 부산광역시 기장군 장안읍 길천길 96-1, 한전KPS(주) 고리2사업처 엔지니어링부 3. 제출서류: 공고문 필히 확인 - 입사지원 시: 입사지원서, 개인정보 동의서 - 서류전형 합격 시: 보훈대상확인서, 장애인증명서(해당자에 한함) 우대내용 1. 보훈대상자: 각 전형단계별 가점부여: 만점의 5%~10% 2. 장애인: 각 전형단계별 가점부여: 만점의 10% 전형단계별 채용정보 3호기 OH공사 정비보조(2차측) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 4호기 OH공사 정비보조(2차측) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 고리2사업처 2026년 단기노무원 통합 4차 채용계획 알리오 게시 채용공고문.hwpx 입사지원서 입사지원서 및 개인정보 동의서.hwpx 직무기술서 채용직무별 직무기술서.hwpx 기타 첨부파일 미첨부 사유 원문 URL http://www.kps.co.kr 클립보드에 주소가 복사 되었습니다."
         },
         "text_requires_independent_review": true,
         "notice_body_has_text": true,
@@ -4254,7 +4257,7 @@
           "sha256": "2a5d9df1a6ea023d01e110044ad3598e2f5d96813a5fefff567a772da28763e7",
           "size_bytes": 18863,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:06.936824+09:00",
+          "checked_at": "2026-12-06T12:30:30.074672+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4271,6 +4274,47 @@
         }
       },
       {
+        "notice_id": "a307410",
+        "suggested_slot": null,
+        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+        "evidence_status": "bytes_fetched_for_review",
+        "semantic_review": "required",
+        "publisher_validate_entry": "not_run",
+        "source": {
+          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307410",
+          "sha256": "c51af7d90921455d537d34ab0950dd0c2383e8f0dcd244c6ab111f19a51068fa",
+          "size_bytes": 13080,
+          "content_type": "text/html;charset=utf-8",
+          "checked_at": "2026-12-06T12:30:30.316281+09:00",
+          "pdf_magic_valid": false,
+          "text_available": true,
+          "official_page_title": "잡알리오",
+          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 [태백산] 2027년 태백산 국립공원지킴이(녹색순찰대) 모집 공고 2026.11.25 / 진행중 공공기관 채용정보 기관명 국립공원공단 표준직무(NCS) 경비.청소,건설 고용형태 비정규직 학력정보 학력무관 채용구분 신입+경력 근무지 강원,경북 근무분야 계약직 채용인원 6 우대조건 국립공원 지역주민, 관련분야 경력자, 취업지원대상자, 봉사활동 실적 보유자, 취업취약계층 공고기간 26.11.25 ~ 26.12.07 응시자격 - 학력·전공, 나이 제한 없음(만18세이상) - 공단 인사규정 제18조(결격사유)에 해당하지 않는 자 - 소득·자산 기준초과자는 참여 제한(세부사항 공고문 참조) - 직접일자리사업 반복 및 중복 참여자는 참여 제한(세부사항 공고문 참조) 결격사유 1. 피성년후견인 2. 파산선고를 받고 복권되지 아니한 사람 3. 금고 이상의 실형을 선고받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날부터 5년이 지나지 아니한 사람 4. 금고 이상의 형의 집행유예를 선고받고 그 유예기간이 끝난 날부터 2년이 지나지 아니한 사람 5. 금고 이상의 형의 선고유예를 받은 경우에 그 선고유예 기간 중에 있는 사람 6. 법원의 판결 또는 다른 법률에 따라 자격이 상실되거나 정지된 사람 7. 공직자로 재직기간 중 직무와 관련하여 「형법」 제355조 및 제356조에 규정된 죄를 범한 사람으로서 300만원 이상의 벌금형을 선고받고 그 형이 확정된 후 2년이 지나지 아니한 사람 8. 다음 각 목의 어느 하나에 해당하는 죄를 범한 사람으로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 사람 가.「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 나.「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제74조제1항제2호 및 제3호에 규정된 죄 다.「스토킹범죄의 처벌 등에 관한 법률」 제2조제2호에 따른 스토킹범죄 9. 미성년자에 대한 다음 각 목의 어느 하나에 해당하는 죄를 저질러 파면ㆍ해임되거나 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 사람(집행유예를 선고받은 후 그 집행유예기간이 경과한 사람을 포함한다) 가.「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 나.「아동ㆍ청소년의 성보호에 관한 법률」 제2조제2호에 따른 아동ㆍ청소년대상 성범죄 10. 징계로 파면처분을 받은 때부터 5년이 지나지 아니한 사람 11. 징계로 해임처분을 받은 때부터 3년이 지나지 아니한 사람 12. 공공기관에서 부정한 방법으로 채용된 사실이 적발되어 임용 취소된 때부터 5년이 경과하지 않은 사람 13. 15세 미만인 사람(「초ㆍ중등교육법」에 따른 중학교에 재학 중인 18세 미만인 사람을 포함한다) 중 고용노동부장관이 발급한 취직인허증을 지니지 않은 사람 14. 「병역법」 제76조제1항 각 호의 어느 하나에 해당하는 사람 15. 공직자로 재직 중 직무와 관련된 부패행위로 당연퇴직, 파면 또는 해임된 후 5년이 지나지 아니한 사람 16. 공직자였던 사람으로서 재직 중 직무와 관련된 부패행위로 벌금 300만원 이상의 형을 선고받고 그 형이 확정된(집행유예를 선고받은 후 그 집행유예기간이 경과한 경우를 포함한다) 후 5년이 지나지 아니한 사람 전형절차/방법 □ 서류전형 - 서류심사 기준에 의거 고득점자 순, 채용 예정인원의 3배수 선발 - 동점자 처리기준: 전원 합격 후 면접전형 진행 □ 면접전형 및 최종합격자 선발 - 면접평가기준: 직업기초역량(40%), 직무수행역량(60%), 가감점※ 과락기준 운영 - 최종합격자 선발: 서류(40%), 면접(60%), 합산 결과 최고득점자 순 선발 - 동점자 처리 기준: 취업지원대상자(보훈자) > 취업취약계층 > 면접점수 > 서류점수 ※ 직접일자리사업 참여 경험자는 후순위 선발(공고문 참고) 우대내용 - 국립공원 지역주민 - 관련분야 경력자, 취업지원대상자(전형별 5%, 10%) - 봉사활동 실적 보유자(3년 이내의 경력에 한해, 국가·공공기관 1365포털·VMS 발급에 한해 인정) - 취업취약계층(세부사항 공고문 참조) 전형단계별 채용정보 국립공원지킴이(녹색순찰대) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 채용공고문.pdf 입사지원서 첨부 1. 참여신청서(개인정보동의서 포함).hwpx 직무기술서 첨부 4. NCS 직무 설명자료.hwp 기타 첨부파일 첨부 2. 경력증명서.hwpx 첨부 3. (필수확인) 반복참여 제한 안내문 등.hwpx 미첨부 사유 원문 URL https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098 클립보드에 주소가 복사 되었습니다."
+        },
+        "text_requires_independent_review": true,
+        "notice_body_has_text": true,
+        "draft_text_has_notice": false,
+        "handoff_corroboration": {
+          "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
+          "status": "bytes_fetched_for_review",
+          "correction_absence_verified": false,
+          "source": {
+            "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
+            "final_url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
+            "sha256": "b4d673250c4c62057107d6968b39cb816e677af31636c27d75f65b1f1863f671",
+            "size_bytes": 76339,
+            "content_type": "text/html; charset=utf-8",
+            "checked_at": "2026-12-06T12:30:32.004443+09:00",
+            "pdf_magic_valid": false,
+            "text_available": true,
+            "official_page_title": "전체<채용공고<행정정보<행정·민원<국립공원공단",
+            "visible_text_excerpt": "전체<채용공고<행정정보<행정·민원<국립공원공단 바로가기 서비스 본문 바로가기 주메뉴 바로가기 로그인 회원가입 사이트맵 English Japanese Chinese 게시물검색 통합검색 국립공원탐방 국민의 삶과 함께하는 국립공원 국립공원탐방 국립공원 소개 국립공원 소개 국립공원문화 국립공원 가야산국립공원 경주국립공원 계룡산국립공원 금정산국립공원 내장산국립공원 다도해해상국립공원 덕유산국립공원 무등산국립공원 변산반도국립공원 북한산국립공원 설악산국립공원 소백산국립공원 속리산국립공원 오대산국립공원 월악산국립공원 월출산국립공원 주왕산국립공원 지리산국립공원 치악산국립공원 태백산국립공원 태안해안국립공원 팔공산국립공원 한려해상국립공원 한라산국립공원 안전한 탐방 안전정보 국립공원 날씨 통제정보 입산시간지정제 안전신고 아름다운 길 무장애 탐방로 북한산 둘레길 태안해변길 바다백리길 국립공원 지도 탐방로 통합검색 국립공원예약 국민의 삶과 함께하는 국립공원 국립공원예약 시설탐방예약 자원봉사 안전가이드 예약 암(빙)벽 등반 이용 신청 홍보미디어센터 국민의 삶과 함께하는 국립공원 홍보미디어센터 뉴스·공지 공지사항 공원별 알림 탐방소식모음 보도·설명 자료 기고/컬럼 사진자료 국립공원사진전 경관사진 기록사진 생생포토 영상자료 국립공원TV 실시간영상 소통누리망(SNS) 인스타그램 페이스북 네이버블로그 카카오스토리 국립공원 쇼핑 국립공원 굿즈 자료관 안내자료 연구자료 발간자료 서화자료 통계자료 국립공원 역사 아카이브 국립공원 탐방 아카이브 앱서비스 국립공원 탐방알리미 국립공원자원 국민의 삶과 함께하는 국립공원 국립공원자원 new! 비대면 해양생태계! 생태계복원 반달가슴곰 산양 여우 식물 훼손지 복원 자원보전 국립공원깃대종 멸종위기야생생물관리 특별보호구역지정관리 핵심지역 사유지 매수 백두대간 관리 수생태계 관리 생태계교란 생물 관리 로드킬 관리 문화자원 관리 해양자원 관리 조사연구 자연자원 조사 조류 연구 해양 연구 갯벌·사구(연안습지) 연구 생태계 건강성 평가 연구자료 국립공원 멀티미디어북 행정·민원 국민의 삶과 함께하는 국립공원 행정·민원 경영공시 행정정보 채용공고 합격자발표 친인척 채용인원 공개 입찰공고 계약정보공개 수의계약 공개 민원정보 민원신청(국민신문고) 자주하는질문 토지매수청구 행위허가·신고 법령정보 법령/규정 규정개정예고 책임경영 윤리경영 인권경영 안전보건경영 탐방서비스 헌장 공공데이터 개방 사회공헌 사업실명제 정보공개 정보공개안내 정보공개청구 사전정보공표 정보목록 비공개세부기준 국민소통 국민의 삶과 함께하는 국립공원 국민소통 국민참여 이벤트 고객의 소리 VOC개선리포트 자주하는 질문 칭찬합시다 불법행위 국민신고방 혁신제안 기업성장응답센터 사회적가치, 혁신 우수사례 클린신고센터 공익신고 소극행정신고 갑질신고 청탁금지법 위반신고 사이버감사실 예산낭비신고 갑질행위 공개 기관소개 국민의 삶과 함께하는 국립공원 기관소개 이사장 소개 경영방침 인사말/약력 주요활동 이사장과의 대화 역대 이사장 기관정보 일반현황 경영목표 연혁 홍보대사 수상실적 상징소개 ESG 경영 조직·직원안내 조직 및 기능 부서별 직원안내 찾아오시는 길 다음 세대에 물려줄 아름다운 유산, 국립공원. 우리는 자연을 보전하여 건강하고 행복한 미래를 열어 갑니다. 행정·민원 경영공시 행정정보 채용공고 합격자발표 친인척 채용인원 공개 입찰공고 계약정보공개 수의계약 공개 민원정보 민원신청(국민신문고) 자주하는질문 토지매수청구 행위허가·신고 법령정보 법령/규정 규정개정예고 책임경영 윤리경영 인권경영 안전보건경영 탐방서비스 헌장 공공데이터 개방 사회공헌 사업실명제 정보공개 정보공개안내 정보공개청구 사전정보공표 정보목록 비공개세부기준 Home 국립공원공단 행정·민원 행정정보 채용공고 채용공고 채용공고 게시글 상세보기 [태백산] 2027년 태백산 국립공원지킴이(녹색순찰대) 모집 공고 공원명 태백산 등록일 2026.11.25 작성자 태백산국립공원사무소 조회수 936 구분 비정규직 기간 20261125 ~ 20261207 진행현황 진행중 첨부파일 채용공고문.pdf 첨부 1. 참여신청서(개인정보동의서 포함).hwpx 첨부 2. 경력증명서.hwpx 첨부 3. (필수확인) 반복참여 제한 안내문 등.hwpx 첨부 4. NCS 직무 설명자료.hwp 채용공고 목록 구분 공원명 제목 조회수 진행현황 9312 내장산생태탐방원 [내장산생태탐방원] 2027년 내장산생태탐방원 국립공원지킴이 모집 공고 253 9311 국립공원연구원 [국립공원연구원] 2027년 국립공원연구원 국립공원지킴이 모집 공고 354 9310 변산반도생태탐방원 [변산반도생태탐방원] 2027년 변산반도생태탐방원 국립공원지킴이 채용 175 9309 한려해상생태탐방원 [한려해상생태탐방원] 2027년 한려해상생태탐방원 국립공원지킴이 채용 308 9308 설악산 [설악산] 설악산국립공원 기간제 직원[탐방해설, 환경관리] 채용 공고 581 9307 월출산 [월출산] 2027년 월출산국립공원사무소 기간제(수익시설) 직원 채용 공고 317 9306 소백산생태탐방원 [소백산생태탐방원] 2027년 소백산생태탐방원 국립공원지킴이(녹색순찰대) 채용 공고 249 9305 무등산 [무등산동부] 2027년 무등산동부사무소 국립공원지킴이(녹색순찰대) 채용 601 9304 지리산생태탐방원 [지리산생태탐방원] 2027년 지리산생태탐방원 국립공원지킴이 모집 공고 512 9303 태안해안 [태안] 2027년 태안해안 국립공원지킴이 모집 공고 533 평가하기 매우만족 만족 보통 불만 매우불만 공단소개 이용안내 개인정보 처리방침 저작권정책 이메일주소 무단수집거부 누리집 개선 제안 찾아오시는길 26466 강원특별자치도 원주시 혁신로 22(반곡동) 국립공원공단 사업자등록번호 : 211-82-06541 대표전화(일반문의) : 033-769-9300 고객센터(예약문의) : 1670-9201 팩스번호 : 033-769-9419 Copyright © Korea National Park Service. All Rights Reserved. 나눔고딕 글꼴 에 최적화되어 있습니다. 국립공원 누리집 개별 공원 누리집 가야산국립공원 경주국립공원 계룡산국립공원 금"
+          },
+          "semantic_review": "required"
+        }
+      },
+      {
         "notice_id": "a307471",
         "suggested_slot": null,
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307471",
@@ -4283,7 +4327,7 @@
           "sha256": "de955a6be8fcdceb0248241deb49fb3a90b9beddafe51fc159ee8d01358cc4ba",
           "size_bytes": 11090,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-06T08:19:06.261996+09:00",
+          "checked_at": "2026-12-06T12:30:29.952683+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -4302,7 +4346,7 @@
             "sha256": "67fd6765ef3de35ea2ae6015e6ee877e0ba23a8b69a75d2447eb0227bcc05062",
             "size_bytes": 24692,
             "content_type": "text/html;charset=utf-8",
-            "checked_at": "2026-12-06T08:19:08.056999+09:00",
+            "checked_at": "2026-12-06T12:30:31.291658+09:00",
             "pdf_magic_valid": false,
             "text_available": true,
             "official_page_title": "공공기관 채용정보시스템",
@@ -4322,11 +4366,6 @@
   "publication_audit": {
     "slots": [
       {
-        "scheduled_at": "2026-12-04T12:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
-      {
         "scheduled_at": "2026-12-04T16:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
@@ -4353,6 +4392,11 @@
       },
       {
         "scheduled_at": "2026-12-05T20:00:00+09:00",
+        "post_ids": [],
+        "status": "missing_receipt"
+      },
+      {
+        "scheduled_at": "2026-12-06T08:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
       }
@@ -4363,11 +4407,6 @@
     "live_meta_verification_performed": false,
     "needs_attention": [
       {
-        "scheduled_at": "2026-12-04T12:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
-      {
         "scheduled_at": "2026-12-04T16:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
@@ -4396,13 +4435,18 @@
         "scheduled_at": "2026-12-05T20:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
+      },
+      {
+        "scheduled_at": "2026-12-06T08:00:00+09:00",
+        "post_ids": [],
+        "status": "missing_receipt"
       }
     ]
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-12-06T08:20:10.029692+09:00",
-    "window_start": "2026-12-03T23:20:10.029692+00:00",
+    "checked_at": "2026-12-06T12:31:33.311689+09:00",
+    "window_start": "2026-12-04T03:31:33.311689+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
