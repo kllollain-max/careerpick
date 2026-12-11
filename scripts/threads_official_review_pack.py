@@ -112,6 +112,19 @@ CANONICAL_REVIEW_ANNEXES = {
 # evidence for correction review, never confirmation that every other board
 # contains no amendment, and never automatic editorial approval.
 CANONICAL_REVIEW_BOARDS = {
+    # Exact employer board for current single-unit ALIO matches; review only.
+    "a307577": {
+        "source_post_sha256": "5e478b2258d13c3aae5a5d40c7a9a6ba777646d72143c4a8819e6dbf905a31f5",
+        "source_detail_sha256": "755bbd9537547fa3bb9a7565a11fdf732b313ef8b6aaed9c9af27c1ba7a63363",
+        "url": "https://www.rch.or.kr/web/rchseoul/bbs/employment",
+        "expected_notice": "서울적십자병원 정규직 간호조무사 신규채용 공고",
+    },
+    "a307580": {
+        "source_post_sha256": "cb2828d690ede263dc263e863dcef86f1c4d34592de692200f54ea9edc87aa99",
+        "source_detail_sha256": "b0215cfbb67321265ba4c86400c88011218c072fa48f279382eae2f561cb208f",
+        "url": "https://www.rch.or.kr/web/rchseoul/bbs/employment",
+        "expected_notice": "서울적십자병원 정규직 간호사(보험심사실) 신규채용 공고",
+    },
     "a307403": {
         "source_post_sha256": "52737d5fccf4d9a8428f948cee6bbc4e1b2697edb8e8720c112630defc9c0491",
         "source_detail_sha256": "35aadd6ae749d7ef97a711e6341d63b03fe9855aabae0b58632ec402b99e61cb",
@@ -148,10 +161,27 @@ HANDOFF_REVIEW_SOURCES = {
         "7433a273a31e98db31d7c42aa6fa1b6b64e7a7a0f7ebcffbf2048b61e42c936e",
         "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
     ),
+    # NRC independently lists this exact KDI internship as ongoing. Review-only.
+    "a307326": (
+        "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0",
+        "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867",
+        "https://www.nrc.re.kr/board.es?act=view&bid=0012&list_no=300904&mid=a12105100000&nPage=1&otp_id=",
+    ),
     "a307471": (
         "e0115ca469b32ff591406dcbf126523254627c224b0a1c6872c480e7222f705a",
         "0b8f78d0c66dad87721b415861f2e766eedfce0f495bfc85881183ed303c9bff",
         "https://job.alio.go.kr/recruitview.do?idx=307471",
+    ),
+    # Exact employer notice pages; ALIO remains the primary structured source.
+    "a307577": (
+        "5e478b2258d13c3aae5a5d40c7a9a6ba777646d72143c4a8819e6dbf905a31f5",
+        "755bbd9537547fa3bb9a7565a11fdf732b313ef8b6aaed9c9af27c1ba7a63363",
+        "https://www.rch.or.kr/web/rchseoul/bbs/employment/5665",
+    ),
+    "a307580": (
+        "cb2828d690ede263dc263e863dcef86f1c4d34592de692200f54ea9edc87aa99",
+        "b0215cfbb67321265ba4c86400c88011218c072fa48f279382eae2f561cb208f",
+        "https://www.rch.or.kr/web/rchseoul/bbs/employment/5667",
     ),
 }
 

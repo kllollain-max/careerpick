@@ -60,7 +60,8 @@ class EvidencePacketTests(unittest.TestCase):
                    "official_url_for_private_review": self.url + "/" + str(i)}
                   for i in range(12)]
         alternatives = []
-        for nid, (post, detail, _) in HANDOFF_REVIEW_SOURCES.items():
+        for nid in ("a307284", "a307410", "a307471"):
+            post, detail, _ = HANDOFF_REVIEW_SOURCES[nid]
             alternatives.append({"notice_id": nid, "status": "unreviewed",
                                  "source_post_sha256": post,
                                  "source_detail_sha256": detail,
@@ -83,6 +84,66 @@ class EvidencePacketTests(unittest.TestCase):
             self.assertEqual(row["publisher_validate_entry"], "not_run")
         self.assertFalse(result["approved_for_queue"])
         self.assertFalse(result["meta_posted"])
+
+    def test_kdi_nrc_exact_corroboration_never_certifies_corrections(self):
+        from scripts.threads_official_review_pack import matching_handoff_source
+        from scripts.threads_reviewed_ingest import official_url_allowed
+        url = "https://www.nrc.re.kr/board.es?act=view&bid=0012&list_no=300904&mid=a12105100000&nPage=1&otp_id="
+        draft = {"notice_id": "a307326", "status": "unreviewed",
+                 "source_post_sha256": "eb64e8bc613f32b531541f719c13826d23765930176c5df341949442e2b840e0",
+                 "source_detail_sha256": "e5460f2b3b5cdf8e2b4f1c5d209c19d51a81435c52741c8a9f52f16842fca867",
+                 "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307326"}
+        self.assertEqual(matching_handoff_source(draft), url)
+        self.assertTrue(official_url_allowed(url))
+        self.assertFalse(official_url_allowed(url.replace("300904", "300905")))
+        self.assertIsNone(matching_handoff_source({**draft, "source_detail_sha256": "0" * 64}))
+        def fetch(target):
+            return {"url": target, "final_url": target, "sha256": "a" * 64,
+                    "visible_text_excerpt": "review evidence only"}
+        result = build_packet({"status": "review_required", "approved_for_queue": False,
+                               "drafts": [draft]}, fetch=fetch)
+        receipt = result["records"][0]["handoff_corroboration"]
+        self.assertEqual(receipt["url"], url)
+        self.assertFalse(receipt["correction_absence_verified"])
+        self.assertFalse(result["approved_for_queue"])
+        self.assertFalse(result["meta_posted"])
+
+    def test_seoul_red_cross_exact_notice_and_board_are_review_only(self):
+        from scripts.threads_official_review_pack import HANDOFF_REVIEW_SOURCES, CANONICAL_REVIEW_BOARDS
+        from scripts.threads_reviewed_ingest import official_url_allowed
+        board_url = "https://www.rch.or.kr/web/rchseoul/bbs/employment"
+        for nid, suffix in (("a307577", "5665"), ("a307580", "5667")):
+            with self.subTest(notice=nid):
+                post, detail, notice_url = HANDOFF_REVIEW_SOURCES[nid]
+                self.assertEqual(notice_url, board_url + "/" + suffix)
+                self.assertTrue(official_url_allowed(notice_url))
+                self.assertTrue(official_url_allowed(board_url))
+                primary = "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=" + nid[1:]
+                draft = {"notice_id": nid, "status": "unreviewed",
+                         "source_post_sha256": post, "source_detail_sha256": detail,
+                         "official_url_for_private_review": primary}
+                called = []
+                def fetch(url):
+                    called.append(url)
+                    return {"url": url, "final_url": url, "sha256": "a" * 64,
+                            "visible_text_excerpt": CANONICAL_REVIEW_BOARDS[nid]["expected_notice"]}
+                bundle = {"status": "review_required", "approved_for_queue": False,
+                          "drafts": [draft]}
+                packet = build_packet(bundle, fetch=fetch)
+                self.assertEqual(called, [primary, notice_url, board_url])
+                row = packet["records"][0]
+                self.assertFalse(row["handoff_corroboration"]["correction_absence_verified"])
+                receipt = row["employer_recruitment_board_receipt"]
+                self.assertTrue(receipt["target_notice_visible"])
+                self.assertFalse(receipt["correction_absence_verified"])
+                self.assertFalse(packet["approved_for_queue"])
+                self.assertFalse(packet["meta_posted"])
+                called.clear()
+                draft["source_detail_sha256"] = "0" * 64
+                stale = build_packet(bundle, fetch=fetch)
+                self.assertEqual(called, [primary])
+                self.assertNotIn("employer_recruitment_board_receipt", stale["records"][0])
+                self.assertNotIn("handoff_corroboration", stale["records"][0])
 
     def test_source_success_still_requires_all_manual_reviews(self):
         verified = {"url": self.url, "final_url": self.url,
