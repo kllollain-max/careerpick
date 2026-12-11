@@ -351,6 +351,16 @@ def main():
                 continue
             try:
                 entry = compile_entry(packet, slot, policy, source, details, history, cards)
+                review = entry["writer"]["review"]
+                if not review["v5"].get("card_visual_review"):
+                    from scripts.threads_runner_card import prepare_runner_card
+                    selected = validate_entry(entry, datetime.fromisoformat(slot), datetime.now(KST),
+                                              history, source, details, policy)
+                    proof = prepare_runner_card(selected["image_job"], ROOT, token)
+                    review["v5"]["card_visual_review"] = proof
+                    review["media_check"] = "passed"
+                    review["pre_publish_checks"].append(
+                        "Deterministic production renderer, 360px raster and exact state asset readback verified; no human visual review claimed")
             except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError) as exc:
                 report["refused"].append({"notice_id": nid, "slot": slot, "reason": str(exc)[:160]})
                 continue
