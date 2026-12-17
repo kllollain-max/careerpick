@@ -153,6 +153,8 @@ def verify_entry(entry, now, history, policy, source, details, *, expected_media
         raise ValueError('EXPECTED_MEDIA_INVALID')
     if media == 'IMAGE':
         from scripts.threads_card_review import verify_reviewed_card
+        from scripts.threads_runner_card import hydrate_runner_card
+        hydrate_runner_card(selected['image_job'], selected['writer_review'], ROOT)
         verify_reviewed_card(selected['image_job'], selected['writer_review'],
                              ROOT, now, verify_pixels=False)
     return selected
@@ -243,9 +245,12 @@ def merge(queue, staged, history, policy, source, details, now, claimed_slots=()
                 raise ValueError('SLOT_ALREADY_STARTED')
             if nid in used:
                 raise ValueError('DUPLICATE_QUEUE_NOTICE')
-            verify_entry(entry, now, history, policy, source, details,
+            selected = verify_entry(entry, now, history, policy, source, details,
                          expected_media=media_for_slot(
                              history, entries, slot, now, policy, source, details))
+            from scripts.threads_runner_card import verify_runner_card_if_present
+            if isinstance(selected, dict):
+                verify_runner_card_if_present(selected.get("image_job"), selected.get("writer_review"), ROOT, now)
         except (ValueError, KeyError, TypeError, RuntimeError) as exc:
             refused.append({'notice_id': nid, 'reason': str(exc)[:140]})
             continue

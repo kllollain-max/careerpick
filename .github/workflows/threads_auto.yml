@@ -85,13 +85,18 @@ jobs:
           PY
       - name: Compile digest-pinned reviewed packets on runner (no approval)
         continue-on-error: true
-        timeout-minutes: 3
+        timeout-minutes: 5
         env:
           THREADS_ACCESS_TOKEN: ''
         run: |
           if ! command -v pdftotext >/dev/null; then
             sudo apt-get update -qq
             sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          python -m pip install 'Pillow>=10,<13'
+          if [ ! -f /usr/share/fonts/truetype/nanum/NanumGothicBold.ttf ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends fonts-nanum
           fi
           python -m scripts.threads_v7_replenish
       - name: Detect exact independently reviewed employer PDF requirement
@@ -304,6 +309,17 @@ jobs:
 
       - name: Read digest-bound verification of unchanged collection snapshots
         run: python scripts/threads_source_verification.py
+
+      - name: Prepare deterministic card dependencies before staged supply validation
+        # The CAS bridge may fully re-render a staged machine-reviewed image.
+        # Install the same dependencies as the replenisher before that gate,
+        # not only after the publisher has already reserved a job.
+        run: |
+          python -m pip install 'Pillow>=10,<13'
+          if [ ! -f /usr/share/fonts/truetype/nanum/NanumGothicBold.ttf ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends fonts-nanum
+          fi
 
       - name: Recover already reviewed staged supply within the existing slot grace
         run: python scripts/threads_queue_bridge.py --apply --output threads-queue-publish-preflight.json
