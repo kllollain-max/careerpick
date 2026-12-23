@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-23T11:57:01.197271+09:00",
-  "run_id": "51232816554",
+  "captured_at": "2026-12-23T18:08:17.525675+09:00",
+  "run_id": "51294064691",
   "source_commit": "58e5fc98ca78233f3a967f5c497abd4f720825a1",
   "status": "independent_review_required",
   "automatic_approval": false,
   "meta_posted": false,
   "preflight": {
-    "time": "2026-12-23T11:56:52.493712+09:00",
+    "time": "2026-12-23T18:08:09.607991+09:00",
     "future_slots": [
-      "2026-12-23T12:00:00+09:00",
-      "2026-12-23T16:00:00+09:00",
       "2026-12-23T20:00:00+09:00",
       "2026-12-24T08:00:00+09:00",
       "2026-12-24T12:00:00+09:00",
       "2026-12-24T16:00:00+09:00",
       "2026-12-24T20:00:00+09:00",
-      "2026-12-25T08:00:00+09:00"
+      "2026-12-25T08:00:00+09:00",
+      "2026-12-25T12:00:00+09:00",
+      "2026-12-25T16:00:00+09:00"
     ],
     "next_media": "IMAGE",
     "promoted": [],
@@ -216,32 +216,31 @@
     "media_forecast_conditional_on_active_slot": false,
     "approved_future_slots": [],
     "missing_slots": [
-      "2026-12-23T12:00:00+09:00",
-      "2026-12-23T16:00:00+09:00",
       "2026-12-23T20:00:00+09:00",
       "2026-12-24T08:00:00+09:00",
       "2026-12-24T12:00:00+09:00",
       "2026-12-24T16:00:00+09:00",
       "2026-12-24T20:00:00+09:00",
-      "2026-12-25T08:00:00+09:00"
+      "2026-12-25T08:00:00+09:00",
+      "2026-12-25T12:00:00+09:00",
+      "2026-12-25T16:00:00+09:00"
     ],
     "next_slot_missing": true,
-    "source_candidate_count": 26,
+    "source_candidate_count": 22,
     "writer_handoff": {
       "status": "review_required",
       "missing_slots": [
-        "2026-12-23T12:00:00+09:00",
-        "2026-12-23T16:00:00+09:00",
         "2026-12-23T20:00:00+09:00",
         "2026-12-24T08:00:00+09:00",
         "2026-12-24T12:00:00+09:00",
         "2026-12-24T16:00:00+09:00",
         "2026-12-24T20:00:00+09:00",
-        "2026-12-25T08:00:00+09:00"
+        "2026-12-25T08:00:00+09:00",
+        "2026-12-25T12:00:00+09:00",
+        "2026-12-25T16:00:00+09:00"
       ],
       "candidate_notice_ids": [
         "a308207",
-        "a307984",
         "a308112",
         "a308214",
         "a308124",
@@ -250,7 +249,6 @@
         "a308221",
         "a308079",
         "a308114",
-        "a307919",
         "a308119",
         "a308059",
         "a308276",
@@ -258,14 +256,12 @@
         "a308003",
         "a308263",
         "a308208",
-        "a308031",
         "a308009",
         "a307990",
         "a308167",
         "a308128",
         "a308265",
-        "a308086",
-        "a307953"
+        "a308086"
       ],
       "candidates": [
         {
@@ -302,42 +298,6 @@
           "review_status": "official_review_required",
           "application_evidence": "서류접수: 2026. 12. 18.(금) ~ 2027. 1. 4.(월) 17:00 까지 우편/방문/이메일 접수",
           "application_source_ref": "alio-detail.json#308207/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-        },
-        {
-          "notice_id": "a307984",
-          "org": "영상물등급위원회",
-          "title": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고",
-          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307984",
-          "employment": "정규직",
-          "recruiting_unit_title": null,
-          "recruiting_unit_count": null,
-          "recruiting_unit_scope": "unit_count_unconfirmed",
-          "selection_review_reasons": [
-            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-          ],
-          "application_period": {
-            "start": "2026-12-10T00:00:00+09:00",
-            "end": "2026-12-23T13:00:00+09:00",
-            "start_date_only": false,
-            "date_only": false,
-            "source_ref": "alio-detail.json#307984/scrnprcdrMthdExpln",
-            "evidence": "서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00"
-          },
-          "source_post_sha256": "d2db4365f6aa4f5f9ad912235366049b678e10637a8cbef68804ea320b9f969b",
-          "source_detail_sha256": "9545fa27e80b699aee9088e7bbf0ec02f6749c7d8ab17a32b639e9256cb734b4",
-          "official_detail_fields_for_review": {
-            "aplyQlfcCn": "1. 성별, 연령: 제한 없음\r\n  - 단, 남자의 경우, 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n  - 단, 위원회 「인사규정」 제50조(정년)에 의거 만 60세 이상자는 지원할 수 없음\r\n2. 최종합격 후 바로 근무가 가능한 자 (입사예정일: 2027. 1. 29.(금))\r\n3. 위원회 「인사규정」 제20조 각 호의 임용결격사유에 해당하지 아니한 자 \r\n4. 「국가공무원법」 제33조 각 호의 임용결격사유에 해당하지 아니한 자",
-            "hireTypeNmLst": "정규직",
-            "prefCn": "□ 우대사항(정규직-일반행정 분야 서류전형 정량평가)\r\n- 공인외국어성적 기준 점수 이상인 자(기준 시험 및 점수에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가)\r\n* 해당 공인어학시험 중 2025. 1. 26. 이후 응시하고 원서접수 마감일 이전까지 발표된 정기시험 성적에 한하여 인정함. 단, 2022. 1. 1. 이후 응시하고 인사혁신처 통합채용포털(career.gosi.kr)에 사전 등록하여 원서접수 마감일 기준 정부24에서 사전등록 어학성적 확인서 발급이 가능한 경우도 추가로 인정함.\r\n※ 특별시험 및 국외 취득 성적, 유효기간 경과 등으로 추후 합격자 검증 시 해당 시험 주관사(또는 인사혁신처)에서 진위여부 확인이 불가능한 공인어학시험 성적은 인정하지 않음.\r\n- 전산·회계 관련 자격증 보유자(자격증 유형에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가)\r\n* 자격증 취득일자가 원서접수 마감일 이내인 경우만 인정(등록/자격번호부여 완료된 자격증을 의미하며, 취득예정 또는 유효기간 경과 자격 불인정\r\n\r\n□ 가점사항\r\n1. 취업지원대상자(보훈) (가점 적용 해당 시, 각 전형단계별 만점의 5~10% 가점)\r\n2. 장애인 (서류전형 만점의 10% 가점)\r\n3. 경력단절여성 (서류전형 만점의 3% 가점)\r\n4. 이전 지역인재 (서류전형 만점의 3% 가점)\r\n* 원서접수 마감일 기준 해당자격 요건 충족자에 한하여 부여\r\n* 중복가점 미인정, 가점 중복 시 가점 비율(%)이 높은 1개 가점만 인정함\r\n* 모든 가점은 대상 전형의 원점수를 만점의 40% 이상 득한 자에 한하여 적용함\r\n* 취업지원대상자 가점은 채용분야별 모집 단위 채용인원이 4명 미만인 경우 미부여. 단, 최종합격자 결정시 동점자 우대 처리\r\n* 가점 대상자의 경우 면접전형 시 증빙서류를 제출해야 하며, 가점사항 응답 및 제출된 서류내용은 전형위원에게 공개되지 않음\r\n※ 보다 자세한 사항은 첨부파일의 채용공고문을 참조",
-            "recrutNope": "3",
-            "recrutSe": "R2010",
-            "scrnprcdrMthdExpln": "1. 전형절차\r\n가. 채용공고: 2026. 12. 9.(수) \r\n나. 서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00\r\n* 위원회 채용홈페이지(https://kmrb.recruiter.co.kr)를 통한 온라인 서류접수\r\n다. 서류합격자 발표: 2026. 12. 30.(수) 전후\r\n※ 기관 상황에 따라 일정 변동 가능(이후 전형일정 포함)\r\n라. 필기전형: 2027. 1. 9.(토)\r\n마. 필기합격자 발표: 2027. 1. 12.(화) 전후\r\n바. 면접전형: 2027. 1. 15.(금) 예정\r\n사. 최종합격자 발표: 합격자 검증 등 진행 후 공고 예정(2027년 1월 중)\r\n아. 입사: 2027. 1. 29.(금) 예정 ※ 위원회 「인사규정」 제21조에 의거 수습기간 후 평가결과에 따라 최종임용 예정\r\n\r\n2. 전형방법\r\n가. 1차 서류전형: 채용인원의 27배수 선발\r\n- 단, 지원인원이 서류전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능\r\n- 응시원서(입사지원서, 역량기술서, 자기소개서) 종합평가\r\n- 서류전형 결과가 만점의 50% 미만(가점 포함)인 경우 과락 처리\r\n나. 2차 필기전형: 채용인원의 6배수 선발\r\n- NCS 직업기초능력 평가(의사소통능력, 수리능력, 문제해결능력, 자원관리능력, 조직이해능력)\r\n- 단, 지원인원이 필기전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능\r\n다. 3차 면접전형: 최종합격자 선발\r\n- 경험·상황 면접 중심의 종합평가(다대일 면접)\r\n- 단, 동점자가 있을 시 취업지원대상자, 필기전형 결과 고득점자, 서류전형 결과 고득점자 순으로 합격 처리\r\n- 면접전형 결과가 만점의 70% 미만(가점 포함)인 경우 과락 처리\r\n\r\n※ 보다 자세한 사항은 첨부파일의 채용공고문을 참고",
-            "workRgnNmLst": "부산"
-          },
-          "review_status": "official_review_required",
-          "application_evidence": "서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00",
-          "application_source_ref": "alio-detail.json#307984/scrnprcdrMthdExpln",
           "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
         },
         {
@@ -629,42 +589,6 @@
           "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
         },
         {
-          "notice_id": "a307919",
-          "org": "한국서부발전(주)",
-          "title": "한국서부발전(주) 태안발전본부 기간제 대체인력(4직급) 모집공고",
-          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307919",
-          "employment": "비정규직",
-          "recruiting_unit_title": null,
-          "recruiting_unit_count": null,
-          "recruiting_unit_scope": "unit_count_unconfirmed",
-          "selection_review_reasons": [
-            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-          ],
-          "application_period": {
-            "start": "2026-12-08",
-            "end": "2026-12-23T18:00:00+09:00",
-            "start_date_only": true,
-            "date_only": false,
-            "source_ref": "alio-detail.json#307919/scrnprcdrMthdExpln",
-            "evidence": "접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00"
-          },
-          "source_post_sha256": "9547a9501e511ac1e91b0975c4f617dadd100384301a89a2bc9e0c1fd772d21d",
-          "source_detail_sha256": "4799689876449c4f6dd4ca8b178e3e57b671fbcb0415837ea42337621d58da69",
-          "official_detail_fields_for_review": {
-            "aplyQlfcCn": "- 학력, 성별 제한없음\r\n- (남자의 경우) 병역 의무를 필하였거나 면제된 자\r\n- 공고일 기준 최근 10년 이내 발전소 환경화학설비 운영부서 근무 2년 이상인자\r\n  (환경화학설비: 수폐수처리설비, 복수탈염설비, 복급수계통 수질관리, 탈황설비 및 석회석 이송설비)\r\n- 연령제한: 만 55세 이상 \r\n- 당사 인사관리규정 제10조의 결격사유가 없는 자\r\n- 합격 후 즉시 근무가 가능한 자",
-            "hireTypeNmLst": "비정규직",
-            "prefCn": "1. 발전소 주변지역 주민 및 직계자녀: 면접전형 만점의 10% 가점\r\n2. 장애인: 면접전형 만점의 10% 가점\r\n3. 발전소 환경화학설비 운영부서 근무 경력자: 면접전형 만점의 3% 또는 5% 가점\r\n(상세내용: 채용공고문 참조)",
-            "recrutNope": "1",
-            "recrutSe": "R2020",
-            "scrnprcdrMthdExpln": "1. 지원서 접수\r\n- 접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00\r\n- 접수방법: 방문, 등기우편, 이메일\r\n2. 전형절차 및 방법\r\n- 서류전형(1차): 입사지원서 및 자기소개서 불성실 기재 여부, 블라인드 위반 여부, 자격요건 확인\r\n- 면접전형(2차): 인성 및 품성, 직무수행능력 등 평가(만점: 100점)\r\n- 신원조사 및 신체검사: 적합 또는 부적합 판정\r\n- 최종합격자 발표: 개별통보\r\n(상세내용: 채용공고문 참조)",
-            "workRgnNmLst": "충남"
-          },
-          "review_status": "official_review_required",
-          "application_evidence": "접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00",
-          "application_source_ref": "alio-detail.json#307919/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-        },
-        {
           "notice_id": "a308119",
           "org": "KDI국제정책대학원",
           "title": "[KDI국제정책대학원] 2027년 제1차 위촉·조교직 채용 공고",
@@ -917,42 +841,6 @@
           "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
         },
         {
-          "notice_id": "a308031",
-          "org": "한국농촌경제연구원",
-          "title": "한국농촌경제연구원 2026-15차 계약직 채용 공고",
-          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308031",
-          "employment": "비정규직",
-          "recruiting_unit_title": null,
-          "recruiting_unit_count": null,
-          "recruiting_unit_scope": "unit_count_unconfirmed",
-          "selection_review_reasons": [
-            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-          ],
-          "application_period": {
-            "start": "2026-12-09",
-            "end": "2026-12-23T13:00:00+09:00",
-            "start_date_only": true,
-            "date_only": false,
-            "source_ref": "alio-detail.json#308031/scrnprcdrMthdExpln",
-            "evidence": "원서접수: 2026.12.09.(수) ~ 2026.12.23.(수) 13:00"
-          },
-          "source_post_sha256": "2ea31de3809a07d571449d74744414e09fc992983508d1ed89a738c4b244dbf5",
-          "source_detail_sha256": "2f2b87c91205f4c1b3752b7fe70d1a3c03a3c53b2b4d8871df8e0b7657e7fc9f",
-          "official_detail_fields_for_review": {
-            "aplyQlfcCn": "<공통>\r\nㆍ임용예정일(2027. 2. 1.) 즉시 근무 가능한 자\r\nㆍ국가공무원법 제33조 및 연구원 규정에 의한 임용결격사유가 없는 자\r\nㆍ부패방지 및 국민권익위원회의 설치와 운영에 관한 법률 82조에 따른 비위면직자가 아닌 자\r\nㆍ성별·연령제한 없으며, 남자인 경우 병역필 또는 면제자\r\n\r\n<응시자격>\r\nㆍ농업정책연구(대체인력) / 위촉연구원(석사급) / 1명 / 농업경제학, 경제학, 통계학 등 석사학위 소지자(’27.2. 학위취득예정자 포함)\r\nㆍ농업관측연구 / 위촉연구원(석사급) / 1명 / 농업경제학, 경제학, 통계학, 경영 등 석사학위 소지자(’27.2. 학위취득예정자 포함)",
-            "hireTypeNmLst": "비정규직",
-            "prefCn": "● 국가유공자 등 보훈대상자는 관련 법령에 의해 전형별로 가점(5% 또는 10%)을 적용합니다.\r\n● 장애인의 경우 각 전형별 취득점수의 5%를 가점으로 부여합니다.\r\n● 광주·전남 지역인재는 서류전형 취득점수의 5%를 가점으로 부여합니다.\r\n● 단, 가점사항은 중복 적용하지 않고, 응시자에게 유리한 가점 한 가지를 적용하며, 서류전형을 적격여부로 심사할 때는 가점을 미적용합니다.",
-            "recrutNope": "2",
-            "recrutSe": "R2030",
-            "scrnprcdrMthdExpln": "<전형절차>\r\nㆍ원서접수: 2026.12.09.(수) ~ 2026.12.23.(수) 13:00\r\nㆍ1차(서류전형): 2026.12.28.(월) ~ 2026.12.29.(화) 중 예정\r\n- 2026.12.31.(목) 합격자 발표 예정, 서류전형 평점 70점 이상인 자 중에서 고득점자 순으로 선발예정인원의 10배수 이내\r\nㆍ2차(면접전형): 2027.01.05.(화) ~ 2027.01.07.(목) 중 예정\r\n- 2027.01.12.(화) 합격자 발표 예정, 면접전형 평점 80점 이상인 자 중에서 고득점자 순으로 선발예정인원의 1배수 이내(예비합격자 별도)\r\n※ 전형 일정은 연구원 사정에 따라 변경될 수 있으며, 변경될 시 응시자에게 개별통보 예정입니다.\r\n\r\n<접수방법>\r\n한국농촌경제연구원 채용사이트(https://krei.recruiter.co.kr)를 통한 인터넷 접수에 한함",
-            "workRgnNmLst": "전남광주"
-          },
-          "review_status": "official_review_required",
-          "application_evidence": "원서접수: 2026.12.09.(수) ~ 2026.12.23.(수) 13:00",
-          "application_source_ref": "alio-detail.json#308031/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-        },
-        {
           "notice_id": "a308009",
           "org": "한국장애인개발원",
           "title": "[제2026-125호] 2026년 제10차 강원특별자치도장애아동·발달장애인지원센터 기간제 계약직 채용 공고",
@@ -1167,42 +1055,6 @@
           "application_evidence": "접수기간: 2026.12.15.(화) ∼ 2026.12.24.(목)16:00 까지",
           "application_source_ref": "alio-detail.json#308086/scrnprcdrMthdExpln",
           "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-        },
-        {
-          "notice_id": "a307953",
-          "org": "한국보훈복지의료공단",
-          "title": "[보훈재활체육센터] 계약직 복지기능직(트레이너), 무기계약직 업무지원직(청소) 채용 공고",
-          "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307953",
-          "employment": "무기계약직,비정규직",
-          "recruiting_unit_title": null,
-          "recruiting_unit_count": null,
-          "recruiting_unit_scope": "unit_count_unconfirmed",
-          "selection_review_reasons": [
-            "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-          ],
-          "application_period": {
-            "start": "2026-12-09",
-            "end": "2026-12-23T14:00:00+09:00",
-            "start_date_only": true,
-            "date_only": false,
-            "source_ref": "alio-detail.json#307953/scrnprcdrMthdExpln",
-            "evidence": "서류접수기간: 2026.12.9.(수)~2026.12.23.(수) 14:00까지"
-          },
-          "source_post_sha256": "e754dcd8778b5c43bf121549292b844e48cec67aab15288d44dcd8af42f3e0b9",
-          "source_detail_sha256": "fc33040c6ab8dd5a0675cf5ac22b438b3bc468fbd9511cb86129a1ebdc7e190c",
-          "official_detail_fields_for_review": {
-            "aplyQlfcCn": "가. 복지기능직(트레이너)\r\n   ① 인사규정 제18조(결격사유)에 해당하지 않는 자 \r\n   ② 공단 인사규정 제44조(정년)에서 정하는 정년(60세)을 초과하지 않는 자\r\n   ③ 생활스포츠지도사 2급(보디빌딩) 이상 자격증 취득자\r\n가. 업무지원직(시설지원)-청소\r\n   ① 인사규정 제18조(결격사유)에 해당하지 않는 자 \r\n   ② 업무지원직 인사관리 시행세칙 제13조(정년)에 따른 정년(65세)을 초과하지 않는 자",
-            "hireTypeNmLst": "무기계약직,비정규직",
-            "prefCn": "[가점] 취업지원대상자(5%~10%)\r\n장애인(10%)",
-            "recrutNope": "2",
-            "recrutSe": "R2030",
-            "scrnprcdrMthdExpln": "○ 1차(서류전형)\r\n- 서류접수기간: 2026.12.9.(수)~2026.12.23.(수) 14:00까지\r\n- 접수방법: 채용지원 사이트(https://bohun.fairyhr.com)\r\n- 제출서류: (필수) 입사지원서, 자기소개서, 직무역량소개서\r\n(해당자) 필수 지원자격 증빙서류(트레이너), 가점 증명서, 해당분야 경력(재직) 증명서\r\n- 서류합격자발표일: 2026.12.24.(목) 14:00(예정)\r\n\r\n○ 2차(면접전형)\r\n- 면접일시: 2026.12.29.(화) 13:00\r\n- 합격자 선정방법: 면접점수 60%이상자 중 고득점순\r\n- 합격자발표일: 2026.12.31.(목) 14:00(예정)\r\n※ 보다 자세한 내용은 첨부파일의 채용공고문 참고",
-            "workRgnNmLst": "경기"
-          },
-          "review_status": "official_review_required",
-          "application_evidence": "서류접수기간: 2026.12.9.(수)~2026.12.23.(수) 14:00까지",
-          "application_source_ref": "alio-detail.json#307953/scrnprcdrMthdExpln",
-          "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
         }
       ],
       "official_source_alternatives": [],
@@ -1222,20 +1074,6 @@
           "date_only": false,
           "source_ref": "alio-detail.json#308207/scrnprcdrMthdExpln",
           "evidence": "서류접수: 2026. 12. 18.(금) ~ 2027. 1. 4.(월) 17:00 까지 우편/방문/이메일 접수"
-        }
-      },
-      {
-        "notice_id": "a307984",
-        "org": "영상물등급위원회",
-        "title": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고",
-        "employment": "정규직",
-        "application_period": {
-          "start": "2026-12-10T00:00:00+09:00",
-          "end": "2026-12-23T13:00:00+09:00",
-          "start_date_only": false,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307984/scrnprcdrMthdExpln",
-          "evidence": "서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00"
         }
       },
       {
@@ -1351,20 +1189,6 @@
         }
       },
       {
-        "notice_id": "a307919",
-        "org": "한국서부발전(주)",
-        "title": "한국서부발전(주) 태안발전본부 기간제 대체인력(4직급) 모집공고",
-        "employment": "비정규직",
-        "application_period": {
-          "start": "2026-12-08",
-          "end": "2026-12-23T18:00:00+09:00",
-          "start_date_only": true,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307919/scrnprcdrMthdExpln",
-          "evidence": "접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00"
-        }
-      },
-      {
         "notice_id": "a308119",
         "org": "KDI국제정책대학원",
         "title": "[KDI국제정책대학원] 2027년 제1차 위촉·조교직 채용 공고",
@@ -1377,24 +1201,51 @@
           "source_ref": "alio-detail.json#308119/scrnprcdrMthdExpln",
           "evidence": "원서접수: 2026.12.16.(수) ~ 2026.12.31.(목)"
         }
+      },
+      {
+        "notice_id": "a308059",
+        "org": "한국장애인개발원",
+        "title": "[제2026-126호] 2026년도 제6차 전남광주통합특별시전남장애아동·발달장애인지원센터(개인별지원2팀) 기간제 계약직 채용 공고",
+        "employment": "비정규직",
+        "application_period": {
+          "start": "2026-12-18",
+          "end": "2027-01-04T17:00:00+09:00",
+          "start_date_only": true,
+          "date_only": false,
+          "source_ref": "alio-detail.json#308059/scrnprcdrMthdExpln",
+          "evidence": "접수기간: 2026. 12. 18.(금)~2027. 1. 4.(월) 17:00"
+        }
+      },
+      {
+        "notice_id": "a308276",
+        "org": "KDI국제정책대학원",
+        "title": "[KDI국제정책대학원] 2027년 제2차 위촉직 채용 공고(교육행정)",
+        "employment": "비정규직",
+        "application_period": {
+          "start": "2026-12-22",
+          "end": "2027-01-06",
+          "start_date_only": true,
+          "date_only": true,
+          "source_ref": "alio-detail.json#308276/scrnprcdrMthdExpln",
+          "evidence": "원서접수: 2026.12.22.(화) ~ 2027.01.06.(수)"
+        }
       }
     ]
   },
   "writer_handoff": {
     "status": "review_required",
     "missing_slots": [
-      "2026-12-23T12:00:00+09:00",
-      "2026-12-23T16:00:00+09:00",
       "2026-12-23T20:00:00+09:00",
       "2026-12-24T08:00:00+09:00",
       "2026-12-24T12:00:00+09:00",
       "2026-12-24T16:00:00+09:00",
       "2026-12-24T20:00:00+09:00",
-      "2026-12-25T08:00:00+09:00"
+      "2026-12-25T08:00:00+09:00",
+      "2026-12-25T12:00:00+09:00",
+      "2026-12-25T16:00:00+09:00"
     ],
     "candidate_notice_ids": [
       "a308207",
-      "a307984",
       "a308112",
       "a308214",
       "a308124",
@@ -1403,7 +1254,6 @@
       "a308221",
       "a308079",
       "a308114",
-      "a307919",
       "a308119",
       "a308059",
       "a308276",
@@ -1411,14 +1261,12 @@
       "a308003",
       "a308263",
       "a308208",
-      "a308031",
       "a308009",
       "a307990",
       "a308167",
       "a308128",
       "a308265",
-      "a308086",
-      "a307953"
+      "a308086"
     ],
     "candidates": [
       {
@@ -1455,42 +1303,6 @@
         "review_status": "official_review_required",
         "application_evidence": "서류접수: 2026. 12. 18.(금) ~ 2027. 1. 4.(월) 17:00 까지 우편/방문/이메일 접수",
         "application_source_ref": "alio-detail.json#308207/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-      },
-      {
-        "notice_id": "a307984",
-        "org": "영상물등급위원회",
-        "title": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307984",
-        "employment": "정규직",
-        "recruiting_unit_title": null,
-        "recruiting_unit_count": null,
-        "recruiting_unit_scope": "unit_count_unconfirmed",
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "application_period": {
-          "start": "2026-12-10T00:00:00+09:00",
-          "end": "2026-12-23T13:00:00+09:00",
-          "start_date_only": false,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307984/scrnprcdrMthdExpln",
-          "evidence": "서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00"
-        },
-        "source_post_sha256": "d2db4365f6aa4f5f9ad912235366049b678e10637a8cbef68804ea320b9f969b",
-        "source_detail_sha256": "9545fa27e80b699aee9088e7bbf0ec02f6749c7d8ab17a32b639e9256cb734b4",
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "1. 성별, 연령: 제한 없음\r\n  - 단, 남자의 경우, 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n  - 단, 위원회 「인사규정」 제50조(정년)에 의거 만 60세 이상자는 지원할 수 없음\r\n2. 최종합격 후 바로 근무가 가능한 자 (입사예정일: 2027. 1. 29.(금))\r\n3. 위원회 「인사규정」 제20조 각 호의 임용결격사유에 해당하지 아니한 자 \r\n4. 「국가공무원법」 제33조 각 호의 임용결격사유에 해당하지 아니한 자",
-          "hireTypeNmLst": "정규직",
-          "prefCn": "□ 우대사항(정규직-일반행정 분야 서류전형 정량평가)\r\n- 공인외국어성적 기준 점수 이상인 자(기준 시험 및 점수에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가)\r\n* 해당 공인어학시험 중 2025. 1. 26. 이후 응시하고 원서접수 마감일 이전까지 발표된 정기시험 성적에 한하여 인정함. 단, 2022. 1. 1. 이후 응시하고 인사혁신처 통합채용포털(career.gosi.kr)에 사전 등록하여 원서접수 마감일 기준 정부24에서 사전등록 어학성적 확인서 발급이 가능한 경우도 추가로 인정함.\r\n※ 특별시험 및 국외 취득 성적, 유효기간 경과 등으로 추후 합격자 검증 시 해당 시험 주관사(또는 인사혁신처)에서 진위여부 확인이 불가능한 공인어학시험 성적은 인정하지 않음.\r\n- 전산·회계 관련 자격증 보유자(자격증 유형에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가)\r\n* 자격증 취득일자가 원서접수 마감일 이내인 경우만 인정(등록/자격번호부여 완료된 자격증을 의미하며, 취득예정 또는 유효기간 경과 자격 불인정\r\n\r\n□ 가점사항\r\n1. 취업지원대상자(보훈) (가점 적용 해당 시, 각 전형단계별 만점의 5~10% 가점)\r\n2. 장애인 (서류전형 만점의 10% 가점)\r\n3. 경력단절여성 (서류전형 만점의 3% 가점)\r\n4. 이전 지역인재 (서류전형 만점의 3% 가점)\r\n* 원서접수 마감일 기준 해당자격 요건 충족자에 한하여 부여\r\n* 중복가점 미인정, 가점 중복 시 가점 비율(%)이 높은 1개 가점만 인정함\r\n* 모든 가점은 대상 전형의 원점수를 만점의 40% 이상 득한 자에 한하여 적용함\r\n* 취업지원대상자 가점은 채용분야별 모집 단위 채용인원이 4명 미만인 경우 미부여. 단, 최종합격자 결정시 동점자 우대 처리\r\n* 가점 대상자의 경우 면접전형 시 증빙서류를 제출해야 하며, 가점사항 응답 및 제출된 서류내용은 전형위원에게 공개되지 않음\r\n※ 보다 자세한 사항은 첨부파일의 채용공고문을 참조",
-          "recrutNope": "3",
-          "recrutSe": "R2010",
-          "scrnprcdrMthdExpln": "1. 전형절차\r\n가. 채용공고: 2026. 12. 9.(수) \r\n나. 서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00\r\n* 위원회 채용홈페이지(https://kmrb.recruiter.co.kr)를 통한 온라인 서류접수\r\n다. 서류합격자 발표: 2026. 12. 30.(수) 전후\r\n※ 기관 상황에 따라 일정 변동 가능(이후 전형일정 포함)\r\n라. 필기전형: 2027. 1. 9.(토)\r\n마. 필기합격자 발표: 2027. 1. 12.(화) 전후\r\n바. 면접전형: 2027. 1. 15.(금) 예정\r\n사. 최종합격자 발표: 합격자 검증 등 진행 후 공고 예정(2027년 1월 중)\r\n아. 입사: 2027. 1. 29.(금) 예정 ※ 위원회 「인사규정」 제21조에 의거 수습기간 후 평가결과에 따라 최종임용 예정\r\n\r\n2. 전형방법\r\n가. 1차 서류전형: 채용인원의 27배수 선발\r\n- 단, 지원인원이 서류전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능\r\n- 응시원서(입사지원서, 역량기술서, 자기소개서) 종합평가\r\n- 서류전형 결과가 만점의 50% 미만(가점 포함)인 경우 과락 처리\r\n나. 2차 필기전형: 채용인원의 6배수 선발\r\n- NCS 직업기초능력 평가(의사소통능력, 수리능력, 문제해결능력, 자원관리능력, 조직이해능력)\r\n- 단, 지원인원이 필기전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능\r\n다. 3차 면접전형: 최종합격자 선발\r\n- 경험·상황 면접 중심의 종합평가(다대일 면접)\r\n- 단, 동점자가 있을 시 취업지원대상자, 필기전형 결과 고득점자, 서류전형 결과 고득점자 순으로 합격 처리\r\n- 면접전형 결과가 만점의 70% 미만(가점 포함)인 경우 과락 처리\r\n\r\n※ 보다 자세한 사항은 첨부파일의 채용공고문을 참고",
-          "workRgnNmLst": "부산"
-        },
-        "review_status": "official_review_required",
-        "application_evidence": "서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00",
-        "application_source_ref": "alio-detail.json#307984/scrnprcdrMthdExpln",
         "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
       },
       {
@@ -1782,42 +1594,6 @@
         "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
       },
       {
-        "notice_id": "a307919",
-        "org": "한국서부발전(주)",
-        "title": "한국서부발전(주) 태안발전본부 기간제 대체인력(4직급) 모집공고",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307919",
-        "employment": "비정규직",
-        "recruiting_unit_title": null,
-        "recruiting_unit_count": null,
-        "recruiting_unit_scope": "unit_count_unconfirmed",
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "application_period": {
-          "start": "2026-12-08",
-          "end": "2026-12-23T18:00:00+09:00",
-          "start_date_only": true,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307919/scrnprcdrMthdExpln",
-          "evidence": "접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00"
-        },
-        "source_post_sha256": "9547a9501e511ac1e91b0975c4f617dadd100384301a89a2bc9e0c1fd772d21d",
-        "source_detail_sha256": "4799689876449c4f6dd4ca8b178e3e57b671fbcb0415837ea42337621d58da69",
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "- 학력, 성별 제한없음\r\n- (남자의 경우) 병역 의무를 필하였거나 면제된 자\r\n- 공고일 기준 최근 10년 이내 발전소 환경화학설비 운영부서 근무 2년 이상인자\r\n  (환경화학설비: 수폐수처리설비, 복수탈염설비, 복급수계통 수질관리, 탈황설비 및 석회석 이송설비)\r\n- 연령제한: 만 55세 이상 \r\n- 당사 인사관리규정 제10조의 결격사유가 없는 자\r\n- 합격 후 즉시 근무가 가능한 자",
-          "hireTypeNmLst": "비정규직",
-          "prefCn": "1. 발전소 주변지역 주민 및 직계자녀: 면접전형 만점의 10% 가점\r\n2. 장애인: 면접전형 만점의 10% 가점\r\n3. 발전소 환경화학설비 운영부서 근무 경력자: 면접전형 만점의 3% 또는 5% 가점\r\n(상세내용: 채용공고문 참조)",
-          "recrutNope": "1",
-          "recrutSe": "R2020",
-          "scrnprcdrMthdExpln": "1. 지원서 접수\r\n- 접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00\r\n- 접수방법: 방문, 등기우편, 이메일\r\n2. 전형절차 및 방법\r\n- 서류전형(1차): 입사지원서 및 자기소개서 불성실 기재 여부, 블라인드 위반 여부, 자격요건 확인\r\n- 면접전형(2차): 인성 및 품성, 직무수행능력 등 평가(만점: 100점)\r\n- 신원조사 및 신체검사: 적합 또는 부적합 판정\r\n- 최종합격자 발표: 개별통보\r\n(상세내용: 채용공고문 참조)",
-          "workRgnNmLst": "충남"
-        },
-        "review_status": "official_review_required",
-        "application_evidence": "접수기간: 2026.12.8.(화)~2026.12.23.(수) 18:00",
-        "application_source_ref": "alio-detail.json#307919/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-      },
-      {
         "notice_id": "a308119",
         "org": "KDI국제정책대학원",
         "title": "[KDI국제정책대학원] 2027년 제1차 위촉·조교직 채용 공고",
@@ -2070,42 +1846,6 @@
         "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
       },
       {
-        "notice_id": "a308031",
-        "org": "한국농촌경제연구원",
-        "title": "한국농촌경제연구원 2026-15차 계약직 채용 공고",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308031",
-        "employment": "비정규직",
-        "recruiting_unit_title": null,
-        "recruiting_unit_count": null,
-        "recruiting_unit_scope": "unit_count_unconfirmed",
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "application_period": {
-          "start": "2026-12-09",
-          "end": "2026-12-23T13:00:00+09:00",
-          "start_date_only": true,
-          "date_only": false,
-          "source_ref": "alio-detail.json#308031/scrnprcdrMthdExpln",
-          "evidence": "원서접수: 2026.12.09.(수) ~ 2026.12.23.(수) 13:00"
-        },
-        "source_post_sha256": "2ea31de3809a07d571449d74744414e09fc992983508d1ed89a738c4b244dbf5",
-        "source_detail_sha256": "2f2b87c91205f4c1b3752b7fe70d1a3c03a3c53b2b4d8871df8e0b7657e7fc9f",
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "<공통>\r\nㆍ임용예정일(2027. 2. 1.) 즉시 근무 가능한 자\r\nㆍ국가공무원법 제33조 및 연구원 규정에 의한 임용결격사유가 없는 자\r\nㆍ부패방지 및 국민권익위원회의 설치와 운영에 관한 법률 82조에 따른 비위면직자가 아닌 자\r\nㆍ성별·연령제한 없으며, 남자인 경우 병역필 또는 면제자\r\n\r\n<응시자격>\r\nㆍ농업정책연구(대체인력) / 위촉연구원(석사급) / 1명 / 농업경제학, 경제학, 통계학 등 석사학위 소지자(’27.2. 학위취득예정자 포함)\r\nㆍ농업관측연구 / 위촉연구원(석사급) / 1명 / 농업경제학, 경제학, 통계학, 경영 등 석사학위 소지자(’27.2. 학위취득예정자 포함)",
-          "hireTypeNmLst": "비정규직",
-          "prefCn": "● 국가유공자 등 보훈대상자는 관련 법령에 의해 전형별로 가점(5% 또는 10%)을 적용합니다.\r\n● 장애인의 경우 각 전형별 취득점수의 5%를 가점으로 부여합니다.\r\n● 광주·전남 지역인재는 서류전형 취득점수의 5%를 가점으로 부여합니다.\r\n● 단, 가점사항은 중복 적용하지 않고, 응시자에게 유리한 가점 한 가지를 적용하며, 서류전형을 적격여부로 심사할 때는 가점을 미적용합니다.",
-          "recrutNope": "2",
-          "recrutSe": "R2030",
-          "scrnprcdrMthdExpln": "<전형절차>\r\nㆍ원서접수: 2026.12.09.(수) ~ 2026.12.23.(수) 13:00\r\nㆍ1차(서류전형): 2026.12.28.(월) ~ 2026.12.29.(화) 중 예정\r\n- 2026.12.31.(목) 합격자 발표 예정, 서류전형 평점 70점 이상인 자 중에서 고득점자 순으로 선발예정인원의 10배수 이내\r\nㆍ2차(면접전형): 2027.01.05.(화) ~ 2027.01.07.(목) 중 예정\r\n- 2027.01.12.(화) 합격자 발표 예정, 면접전형 평점 80점 이상인 자 중에서 고득점자 순으로 선발예정인원의 1배수 이내(예비합격자 별도)\r\n※ 전형 일정은 연구원 사정에 따라 변경될 수 있으며, 변경될 시 응시자에게 개별통보 예정입니다.\r\n\r\n<접수방법>\r\n한국농촌경제연구원 채용사이트(https://krei.recruiter.co.kr)를 통한 인터넷 접수에 한함",
-          "workRgnNmLst": "전남광주"
-        },
-        "review_status": "official_review_required",
-        "application_evidence": "원서접수: 2026.12.09.(수) ~ 2026.12.23.(수) 13:00",
-        "application_source_ref": "alio-detail.json#308031/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-      },
-      {
         "notice_id": "a308009",
         "org": "한국장애인개발원",
         "title": "[제2026-125호] 2026년 제10차 강원특별자치도장애아동·발달장애인지원센터 기간제 계약직 채용 공고",
@@ -2320,42 +2060,6 @@
         "application_evidence": "접수기간: 2026.12.15.(화) ∼ 2026.12.24.(목)16:00 까지",
         "application_source_ref": "alio-detail.json#308086/scrnprcdrMthdExpln",
         "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
-      },
-      {
-        "notice_id": "a307953",
-        "org": "한국보훈복지의료공단",
-        "title": "[보훈재활체육센터] 계약직 복지기능직(트레이너), 무기계약직 업무지원직(청소) 채용 공고",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307953",
-        "employment": "무기계약직,비정규직",
-        "recruiting_unit_title": null,
-        "recruiting_unit_count": null,
-        "recruiting_unit_scope": "unit_count_unconfirmed",
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "application_period": {
-          "start": "2026-12-09",
-          "end": "2026-12-23T14:00:00+09:00",
-          "start_date_only": true,
-          "date_only": false,
-          "source_ref": "alio-detail.json#307953/scrnprcdrMthdExpln",
-          "evidence": "서류접수기간: 2026.12.9.(수)~2026.12.23.(수) 14:00까지"
-        },
-        "source_post_sha256": "e754dcd8778b5c43bf121549292b844e48cec67aab15288d44dcd8af42f3e0b9",
-        "source_detail_sha256": "fc33040c6ab8dd5a0675cf5ac22b438b3bc468fbd9511cb86129a1ebdc7e190c",
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "가. 복지기능직(트레이너)\r\n   ① 인사규정 제18조(결격사유)에 해당하지 않는 자 \r\n   ② 공단 인사규정 제44조(정년)에서 정하는 정년(60세)을 초과하지 않는 자\r\n   ③ 생활스포츠지도사 2급(보디빌딩) 이상 자격증 취득자\r\n가. 업무지원직(시설지원)-청소\r\n   ① 인사규정 제18조(결격사유)에 해당하지 않는 자 \r\n   ② 업무지원직 인사관리 시행세칙 제13조(정년)에 따른 정년(65세)을 초과하지 않는 자",
-          "hireTypeNmLst": "무기계약직,비정규직",
-          "prefCn": "[가점] 취업지원대상자(5%~10%)\r\n장애인(10%)",
-          "recrutNope": "2",
-          "recrutSe": "R2030",
-          "scrnprcdrMthdExpln": "○ 1차(서류전형)\r\n- 서류접수기간: 2026.12.9.(수)~2026.12.23.(수) 14:00까지\r\n- 접수방법: 채용지원 사이트(https://bohun.fairyhr.com)\r\n- 제출서류: (필수) 입사지원서, 자기소개서, 직무역량소개서\r\n(해당자) 필수 지원자격 증빙서류(트레이너), 가점 증명서, 해당분야 경력(재직) 증명서\r\n- 서류합격자발표일: 2026.12.24.(목) 14:00(예정)\r\n\r\n○ 2차(면접전형)\r\n- 면접일시: 2026.12.29.(화) 13:00\r\n- 합격자 선정방법: 면접점수 60%이상자 중 고득점순\r\n- 합격자발표일: 2026.12.31.(목) 14:00(예정)\r\n※ 보다 자세한 내용은 첨부파일의 채용공고문 참고",
-          "workRgnNmLst": "경기"
-        },
-        "review_status": "official_review_required",
-        "application_evidence": "서류접수기간: 2026.12.9.(수)~2026.12.23.(수) 14:00까지",
-        "application_source_ref": "alio-detail.json#307953/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00"
       }
     ],
     "official_source_alternatives": [],
@@ -2369,7 +2073,7 @@
     "drafts": [
       {
         "notice_id": "a308207",
-        "suggested_slot": "2026-12-23T12:00:00+09:00",
+        "suggested_slot": "2026-12-23T20:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [원주보훈요양원] 2026년 제9차 요양보호직 공개채용\n고용형태: 정규직\n접수 마감: 2027-01-04 17:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308207",
         "source_post_sha256": "f819987c14d5eca1b4b5d5c83e1d41f81a3bf83105abb3133c3ddd467113ac12",
@@ -2411,51 +2115,8 @@
         "meta_posted": false
       },
       {
-        "notice_id": "a307984",
-        "suggested_slot": "2026-12-23T12:00:00+09:00",
-        "draft_text": "영상물등급위원회 채용 공고를 확인해 보세요.\n\n모집 공고: 영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고\n고용형태: 정규직\n접수 마감: 2026-12-23 13:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307984",
-        "source_post_sha256": "d2db4365f6aa4f5f9ad912235366049b678e10637a8cbef68804ea320b9f969b",
-        "source_detail_sha256": "9545fa27e80b699aee9088e7bbf0ec02f6749c7d8ab17a32b639e9256cb734b4",
-        "application_evidence_for_review": "서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00",
-        "application_source_ref": "alio-detail.json#307984/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00",
-        "recruiting_unit_for_review": {
-          "title": null,
-          "count": null,
-          "scope": "unit_count_unconfirmed",
-          "verification_status": "not_verified"
-        },
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "1. 성별, 연령: 제한 없음\r\n  - 단, 남자의 경우, 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n  - 단, 위원회 「인사규정」 제50조(정년)에 의거 만 60세 이상자는 지원할 수 없음\r\n2. 최종합격 후 바로 근무가 가능한 자 (입사예정일: 2027. 1. 29.(금))\r\n3. 위원회 「인사규정」 제20조 각 호의 임용결격사유에 해당하지 아니한 자 \r\n4. 「국가공무원법」 제33조 각 호의 임용결격사유에 해당하지 아니한 자",
-          "hireTypeNmLst": "정규직",
-          "prefCn": "□ 우대사항(정규직-일반행정 분야 서류전형 정량평가)\r\n- 공인외국어성적 기준 점수 이상인 자(기준 시험 및 점수에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가)\r\n* 해당 공인어학시험 중 2025. 1. 26. 이후 응시하고 원서접수 마감일 이전까지 발표된 정기시험 성적에 한하여 인정함. 단, 2022. 1. 1. 이후 응시하고 인사혁신처 통합채용포털(career.gosi.kr)에 사전 등록하여 원서접수 마감일 기준 정부24에서 사전등록 어학성적 확인서 발급이 가능한 경우도 추가로 인정함.\r\n※ 특별시험 및 국외 취득 성적, 유효기간 경과 등으로 추후 합격자 검증 시 해당 시험 주관사(또는 인사혁신처)에서 진위여부 확인이 불가능한 공인어학시험 성적은 인정하지 않음.\r\n- 전산·회계 관련 자격증 보유자(자격증 유형에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가)\r\n* 자격증 취득일자가 원서접수 마감일 이내인 경우만 인정(등록/자격번호부여 완료된 자격증을 의미하며, 취득예정 또는 유효기간 경과 자격 불인정\r\n\r\n□ 가점사항\r\n1. 취업지원대상자(보훈) (가점 적용 해당 시, 각 전형단계별 만점의 5~10% 가점)\r\n2. 장애인 (서류전형 만점의 10% 가점)\r\n3. 경력단절여성 (서류전형 만점의 3% 가점)\r\n4. 이전 지역인재 (서류전형 만점의 3% 가점)\r\n* 원서접수 마감일 기준 해당자격 요건 충족자에 한하여 부여\r\n* 중복가점 미인정, 가점 중복 시 가점 비율(%)이 높은 1개 가점만 인정함\r\n* 모든 가점은 대상 전형의 원점수를 만점의 40% 이상 득한 자에 한하여 적용함\r\n* 취업지원대상자 가점은 채용분야별 모집 단위 채용인원이 4명 미만인 경우 미부여. 단, 최종합격자 결정시 동점자 우대 처리\r\n* 가점 대상자의 경우 면접전형 시 증빙서류를 제출해야 하며, 가점사항 응답 및 제출된 서류내용은 전형위원에게 공개되지 않음\r\n※ 보다 자세한 사항은 첨부파일의 채용공고문을 참조",
-          "recrutNope": "3",
-          "recrutSe": "R2010",
-          "scrnprcdrMthdExpln": "1. 전형절차\r\n가. 채용공고: 2026. 12. 9.(수) \r\n나. 서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00\r\n* 위원회 채용홈페이지(https://kmrb.recruiter.co.kr)를 통한 온라인 서류접수\r\n다. 서류합격자 발표: 2026. 12. 30.(수) 전후\r\n※ 기관 상황에 따라 일정 변동 가능(이후 전형일정 포함)\r\n라. 필기전형: 2027. 1. 9.(토)\r\n마. 필기합격자 발표: 2027. 1. 12.(화) 전후\r\n바. 면접전형: 2027. 1. 15.(금) 예정\r\n사. 최종합격자 발표: 합격자 검증 등 진행 후 공고 예정(2027년 1월 중)\r\n아. 입사: 2027. 1. 29.(금) 예정 ※ 위원회 「인사규정」 제21조에 의거 수습기간 후 평가결과에 따라 최종임용 예정\r\n\r\n2. 전형방법\r\n가. 1차 서류전형: 채용인원의 27배수 선발\r\n- 단, 지원인원이 서류전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능\r\n- 응시원서(입사지원서, 역량기술서, 자기소개서) 종합평가\r\n- 서류전형 결과가 만점의 50% 미만(가점 포함)인 경우 과락 처리\r\n나. 2차 필기전형: 채용인원의 6배수 선발\r\n- NCS 직업기초능력 평가(의사소통능력, 수리능력, 문제해결능력, 자원관리능력, 조직이해능력)\r\n- 단, 지원인원이 필기전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능\r\n다. 3차 면접전형: 최종합격자 선발\r\n- 경험·상황 면접 중심의 종합평가(다대일 면접)\r\n- 단, 동점자가 있을 시 취업지원대상자, 필기전형 결과 고득점자, 서류전형 결과 고득점자 순으로 합격 처리\r\n- 면접전형 결과가 만점의 70% 미만(가점 포함)인 경우 과락 처리\r\n\r\n※ 보다 자세한 사항은 첨부파일의 채용공고문을 참고",
-          "workRgnNmLst": "부산"
-        },
-        "required_review": {
-          "official_notice_and_attachments": "not_verified",
-          "recruiting_unit_and_headcount": "not_verified",
-          "employment_type": "not_verified",
-          "eligibility_and_restrictions": "not_verified",
-          "application_window": "not_verified",
-          "profile_target": "not_verified",
-          "v5_copy_and_image": "not_verified",
-          "publisher_validate_entry": "not_run"
-        },
-        "status": "unreviewed",
-        "requires_official_source_review": true,
-        "approved_for_queue": false,
-        "meta_posted": false
-      },
-      {
         "notice_id": "a308112",
-        "suggested_slot": "2026-12-23T12:00:00+09:00",
+        "suggested_slot": "2026-12-23T20:00:00+09:00",
         "draft_text": "한국농어촌공사 채용 공고를 확인해 보세요.\n\n모집 공고: 한국농어촌공사 서천지사 공무직(청소원) 일반공개경쟁 채용 공고\n고용형태: 무기계약직\n접수 마감: 2026-12-28 13:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308112",
         "source_post_sha256": "ae8edd5b51eb83b9cade7a8a71f9347be4ede3a583cea5ffb50379a19da0bcde",
@@ -2498,7 +2159,7 @@
       },
       {
         "notice_id": "a308214",
-        "suggested_slot": "2026-12-23T16:00:00+09:00",
+        "suggested_slot": "2026-12-23T20:00:00+09:00",
         "draft_text": "학교법인한국폴리텍 채용 공고를 확인해 보세요.\n\n모집 공고: 업무직(대학운영직_조리원) 채용 공고\n고용형태: 무기계약직\n접수 마감: 2026-12-30 16:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308214",
         "source_post_sha256": "0065d8b860421460bb08c60eb42492fd5317c767478b35db1b43c61b3cd6c80a",
@@ -2541,7 +2202,7 @@
       },
       {
         "notice_id": "a308124",
-        "suggested_slot": "2026-12-23T16:00:00+09:00",
+        "suggested_slot": "2026-12-24T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)하동사업처 단기노무원 모집(5호기 전기)\n고용형태: 비정규직\n접수 마감: 2026-12-28 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308124",
         "source_post_sha256": "486981ed58ed5d2e1904598309fab1a390fd5684aacc3b906d623627ccd1c060",
@@ -2584,7 +2245,7 @@
       },
       {
         "notice_id": "a308223",
-        "suggested_slot": "2026-12-23T16:00:00+09:00",
+        "suggested_slot": "2026-12-24T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)하동사업처 단기노무원 모집(5호기 안전 1차)\n고용형태: 비정규직\n접수 마감: 2026-12-28 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308223",
         "source_post_sha256": "386deaa0c42c9ceb070465c3fdd3a080de3cac89d5d55df1bf5860be00da764b",
@@ -2627,7 +2288,7 @@
       },
       {
         "notice_id": "a308225",
-        "suggested_slot": "2026-12-23T20:00:00+09:00",
+        "suggested_slot": "2026-12-24T08:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)하동사업처 단기노무원 모집(5호기 기술 1차)\n고용형태: 비정규직\n접수 마감: 2026-12-28 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308225",
         "source_post_sha256": "fc5cad82277ba42fecb37cd4caf4288d3b9dee1d52d5d784351ff6846a53dd74",
@@ -2670,7 +2331,7 @@
       },
       {
         "notice_id": "a308221",
-        "suggested_slot": "2026-12-23T20:00:00+09:00",
+        "suggested_slot": "2026-12-24T12:00:00+09:00",
         "draft_text": "한전KPS(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한전KPS(주)하동사업처 단기노무원 모집(5호기 기계 1차)\n고용형태: 비정규직\n접수 마감: 2026-12-28 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308221",
         "source_post_sha256": "7bacc46526dadb6748a275bad1a9001f43469031654e9bde9cf9b53167677d91",
@@ -2713,7 +2374,7 @@
       },
       {
         "notice_id": "a308079",
-        "suggested_slot": "2026-12-23T20:00:00+09:00",
+        "suggested_slot": "2026-12-24T12:00:00+09:00",
         "draft_text": "한국서부발전(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한국서부발전(주) 평택발전본부 기술담당원 및 사무직원(4직급) [기간제근로자] 채용\n고용형태: 비정규직\n접수 마감: 2026-12-30 11:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308079",
         "source_post_sha256": "1896cd32055fa49cffde81c9b83294033ee1300ece902574d536e75a691676aa",
@@ -2756,7 +2417,7 @@
       },
       {
         "notice_id": "a308114",
-        "suggested_slot": "2026-12-24T08:00:00+09:00",
+        "suggested_slot": "2026-12-24T12:00:00+09:00",
         "draft_text": "한국서부발전(주) 채용 공고를 확인해 보세요.\n\n모집 공고: 한국서부발전(주) 서인천발전본부 수처리운전원(기간제근로자) 모집공고\n고용형태: 비정규직\n접수 마감: 2026-12-31 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308114",
         "source_post_sha256": "82d267e9c64d4b1a86823df47eab8c4c17da7ae6ca62aeb074462be9ce4dd810",
@@ -2799,7 +2460,7 @@
       },
       {
         "notice_id": "a308119",
-        "suggested_slot": "2026-12-24T08:00:00+09:00",
+        "suggested_slot": "2026-12-24T16:00:00+09:00",
         "draft_text": "KDI국제정책대학원 채용 공고를 확인해 보세요.\n\n모집 공고: [KDI국제정책대학원] 2027년 제1차 위촉·조교직 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-31 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308119",
         "source_post_sha256": "037174e63ef0a19691b17c7a19b726d23448993e6ff1d126b86431d107ef6014",
@@ -2842,7 +2503,7 @@
       },
       {
         "notice_id": "a308059",
-        "suggested_slot": "2026-12-24T08:00:00+09:00",
+        "suggested_slot": "2026-12-24T16:00:00+09:00",
         "draft_text": "한국장애인개발원 채용 공고를 확인해 보세요.\n\n모집 공고: [제2026-126호] 2026년도 제6차 전남광주통합특별시전남장애아동·발달장애인지원센터(개인별지원2팀) 기간제 계약직 채용 공고\n고용형태: 비정규직\n접수 마감: 2027-01-04 17:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308059",
         "source_post_sha256": "10acacfdf000a17a25e004ab1114ba64f422844267ea8f772e965d6b702e138d",
@@ -2885,7 +2546,7 @@
       },
       {
         "notice_id": "a308276",
-        "suggested_slot": "2026-12-24T12:00:00+09:00",
+        "suggested_slot": "2026-12-24T16:00:00+09:00",
         "draft_text": "KDI국제정책대학원 채용 공고를 확인해 보세요.\n\n모집 공고: [KDI국제정책대학원] 2027년 제2차 위촉직 채용 공고(교육행정)\n고용형태: 비정규직\n접수 마감: 2027-01-06 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308276",
         "source_post_sha256": "17d06cf7a505d67c64f780f98d5b6608b70a6e84cf85ddbfc981fbcfe567f6f4",
@@ -2928,7 +2589,7 @@
       },
       {
         "notice_id": "a308002",
-        "suggested_slot": "2026-12-24T12:00:00+09:00",
+        "suggested_slot": "2026-12-24T20:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 혈장분획센터 육아휴직대체 사무보조원 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-30 17:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308002",
         "source_post_sha256": "f5bef333af34bef6638cd36db0276332fb4de072d674ea84b66c90bac11990d6",
@@ -2971,7 +2632,7 @@
       },
       {
         "notice_id": "a308003",
-        "suggested_slot": "2026-12-24T12:00:00+09:00",
+        "suggested_slot": "2026-12-24T20:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: 혈장분획센터 비정규직(육아휴직대체 / 연구원) 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-30 17:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308003",
         "source_post_sha256": "4557e983520f5dd229a6d89047d70a3e2397b90759820ed648873a65e84e20ad",
@@ -3014,7 +2675,7 @@
       },
       {
         "notice_id": "a308263",
-        "suggested_slot": "2026-12-24T16:00:00+09:00",
+        "suggested_slot": "2026-12-24T20:00:00+09:00",
         "draft_text": "국립공원공단 채용 공고를 확인해 보세요.\n\n모집 공고: [국립공원해양생태보전원] 국립공원해양생태보전원 2027년 국립공원지킴이(녹색순찰대) 채용(2차) 공고\n고용형태: 비정규직\n접수 마감: 2027-01-04 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308263",
         "source_post_sha256": "2b286588e19c90653ea8e07f740a883570d3e149ad78415f3dd0130f14f6d383",
@@ -3057,7 +2718,7 @@
       },
       {
         "notice_id": "a308208",
-        "suggested_slot": "2026-12-24T16:00:00+09:00",
+        "suggested_slot": "2026-12-25T08:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [원주보훈요양원] 2026년 제2차 정년초과 요양보호직 공개채용\n고용형태: 비정규직\n접수 마감: 2027-01-04 17:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308208",
         "source_post_sha256": "2cb3669de3a68e76065dfeedbccda560d72c0b9f079f6968eb04ae262a14933e",
@@ -3099,51 +2760,8 @@
         "meta_posted": false
       },
       {
-        "notice_id": "a308009",
-        "suggested_slot": "2026-12-24T16:00:00+09:00",
-        "draft_text": "한국장애인개발원 채용 공고를 확인해 보세요.\n\n모집 공고: [제2026-125호] 2026년 제10차 강원특별자치도장애아동·발달장애인지원센터 기간제 계약직 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-24 18:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308009",
-        "source_post_sha256": "8fb307330352c9c00a721f72598afb1a00df74757a28e08240384876a2a18213",
-        "source_detail_sha256": "1718162c1385e53f14089ba3275c222f2bbefd8e5b4a74d5ce8474dec0a03b85",
-        "application_evidence_for_review": "접수기간: 2026.12.10.(목) ~ 2026.12.24.(목) 18:00까지",
-        "application_source_ref": "alio-detail.json#308009/scrnprcdrMthdExpln",
-        "source_snapshot_checked_at": "2026-12-23T10:25:11+09:00",
-        "recruiting_unit_for_review": {
-          "title": null,
-          "count": null,
-          "scope": "unit_count_unconfirmed",
-          "verification_status": "not_verified"
-        },
-        "selection_review_reasons": [
-          "OFFICIAL_DETAIL_AND_UNIT_REVIEW_REQUIRED"
-        ],
-        "official_detail_fields_for_review": {
-          "aplyQlfcCn": "[공통자격요건]\r\n○ 본원의 인사관리 규정상 결격사유에 해당하지 않는 자(참고1)\r\n○ 임용예정일 기준 정년(만 60세)을 초과하지 않는 자\r\n○ 「장애인복지법」 제59조의3에 따라 취업제한을 선고받지 않는 자\r\n○ 계약직으로서 우리 원 근무경력이 총 20개월을 넘지 않는 자(첨부파일 참조)\r\n\r\n1. 장애아동지원팀(복지행정직/계약직 2급)\r\n■ ①호 자격을 필수로 보유하고, ②호의 자격요건을 필수로 갖춘 자\r\n① 「장애아동복지지원법 시행규칙」제3조제3항 [별표6] 자격기준 중 언어재활사 자격을 갖춘 자 (참고2)\r\n② 지원직무 관련 경험 혹은 경력사항을 가진 자 중 5년 이상의 실무 경력자 (참고3)\r\n\r\n2. 개인별지원1팀(복지행정직/계약직 4급)\r\n■ ①호, ②호, ③호 자격요건 중 하나 이상을 갖춘 자(참고5)\r\n① 「발달장애인 권리보장 및 지원에 관한법률 시행령」의 [별표1]에 해당하는 자격기준을 하나 이상 갖춘 자\r\n② 지원직무 관련 경험 혹은 경력사항을 가진자 중 2년 이상의 실무경력자\r\n③ 지원직무 관련 과목 및 교육과정을 이수하여 학위를 보유한 자\r\n\r\n3. 운영지원팀(복지행정직/계약직 4급)\r\n■ ①호, ②호, ③호 자격요건 중 하나 이상을 갖춘 자(참고5)\r\n① 「발달장애인 권리보장 및 지원에 관한법률 시행령」의 [별표1]에 해당하는 자격기준을 하나 이상 갖춘 자\r\n② 지원직무 관련 경험 혹은 경력사항을 가진자 중 2년 이상의 실무경력자\r\n③ 지원직무 관련 과목 및 교육과정을 이수하여 학위를 보유한 자\r\n\r\n4. 운영지원팀(복지행정직/계약직 4급/육아휴직대체)\r\n■ ①호, ②호, ③호 자격요건 중 하나 이상을 갖춘자(참고2),(참고3),(참고4)\r\n① 「장애아동복지지원법 시행규칙」제3조제3항 [별표6]에 해당하는 자격기준을 하나 이상 갖춘 자\r\n② 지원직무 관련 경험 혹은 경력사항을 가진자 중 2년 이상의 실무경력자\r\n③ 지원직무 관련 과목 및 교육과정을 이수하여 학위를 보유한 자\r\n\r\n※중복지원불가\r\n※세부 자격기준 첨부파일 참조",
-          "hireTypeNmLst": "비정규직",
-          "prefCn": "<가산점 사항>\r\n○ 취업지원대상자: 「국가유공자 등 예우 및 지원에관한 법률」 등에 따른 취업지원대상자\r\n○ 장애인: 「장애인복지법」에 따른 장애인\r\n○ 지역인재: 「지방대학 및 지역균형인재 육성에 관한 법률」에 따른 지방대학 학생 또는 졸업자\r\n○ 경력단절여성: 「여성의 경제활동 촉진과 경력단절 예방법」에 따른 임신·출산·육아 등의 이유로 경력이 단절된 여성(※ 공고 시작일 기준 연속된 경력단절기간이 1년 이상인 여성)\r\n○ 국민기초생활수급자: 「국민기초생활보장법」제 2조 제2호에 따른 수급자\r\n○ 북한이탈주민: 「북한이탈주민의 보호 및 정착지원에 관한 법률」에 따른 북한이탈주민\r\n○ 다문화가족: 「다문화가족지원법」제2조에 따른 다문화가족에 해당하는 사람\r\n○ 자립준비청년(보호종료아동): 「아동복지법」 제16조 및 제16조의3에 따라 보호조치가 종료되거나 해당시설에서 퇴소한 자(※ 공고 시작일 기준 5년 이내 해당자에 한함)\r\n○ 재직자: 공고 시작일 기준으로 우리 원에 재직 중인 자(※ 퇴사자 미해당)\r\n○ 청년인턴수료자: 우리 원 청년인턴 수료자\r\n※가산점이 중복될 경우 전형별 유리한 가산점 1개만 인정(중복적용 불가)\r\n※가산점은 전형별 과락점(60점 미만)이상 통과자에 한해 인정하며, 서류전형 합격 이후 증빙서류 미제출 또는 기준에 부합하지 않는 경우 불합격 처리함\r\n※채용분야별 모집 예정인원이 3명 이하인 경우에는 취업지원대상자 가산점 미부여(단, 채용분야가 보훈 제한경쟁인 경우에는 제외) (근거법률 : 「국가유공자 등 예우 및 지원에 관한 법률」 제31조 제3항)\r\n☞ 가점 여부와 상관없이 취업지원대상자 증명서는 반드시 입사지원 시 발급하여 제출 필요",
-          "recrutNope": "4",
-          "recrutSe": "R2030",
-          "scrnprcdrMthdExpln": "1. 서류전형\r\n○ 지원자가 제출한 서류를 바탕으로 한국장애인개발원 서류심사 기준에 의하여 서류전형 합격자 선정(5배수 선정)\r\n○ 접수기간: 2026.12.10.(목) ~ 2026.12.24.(목) 18:00까지\r\n○ 접수방법: 온라인 채용홈페이지 접수(https://koddicpdd.fairyhr.com)\r\n○ 서류발표: 2027.1.4.(월)\r\n\r\n* 제출서류 접수 및 검증\r\n○ 일 정 : 2027.1.4.(월) ~ 2027.1.7.(목) 18:00까지\r\n○ 접수대상 : 서류 전형 합격자\r\n○ 제출서류 : 가산점 증빙서류, 지원 자격과 관련한 서류\r\n\r\n2. 면접전형\r\n○ 서류전형 합격자에 한하여 증빙서류 확인 후 증빙서류 검증을 모두 통과한 자에 대하여 면접 실시\r\n○ 일 자: 2027.1.11.(월) 예정\r\n○ 장 소: 강원특별자치도장애아동·발달장애인지원센터 1층(예정) ※담당자 별도 안내\r\n○ 면접방법: 개별면접\r\n\r\n3. 최종합격자 발표: 홈페이지 게시 및 개별통보\r\n○ 일 자 : 2027.1.18.(월) 예정\r\n\r\n4. 신규임용\r\n○ 일 정: 2027.1.25.(월) 09:00 예정\r\n○ 장 소: 강원특별자치도장애아동·발달장애인지원센터 (강원특별자치도 춘천시 옥산포길 17-8, 17-7)",
-          "workRgnNmLst": "강원"
-        },
-        "required_review": {
-          "official_notice_and_attachments": "not_verified",
-          "recruiting_unit_and_headcount": "not_verified",
-          "employment_type": "not_verified",
-          "eligibility_and_restrictions": "not_verified",
-          "application_window": "not_verified",
-          "profile_target": "not_verified",
-          "v5_copy_and_image": "not_verified",
-          "publisher_validate_entry": "not_run"
-        },
-        "status": "unreviewed",
-        "requires_official_source_review": true,
-        "approved_for_queue": false,
-        "meta_posted": false
-      },
-      {
         "notice_id": "a308167",
-        "suggested_slot": "2026-12-24T20:00:00+09:00",
+        "suggested_slot": "2026-12-25T08:00:00+09:00",
         "draft_text": "전남대학교병원 채용 공고를 확인해 보세요.\n\n모집 공고: 2027년도 전남대학교병원 임상심리전문가 및 정신건강임상심리사 1급 수련생 모집\n고용형태: 비정규직\n접수 마감: 2027-01-04 (마감 시각 원문 확인)\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308167",
         "source_post_sha256": "ac466cc4344d6b7c9f6b0dbd33984104304003421986a6994e929541ea6d9e35",
@@ -3186,7 +2804,7 @@
       },
       {
         "notice_id": "a308128",
-        "suggested_slot": "2026-12-24T20:00:00+09:00",
+        "suggested_slot": "2026-12-25T08:00:00+09:00",
         "draft_text": "대한적십자사 채용 공고를 확인해 보세요.\n\n모집 공고: [전남광주혈액원] 비정규직 기간제(한시적) 간호사(순천센터) 채용 공고\n고용형태: 비정규직\n접수 마감: 2026-12-31 14:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308128",
         "source_post_sha256": "a11090af5ddcfbcb8365db064090c15832c56f0d709480e4308197fbefa2986e",
@@ -3229,7 +2847,7 @@
       },
       {
         "notice_id": "a308265",
-        "suggested_slot": "2026-12-24T20:00:00+09:00",
+        "suggested_slot": "2026-12-25T12:00:00+09:00",
         "draft_text": "한국보훈복지의료공단 채용 공고를 확인해 보세요.\n\n모집 공고: [대구보훈병원] 의사직(소화기내과, 호흡기내과, 순환기내과, 응급의학과, 외과, 비뇨의학과, 입원전담의) 채용 공고\n고용형태: 비정규직\n접수 마감: 2027-01-12 11:00 +0900\n\n지원 자격과 모집 인원은 공식 공고문에서 확인해 주세요.\n\n자세한 사항은 프로필링크 확인",
         "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308265",
         "source_post_sha256": "b3a6715799454953f7adf5200faa2bba2b433a78c634f8db65685e32b654f7e6",
@@ -3273,19 +2891,11 @@
     ],
     "official_source_alternatives": [
       {
-        "notice_id": "a307919",
+        "notice_id": "a308009",
         "status": "unreviewed",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307919",
-        "source_post_sha256": "9547a9501e511ac1e91b0975c4f617dadd100384301a89a2bc9e0c1fd772d21d",
-        "source_detail_sha256": "4799689876449c4f6dd4ca8b178e3e57b671fbcb0415837ea42337621d58da69",
-        "suggested_slot": null
-      },
-      {
-        "notice_id": "a308031",
-        "status": "unreviewed",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308031",
-        "source_post_sha256": "2ea31de3809a07d571449d74744414e09fc992983508d1ed89a738c4b244dbf5",
-        "source_detail_sha256": "2f2b87c91205f4c1b3752b7fe70d1a3c03a3c53b2b4d8871df8e0b7657e7fc9f",
+        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308009",
+        "source_post_sha256": "8fb307330352c9c00a721f72598afb1a00df74757a28e08240384876a2a18213",
+        "source_detail_sha256": "1718162c1385e53f14089ba3275c222f2bbefd8e5b4a74d5ce8474dec0a03b85",
         "suggested_slot": null
       },
       {
@@ -3303,38 +2913,30 @@
         "source_post_sha256": "44015c4eb34a2efabf58ffb6d8c5fd6a113255409e296c4de17918ec517cd6e9",
         "source_detail_sha256": "15e286604107f1158f2ffc41300ebea6c06caa96b02d1ef7b93a602244b95352",
         "suggested_slot": null
-      },
-      {
-        "notice_id": "a307953",
-        "status": "unreviewed",
-        "official_url_for_private_review": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307953",
-        "source_post_sha256": "e754dcd8778b5c43bf121549292b844e48cec67aab15288d44dcd8af42f3e0b9",
-        "source_detail_sha256": "fc33040c6ab8dd5a0675cf5ac22b438b3bc468fbd9511cb86129a1ebdc7e190c",
-        "suggested_slot": null
       }
     ],
     "slot_coverage": {
       "requested_slots": [
-        "2026-12-23T12:00:00+09:00",
-        "2026-12-23T16:00:00+09:00",
         "2026-12-23T20:00:00+09:00",
         "2026-12-24T08:00:00+09:00",
         "2026-12-24T12:00:00+09:00",
         "2026-12-24T16:00:00+09:00",
         "2026-12-24T20:00:00+09:00",
-        "2026-12-25T08:00:00+09:00"
+        "2026-12-25T08:00:00+09:00",
+        "2026-12-25T12:00:00+09:00",
+        "2026-12-25T16:00:00+09:00"
       ],
       "draft_slots": [
-        "2026-12-23T12:00:00+09:00",
-        "2026-12-23T16:00:00+09:00",
         "2026-12-23T20:00:00+09:00",
         "2026-12-24T08:00:00+09:00",
         "2026-12-24T12:00:00+09:00",
         "2026-12-24T16:00:00+09:00",
-        "2026-12-24T20:00:00+09:00"
+        "2026-12-24T20:00:00+09:00",
+        "2026-12-25T08:00:00+09:00",
+        "2026-12-25T12:00:00+09:00"
       ],
       "no_draft_slots": [
-        "2026-12-25T08:00:00+09:00"
+        "2026-12-25T16:00:00+09:00"
       ],
       "approved_slots": [],
       "reason": "OFFICIAL_REVIEW_AND_PUBLISHER_VALIDATION_REQUIRED"
@@ -3349,7 +2951,7 @@
     "records": [
       {
         "notice_id": "a308207",
-        "suggested_slot": "2026-12-23T12:00:00+09:00",
+        "suggested_slot": "2026-12-23T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308207",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3360,7 +2962,7 @@
           "sha256": "9f69f17e1fc53d7060ef2ac35994a6629f723415694a183b6390c8b1445ac2fd",
           "size_bytes": 13112,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:57.936094+09:00",
+          "checked_at": "2026-12-23T18:08:14.462859+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3371,31 +2973,8 @@
         "draft_text_has_notice": true
       },
       {
-        "notice_id": "a307984",
-        "suggested_slot": "2026-12-23T12:00:00+09:00",
-        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307984",
-        "evidence_status": "bytes_fetched_for_review",
-        "semantic_review": "required",
-        "publisher_validate_entry": "not_run",
-        "source": {
-          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307984",
-          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307984",
-          "sha256": "191b3e54ddb3b4229e489b95a417faa0ecbe558e9fd8e05e88114a8768459acf",
-          "size_bytes": 18761,
-          "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:57.777519+09:00",
-          "pdf_magic_valid": false,
-          "text_available": true,
-          "official_page_title": "잡알리오",
-          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고 2026.12.09 / 진행중 공공기관 채용정보 기관명 영상물등급위원회 표준직무(NCS) 경영.회계.사무,문화.예술.디자인.방송 고용형태 정규직 학력정보 학력무관 채용구분 신입 근무지 부산 근무분야 행정직,사무직 채용인원 3 우대조건 공인어학시험성적 기준 점수 이상인 자, 회계 및 회계 자격증 보유자, 취업지원대상자(보훈), 장애인, 경력단절여성, 이전 지역인재 ※ 보다 자세한 사항은 첨부파일의 채용공고문을 참고 공고기간 26.12.09 ~ 26.12.23 응시자격 1. 성별, 연령: 제한 없음 - 단, 남자의 경우, 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는 자 - 단, 위원회 「인사규정」 제50조(정년)에 의거 만 60세 이상자는 지원할 수 없음 2. 최종합격 후 바로 근무가 가능한 자 (입사예정일: 2027. 1. 29.(금)) 3. 위원회 「인사규정」 제20조 각 호의 임용결격사유에 해당하지 아니한 자 4. 「국가공무원법」 제33조 각 호의 임용결격사유에 해당하지 아니한 자 결격사유 1. 위원회 「인사규정」 제20조 각 호의 임용결격사유에 해당하지 아니한 자 - 피성년후견인 또는 피한정후견인 - 파산선고를 받고 복권되지 아니한 자 - 금고 이상의 실형을 선고받고 그 집행이 종료되거나 집행을 받지 아니하기로 확정된 후 5년이 지나지 아니한 자 - 금고 이상의 형을 선고받고 그 집행유예 기간이 끝난 날부터 2년이 지나지 아니한 자 - 금고 이상의 형의 선고유예를 받은 경우에 그 선고유예기간 중에 있는 자 - 법원의 판결 또는 다른 법률에 의하여 자격이 상실 또는 정지된 자 - 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 규정된 죄를 범한 자로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 자 - 미성년자에 대하여 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 또는 「아동ㆍ청소년의 성보호에 관한 법률」 제2조제2호에 따른 아동ㆍ청소년 대상 성범죄를 범한 자로서 다음 각 목의 어느 하나에 해당하는 날부터 20년이 지나지 아니한 자 가. 금고 이상의 실형을 선고받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날 나. 금고 이상의 형의 집행유예를 선고받고 그 집행유예가 확정된 날 다. 벌금 이하의 형을 선고받고 그 형이 확정된 날 라. 치료감호를 선고받고 그 집행이 끝나거나 집행이 면제된 날 마. 징계로 파면처분 또는 해임처분을 받은 날 - 위원회 또는 타기관에서 징계에 의하여 해임 처분을 받은 때로부터 3년, 파면의 처분을 받은 때로부터 5년이 지나지 아니한 자 - 공공기관의 운영에 관한 법률 제4조에 따른 공공기관 등에서 부정한 방법으로 채용된 사실이 적발되어 채용이 취소된 자 - 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 제82조에 따른 비위면직자 등의 취업제한 적용을 받는 비위면직자 - 기타 관계법령에 규정된 결격사유에 해당되는 자 2. 「국가공무원법」 제33조 각 호의 결격사유에 해당하지 아니한 자 - 피성년후견인 - 파산선고를 받고 복권되지 아니한 자 - 금고 이상의 실형을 선고받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날부터 5년이 지나지 아니한 자 - 금고 이상의 형의 집행유예를 선고받고 그 유예기간이 끝난 날부터 2년이 지나지 아니한 자 - 금고 이상의 형의 선고유예를 받은 경우에 그 선고유예 기간 중에 있는 자 - 법원의 판결 또는 다른 법률에 따라 자격이 상실되거나 정지된 자 - 공무원으로 재직기간 중 직무와 관련하여 「형법」 제355조 및 제356조에 규정된 죄를 범한 자로서 300만원 이상의 벌금형을 선고받고 그 형이 확정된 후 2년이 지나지 아니한 자 - 다음 각 목의 어느 하나에 해당하는 죄를 범한 사람으로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 사람 가. 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 나. 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제74조제1항제2호 및 제3호에 규정된 죄 다. 「스토킹범죄의 처벌 등에 관한 법률」 제2조제2호에 따른 스토킹범죄 - 미성년자에 대하여 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄 또는 「아동ㆍ청소년의 성보호에 관한 법률」 제2조제2호에 따른 아동ㆍ청소년대상 성범죄를 범한 사람으로서 다음 각 목의 어느 하나에 해당하는 날부터 20년이 지나지 아니한 사람 가. 금고 이상의 실형을 선고받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날 나. 금고 이상의 형의 집행유예를 선고받고 그 집행유예가 확정된 날 다. 벌금 이하의 형을 선고받고 그 형이 확정된 날 라. 치료감호를 선고받고 그 집행이 끝나거나 집행이 면제된 날 마. 징계로 파면처분 또는 해임처분을 받은 날 - 징계로 파면처분을 받은 때부터 5년이 지나지 아니한 자 - 징계로 해임처분을 받은 때부터 3년이 지나지 아니한 자 전형절차/방법 1. 전형절차 가. 채용공고: 2026. 12. 9.(수) 나. 서류접수: 2026. 12. 10.(목) 00:00~2026. 12. 23.(수) 13:00 * 위원회 채용홈페이지(https://kmrb.recruiter.co.kr)를 통한 온라인 서류접수 다. 서류합격자 발표: 2026. 12. 30.(수) 전후 ※ 기관 상황에 따라 일정 변동 가능(이후 전형일정 포함) 라. 필기전형: 2027. 1. 9.(토) 마. 필기합격자 발표: 2027. 1. 12.(화) 전후 바. 면접전형: 2027. 1. 15.(금) 예정 사. 최종합격자 발표: 합격자 검증 등 진행 후 공고 예정(2027년 1월 중) 아. 입사: 2027. 1. 29.(금) 예정 ※ 위원회 「인사규정」 제21조에 의거 수습기간 후 평가결과에 따라 최종임용 예정 2. 전형방법 가. 1차 서류전형: 채용인원의 27배수 선발 - 단, 지원인원이 서류전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능 - 응시원서(입사지원서, 역량기술서, 자기소개서) 종합평가 - 서류전형 결과가 만점의 50% 미만(가점 포함)인 경우 과락 처리 나. 2차 필기전형: 채용인원의 6배수 선발 - NCS 직업기초능력 평가(의사소통능력, 수리능력, 문제해결능력, 자원관리능력, 조직이해능력) - 단, 지원인원이 필기전형 선발인원 미만이거나 동점자가 있을 경우 인원조정 가능 다. 3차 면접전형: 최종합격자 선발 - 경험·상황 면접 중심의 종합평가(다대일 면접) - 단, 동점자가 있을 시 취업지원대상자, 필기전형 결과 고득점자, 서류전형 결과 고득점자 순으로 합격 처리 - 면접전형 결과가 만점의 70% 미만(가점 포함)인 경우 과락 처리 ※ 보다 자세한 사항은 첨부파일의 채용공고문을 참고 우대내용 □ 우대사항(정규직-일반행정 분야 서류전형 정량평가) - 공인외국어성적 기준 점수 이상인 자(기준 시험 및 점수에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가) * 해당 공인어학시험 중 2025. 1. 26. 이후 응시하고 원서접수 마감일 이전까지 발표된 정기시험 성적에 한하여 인정함. 단, 2022. 1. 1. 이후 응시하고 인사혁신처 통합채용포털(career.gosi.kr)에 사전 등록하여 원서접수 마감일 기준 정부24에서 사전등록 어학성적 확인서 발급이 가능한 경우도 추가로 인정함. ※ 특별시험 및 국외 취득 성적, 유효기간 경과 등으로 추후 합격자 검증 시 해당 시험 주관사(또는 인사혁신처)에서 진위여부 확인이 불가능한 공인어학시험 성적은 인정하지 않음. - 전산·회계 관련 자격증 보유자(자격증 유형에 따라 3점, 5점/ 2가지 이상 제출 시 최고배점 시험성적 1가지를 기준으로 평가) * 자격증 취득일자가 원서접수 마감일 이내인 경우만 인정(등록/자격번호부여 완료된 자격증을 의미하며, 취득예정 또는 유효기간 경과 자격 불인정 □ 가점사항 1. 취업지원대상자(보훈) (가점 적용 해당 시, 각 전형단계별 만점의 5~10% 가점) 2. 장애인 (서류전형 만점의 10% 가점) 3. 경력단절여성 (서류전형 만점의 3% 가점) 4. 이전 지역인재 (서류전형 만점의 3% 가점) * 원서접수 마감일 기준 해당자격 요건 충족자에 한하여 부여 * 중복가점 미인정, 가점 중복 시 가점 비율(%)이 높은 1개 가점만 인정함 * 모든 가점은 대상 전형의 원점수를 만점의 40% 이상 득한 자에 한하여 적용함 * 취업지원대상자 가점은 채용분야별 모집 단위 채용인원이 4명 미만인 경우 미부여. 단, 최종합격자 결정시 동점자 우대 처리 * 가점 대상자의 경우 면접전형 시 증빙서류를 제출해야 하며, 가점사항 응답 및 제출된 서류내용은 전형위원에게 공개되지 않음 ※ 보다 자세한 사항은 첨부파일의 채용공고문을 참조 전형단계별 채용정보 정규직(사무직 일반행정) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 2차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고.pdf 입사지원서 정규직 채용 입사지원 양식.hwpx 직무기술서 영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 직무설명자료.pdf 기타 첨부파일 별첨자료.Zip 미첨부 사유 원문 URL https://kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1009&nttSn=99985&mi=1111&currPage=1&category=&listCo=10&searchType=all&searchValue= 클립보드에 주소가 복사 되었습니다."
-        },
-        "text_requires_independent_review": true,
-        "notice_body_has_text": true,
-        "draft_text_has_notice": true
-      },
-      {
         "notice_id": "a308112",
-        "suggested_slot": "2026-12-23T12:00:00+09:00",
+        "suggested_slot": "2026-12-23T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308112",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3406,7 +2985,7 @@
           "sha256": "5e85d721ed41e90bb13938d031dc135cf0f4f4208abb212bcfc1357d893a5cdd",
           "size_bytes": 12670,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:57.973578+09:00",
+          "checked_at": "2026-12-23T18:08:13.891065+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3419,7 +2998,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308112",
           "source_sha256": "5e85d721ed41e90bb13938d031dc135cf0f4f4208abb212bcfc1357d893a5cdd",
-          "checked_at": "2026-12-23T11:56:57.973578+09:00",
+          "checked_at": "2026-12-23T18:08:13.891065+09:00",
           "notice_id": "a308112",
           "organization": "한국농어촌공사",
           "notice_title": "한국농어촌공사 서천지사 공무직(청소원) 일반공개경쟁 채용 공고",
@@ -3442,7 +3021,7 @@
       },
       {
         "notice_id": "a308214",
-        "suggested_slot": "2026-12-23T16:00:00+09:00",
+        "suggested_slot": "2026-12-23T20:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308214",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3453,7 +3032,7 @@
           "sha256": "7cbddd8cbc10d2b59cd694af2432fdbc4b5a0d6ca8d91d376ca3d25d4c0295d0",
           "size_bytes": 16252,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:57.781477+09:00",
+          "checked_at": "2026-12-23T18:08:13.946177+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3466,7 +3045,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308214",
           "source_sha256": "7cbddd8cbc10d2b59cd694af2432fdbc4b5a0d6ca8d91d376ca3d25d4c0295d0",
-          "checked_at": "2026-12-23T11:56:57.781477+09:00",
+          "checked_at": "2026-12-23T18:08:13.946177+09:00",
           "notice_id": "a308214",
           "organization": "학교법인한국폴리텍",
           "notice_title": "업무직(대학운영직_조리원) 채용 공고",
@@ -3489,7 +3068,7 @@
       },
       {
         "notice_id": "a308124",
-        "suggested_slot": "2026-12-23T16:00:00+09:00",
+        "suggested_slot": "2026-12-24T08:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308124",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3500,7 +3079,7 @@
           "sha256": "196c80e382efdcd50c24ccf053e2bb57372d4b3dedbca65bb71095f789916805",
           "size_bytes": 9167,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:59.898407+09:00",
+          "checked_at": "2026-12-23T18:08:13.678772+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3512,7 +3091,7 @@
       },
       {
         "notice_id": "a308223",
-        "suggested_slot": "2026-12-23T16:00:00+09:00",
+        "suggested_slot": "2026-12-24T08:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308223",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3523,7 +3102,7 @@
           "sha256": "ca5b0285535983082bd6bd09285cf113bba13762537e8adfe0fa66e741da0256",
           "size_bytes": 10928,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:59.436986+09:00",
+          "checked_at": "2026-12-23T18:08:16.827290+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3535,7 +3114,7 @@
       },
       {
         "notice_id": "a308225",
-        "suggested_slot": "2026-12-23T20:00:00+09:00",
+        "suggested_slot": "2026-12-24T08:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308225",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3546,7 +3125,7 @@
           "sha256": "1cd8e396f08a6db999d7c307d5130a49aa2cfd1114c2eaad5f8e7e1bc2594574",
           "size_bytes": 9171,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:59.901192+09:00",
+          "checked_at": "2026-12-23T18:08:17.040801+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3557,8 +3136,31 @@
         "draft_text_has_notice": true
       },
       {
+        "notice_id": "a308221",
+        "suggested_slot": "2026-12-24T12:00:00+09:00",
+        "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308221",
+        "evidence_status": "bytes_fetched_for_review",
+        "semantic_review": "required",
+        "publisher_validate_entry": "not_run",
+        "source": {
+          "url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308221",
+          "final_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308221",
+          "sha256": "1111fb23ede4e77b0504c0fe7cad98d74e93764cbce8ce8cf041b5a43c22eba6",
+          "size_bytes": 10114,
+          "content_type": "text/html;charset=utf-8",
+          "checked_at": "2026-12-23T18:08:16.668253+09:00",
+          "pdf_magic_valid": false,
+          "text_available": true,
+          "official_page_title": "잡알리오",
+          "visible_text_excerpt": "잡알리오 채용정보 상세 보기 공유하기 한전KPS(주)하동사업처 단기노무원 모집(5호기 기계 1차) 2026.12.21 / 진행중 공공기관 채용정보 기관명 한전KPS(주) 표준직무(NCS) 기계 고용형태 비정규직 학력정보 학력무관 채용구분 신입+경력 근무지 경남 근무분야 계약직 채용인원 29 우대조건 보훈대상자, 장애인 우대 공고기간 26.12.21 ~ 26.12.28 응시자격 채용예정일 즉시 근무 가능 및 다음의 자격을 모두 갖춘 자 ○ 기계정비(TBN계통) : 해당없음 ○ 건설기계운전사 - 관련 자격증 소지자(천정 크레인 운전기능사) - 발전설비 플랜트 현장에서 천정 크레인 운전 업무를 5년 이상 수행한 자 결격사유 1. 신체검사결과 결격사유가 있는 자 2. 채용구비서류에 허위사실이 발견된 자 3. 기타 채용기준상 부적격으로 판정된 자 전형절차/방법 1. 모집인원 : 기계정비(TBN계통) 28명, 건설기계운전사 1명 2. 전형단계 : 서류전형->신체검사(적부판정)->합격자 발표(개인별 통보) 3. 접수기간 : 2026.12.21.~2026.12.28. [18:00제출한] 4. 접수방법 : 이메일 , 팩스 - 이메일 : DNDUD0101@KPS.CO.KR - 팩스 : 055-880-7536 5. 문의처 - 055-880-7528(기계부) 우대내용 1. 보훈대상자 : 국가유공자 등 예우 및 지원에 관한 법률 제29조의 규정에 의한 취업보조 대상자, 각 전형단계별 가점부여 (만점의 5%~10%) ※ 국가유공자 등 예우 및 지원에 관한 법률 제31조 제3항에 의거, 채용인원 3명 이하인 경우 보훈대상자 미적용 (단 응시자의 수가 같거나 그보다 적은 경우에는 그러하지 아니함) 2. 장애인 : 장애인고용촉진및직업재활법 제2조 제1호의 규정에 의한 장애인으로 발전소 현장 정비 업무 수행이 가능한자, 각 전형단계별 가점부여 (만점의 10%) 전형단계별 채용정보 기계정비(TBN계통) 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 건설기계운전사 1차 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 최종 : 선발인원 명 / 응시인원 명 전형단계별 결과확정일 : 공고문 단기노무원 채용공고문(5호기 기계 1차).hwpx 입사지원서 입사지원서(5호기 기계 1차).hwp 직무기술서 직무기술서(5호기 기계 1차).zip 기타 첨부파일 미첨부 사유 원문 URL https://www.kps.co.kr 클립보드에 주소가 복사 되었습니다."
+        },
+        "text_requires_independent_review": true,
+        "notice_body_has_text": true,
+        "draft_text_has_notice": true
+      },
+      {
         "notice_id": "a308114",
-        "suggested_slot": "2026-12-24T08:00:00+09:00",
+        "suggested_slot": "2026-12-24T12:00:00+09:00",
         "official_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308114",
         "evidence_status": "bytes_fetched_for_review",
         "semantic_review": "required",
@@ -3569,7 +3171,7 @@
           "sha256": "97aef2c0debe772070507a4b2180d9ab25dd85180475bc9ef2ae582294bd7e66",
           "size_bytes": 9624,
           "content_type": "text/html;charset=utf-8",
-          "checked_at": "2026-12-23T11:56:59.375001+09:00",
+          "checked_at": "2026-12-23T18:08:16.798069+09:00",
           "pdf_magic_valid": false,
           "text_available": true,
           "official_page_title": "잡알리오",
@@ -3582,7 +3184,7 @@
           "status": "structured_fields_matched_pending_original_and_correction",
           "source_url": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=308114",
           "source_sha256": "97aef2c0debe772070507a4b2180d9ab25dd85180475bc9ef2ae582294bd7e66",
-          "checked_at": "2026-12-23T11:56:59.375001+09:00",
+          "checked_at": "2026-12-23T18:08:16.798069+09:00",
           "notice_id": "a308114",
           "organization": "한국서부발전(주)",
           "notice_title": "한국서부발전(주) 서인천발전본부 수처리운전원(기간제근로자) 모집공고",
@@ -3614,16 +3216,6 @@
   "publication_audit": {
     "slots": [
       {
-        "scheduled_at": "2026-12-21T12:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
-      {
-        "scheduled_at": "2026-12-21T16:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
-      {
         "scheduled_at": "2026-12-21T20:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
@@ -3650,6 +3242,16 @@
       },
       {
         "scheduled_at": "2026-12-23T08:00:00+09:00",
+        "post_ids": [],
+        "status": "missing_receipt"
+      },
+      {
+        "scheduled_at": "2026-12-23T12:00:00+09:00",
+        "post_ids": [],
+        "status": "missing_receipt"
+      },
+      {
+        "scheduled_at": "2026-12-23T16:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
       }
@@ -3660,16 +3262,6 @@
     "live_meta_verification_performed": false,
     "needs_attention": [
       {
-        "scheduled_at": "2026-12-21T12:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
-      {
-        "scheduled_at": "2026-12-21T16:00:00+09:00",
-        "post_ids": [],
-        "status": "missing_receipt"
-      },
-      {
         "scheduled_at": "2026-12-21T20:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
@@ -3698,13 +3290,23 @@
         "scheduled_at": "2026-12-23T08:00:00+09:00",
         "post_ids": [],
         "status": "missing_receipt"
+      },
+      {
+        "scheduled_at": "2026-12-23T12:00:00+09:00",
+        "post_ids": [],
+        "status": "missing_receipt"
+      },
+      {
+        "scheduled_at": "2026-12-23T16:00:00+09:00",
+        "post_ids": [],
+        "status": "missing_receipt"
       }
     ]
   },
   "live_inventory": {
     "schema_version": 1,
-    "checked_at": "2026-12-23T11:57:00.119844+09:00",
-    "window_start": "2026-12-21T02:57:00.119844+00:00",
+    "checked_at": "2026-12-23T18:08:17.171374+09:00",
+    "window_start": "2026-12-21T09:08:17.171374+00:00",
     "account": "hid_119",
     "pages_read": 1,
     "pagination_complete": true,
